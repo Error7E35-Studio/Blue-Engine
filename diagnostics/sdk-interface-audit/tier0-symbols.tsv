@@ -1,0 +1,870 @@
+decorated	demangled
+??0CCallStackStorage@@QEAA@AEBV0@@Z	public: __cdecl CCallStackStorage::CCallStackStorage(class CCallStackStorage const & __ptr64) __ptr64
+??0CCallStackStorage@@QEAA@P6AHPEAPEAXHH@ZI@Z	public: __cdecl CCallStackStorage::CCallStackStorage(int (__cdecl*)(void * __ptr64 * __ptr64,int,int),unsigned int) __ptr64
+??0CClockSpeedInit@@QEAA@XZ	public: __cdecl CClockSpeedInit::CClockSpeedInit(void) __ptr64
+??0CStackTop_CopyParentStack@@QEAA@PEBQEAXH@Z	public: __cdecl CStackTop_CopyParentStack::CStackTop_CopyParentStack(void * __ptr64 const * __ptr64,int) __ptr64
+??0CStackTop_ReferenceParentStack@@QEAA@PEBQEAXH@Z	public: __cdecl CStackTop_ReferenceParentStack::CStackTop_ReferenceParentStack(void * __ptr64 const * __ptr64,int) __ptr64
+??0CThread@@QEAA@XZ	public: __cdecl CThread::CThread(void) __ptr64
+??0CThreadEvent@@QEAA@PEAX@Z	public: __cdecl CThreadEvent::CThreadEvent(void * __ptr64) __ptr64
+??0CThreadEvent@@QEAA@_N@Z	public: __cdecl CThreadEvent::CThreadEvent(bool) __ptr64
+??0CThreadFullMutex@@QEAA@_NPEBD@Z	public: __cdecl CThreadFullMutex::CThreadFullMutex(bool,char const * __ptr64) __ptr64
+??0CThreadLocalBase@@QEAA@XZ	public: __cdecl CThreadLocalBase::CThreadLocalBase(void) __ptr64
+??0CThreadMutex@@QEAA@XZ	public: __cdecl CThreadMutex::CThreadMutex(void) __ptr64
+??0CThreadRWLock@@QEAA@XZ	public: __cdecl CThreadRWLock::CThreadRWLock(void) __ptr64
+??0CThreadSemaphore@@QEAA@JJ@Z	public: __cdecl CThreadSemaphore::CThreadSemaphore(long,long) __ptr64
+??0CThreadSpinRWLock@@QEAA@XZ	public: __cdecl CThreadSpinRWLock::CThreadSpinRWLock(void) __ptr64
+??0CThreadSyncObject@@IEAA@XZ	protected: __cdecl CThreadSyncObject::CThreadSyncObject(void) __ptr64
+??0CVProfNode@@QEAA@PEBDHPEAV0@0H@Z	public: __cdecl CVProfNode::CVProfNode(char const * __ptr64,int,class CVProfNode * __ptr64,char const * __ptr64,int) __ptr64
+??0CVProfile@@QEAA@XZ	public: __cdecl CVProfile::CVProfile(void) __ptr64
+??0CValidatableThread@@QEAA@XZ	public: __cdecl CValidatableThread::CValidatableThread(void) __ptr64
+??0CWorkerThread@@QEAA@XZ	public: __cdecl CWorkerThread::CWorkerThread(void) __ptr64
+??1CStackTop_CopyParentStack@@QEAA@XZ	public: __cdecl CStackTop_CopyParentStack::~CStackTop_CopyParentStack(void) __ptr64
+??1CStackTop_ReferenceParentStack@@QEAA@XZ	public: __cdecl CStackTop_ReferenceParentStack::~CStackTop_ReferenceParentStack(void) __ptr64
+??1CThread@@UEAA@XZ	public: virtual __cdecl CThread::~CThread(void) __ptr64
+??1CThreadEvent@@QEAA@XZ	public: __cdecl CThreadEvent::~CThreadEvent(void) __ptr64
+??1CThreadFullMutex@@QEAA@XZ	public: __cdecl CThreadFullMutex::~CThreadFullMutex(void) __ptr64
+??1CThreadLocalBase@@QEAA@XZ	public: __cdecl CThreadLocalBase::~CThreadLocalBase(void) __ptr64
+??1CThreadMutex@@QEAA@XZ	public: __cdecl CThreadMutex::~CThreadMutex(void) __ptr64
+??1CThreadRWLock@@QEAA@XZ	public: __cdecl CThreadRWLock::~CThreadRWLock(void) __ptr64
+??1CThreadSemaphore@@QEAA@XZ	public: __cdecl CThreadSemaphore::~CThreadSemaphore(void) __ptr64
+??1CThreadSyncObject@@QEAA@XZ	public: __cdecl CThreadSyncObject::~CThreadSyncObject(void) __ptr64
+??1CVProfNode@@QEAA@XZ	public: __cdecl CVProfNode::~CVProfNode(void) __ptr64
+??1CVProfile@@QEAA@XZ	public: __cdecl CVProfile::~CVProfile(void) __ptr64
+??1CValidatableThread@@UEAA@XZ	public: virtual __cdecl CValidatableThread::~CValidatableThread(void) __ptr64
+??1CWorkerThread@@UEAA@XZ	public: virtual __cdecl CWorkerThread::~CWorkerThread(void) __ptr64
+??4CCallStackStorage@@QEAAAEAV0@AEBV0@@Z	public: class CCallStackStorage & __ptr64 __cdecl CCallStackStorage::operator=(class CCallStackStorage const & __ptr64) __ptr64
+??4CClockSpeedInit@@QEAAAEAV0@$$QEAV0@@Z	public: class CClockSpeedInit & __ptr64 __cdecl CClockSpeedInit::operator=(class CClockSpeedInit && __ptr64) __ptr64
+??4CClockSpeedInit@@QEAAAEAV0@AEBV0@@Z	public: class CClockSpeedInit & __ptr64 __cdecl CClockSpeedInit::operator=(class CClockSpeedInit const & __ptr64) __ptr64
+??4CStackTop_Base@@QEAAAEAV0@$$QEAV0@@Z	public: class CStackTop_Base & __ptr64 __cdecl CStackTop_Base::operator=(class CStackTop_Base && __ptr64) __ptr64
+??4CStackTop_Base@@QEAAAEAV0@AEBV0@@Z	public: class CStackTop_Base & __ptr64 __cdecl CStackTop_Base::operator=(class CStackTop_Base const & __ptr64) __ptr64
+??4CStackTop_CopyParentStack@@QEAAAEAV0@AEBV0@@Z	public: class CStackTop_CopyParentStack & __ptr64 __cdecl CStackTop_CopyParentStack::operator=(class CStackTop_CopyParentStack const & __ptr64) __ptr64
+??4CStackTop_ReferenceParentStack@@QEAAAEAV0@AEBV0@@Z	public: class CStackTop_ReferenceParentStack & __ptr64 __cdecl CStackTop_ReferenceParentStack::operator=(class CStackTop_ReferenceParentStack const & __ptr64) __ptr64
+??4CThreadLocalBase@@QEAAAEAV0@AEBV0@@Z	public: class CThreadLocalBase & __ptr64 __cdecl CThreadLocalBase::operator=(class CThreadLocalBase const & __ptr64) __ptr64
+??4CVProfNode@@QEAAAEAV0@AEBV0@@Z	public: class CVProfNode & __ptr64 __cdecl CVProfNode::operator=(class CVProfNode const & __ptr64) __ptr64
+??4CVProfile@@QEAAAEAV0@AEBV0@@Z	public: class CVProfile & __ptr64 __cdecl CVProfile::operator=(class CVProfile const & __ptr64) __ptr64
+??7CThreadSyncObject@@QEBA_NXZ	public: bool __cdecl CThreadSyncObject::operator!(void)const __ptr64
+??BCThreadSyncObject@@QEAAPEAXXZ	public: __cdecl CThreadSyncObject::operator void * __ptr64(void) __ptr64
+??_FCCallStackStorage@@QEAAXXZ	public: void __cdecl CCallStackStorage::`default constructor closure'(void) __ptr64
+??_FCStackTop_ReferenceParentStack@@QEAAXXZ	public: void __cdecl CStackTop_ReferenceParentStack::`default constructor closure'(void) __ptr64
+??_FCThreadEvent@@QEAAXXZ	public: void __cdecl CThreadEvent::`default constructor closure'(void) __ptr64
+??_FCThreadFullMutex@@QEAAXXZ	public: void __cdecl CThreadFullMutex::`default constructor closure'(void) __ptr64
+?AddBudgetGroupName@CVProfile@@IEAAHPEBDH@Z	protected: int __cdecl CVProfile::AddBudgetGroupName(char const * __ptr64,int) __ptr64
+?AssertOwnedByCurrentThread@CThreadFullMutex@@QEAA_NXZ	public: bool __cdecl CThreadFullMutex::AssertOwnedByCurrentThread(void) __ptr64
+?AssertOwnedByCurrentThread@CThreadMutex@@QEAA_NXZ	public: bool __cdecl CThreadMutex::AssertOwnedByCurrentThread(void) __ptr64
+?AssertUseable@CThreadSyncObject@@IEAAXXZ	protected: void __cdecl CThreadSyncObject::AssertUseable(void) __ptr64
+?AssignIf@CThreadSpinRWLock@@AEAA_NAEBULockInfo_t@1@0@Z	private: bool __cdecl CThreadSpinRWLock::AssignIf(struct CThreadSpinRWLock::LockInfo_t const & __ptr64,struct CThreadSpinRWLock::LockInfo_t const & __ptr64) __ptr64
+?AtRoot@CVProfile@@QEBA_NXZ	public: bool __cdecl CVProfile::AtRoot(void)const __ptr64
+?BWaitForThreadSuspendCooperative@CThread@@QEAAXXZ	public: void __cdecl CThread::BWaitForThreadSuspendCooperative(void) __ptr64
+?BoostPriority@CWorkerThread@@QEAAHXZ	public: int __cdecl CWorkerThread::BoostPriority(void) __ptr64
+?BudgetGroupNameToBudgetGroupID@CVProfile@@QEAAHPEBD@Z	public: int __cdecl CVProfile::BudgetGroupNameToBudgetGroupID(char const * __ptr64) __ptr64
+?BudgetGroupNameToBudgetGroupID@CVProfile@@QEAAHPEBDH@Z	public: int __cdecl CVProfile::BudgetGroupNameToBudgetGroupID(char const * __ptr64,int) __ptr64
+?BudgetGroupNameToBudgetGroupIDNoCreate@CVProfile@@QEAAHPEBD@Z	public: int __cdecl CVProfile::BudgetGroupNameToBudgetGroupIDNoCreate(char const * __ptr64) __ptr64
+?CalcStackDepth@CThread@@QEAA_KPEAX@Z	public: unsigned __int64 __cdecl CThread::CalcStackDepth(void * __ptr64) __ptr64
+?Call@CWorkerThread@@IEAAHII_NP6AIHPEBQEAVCThreadEvent@@HI@ZPEAVCFunctor@@@Z	protected: int __cdecl CWorkerThread::Call(unsigned int,unsigned int,bool,unsigned int (__cdecl*)(int,class CThreadEvent * __ptr64 const * __ptr64,int,unsigned int),class CFunctor * __ptr64) __ptr64
+?CallMaster@CWorkerThread@@QEAAHII@Z	public: int __cdecl CWorkerThread::CallMaster(unsigned int,unsigned int) __ptr64
+?CallWorker@CWorkerThread@@QEAAHII_NPEAVCFunctor@@@Z	public: int __cdecl CWorkerThread::CallWorker(unsigned int,unsigned int,bool,class CFunctor * __ptr64) __ptr64
+?Check@CThreadEvent@@QEAA_NXZ	public: bool __cdecl CThreadEvent::Check(void) __ptr64
+?Cleanup@CThread@@IEAAXXZ	protected: void __cdecl CThread::Cleanup(void) __ptr64
+?ClearPrevTime@CVProfNode@@QEAAXXZ	public: void __cdecl CVProfNode::ClearPrevTime(void) __ptr64
+?ConColorMsg@@YAXAEBVColor@@PEBDZZ	void __cdecl ConColorMsg(class Color const & __ptr64,char const * __ptr64,...)
+?ConLog@@YAXPEBDZZ	void __cdecl ConLog(char const * __ptr64,...)
+?ConMsg@@YAXPEBDZZ	void __cdecl ConMsg(char const * __ptr64,...)
+?ConWarning@@YAXPEBDZZ	void __cdecl ConWarning(char const * __ptr64,...)
+?CreateSimpleThread@@YAPEAUThreadHandle_t__@@P6A_KPEAX@Z0PEA_KI@Z	struct ThreadHandle_t__ * __ptr64 __cdecl CreateSimpleThread(unsigned __int64 (__cdecl*)(void * __ptr64),void * __ptr64,unsigned __int64 * __ptr64,unsigned int)
+?DevLog@@YAXPEBDZZ	void __cdecl DevLog(char const * __ptr64,...)
+?DevMsg@@YAXPEBDZZ	void __cdecl DevMsg(char const * __ptr64,...)
+?DevWarning@@YAXPEBDZZ	void __cdecl DevWarning(char const * __ptr64,...)
+?DisableVTuneGroup@CVProfile@@QEAAXXZ	public: void __cdecl CVProfile::DisableVTuneGroup(void) __ptr64
+?DumpNodes@CVProfile@@IEAAXPEAVCVProfNode@@H_N@Z	protected: void __cdecl CVProfile::DumpNodes(class CVProfNode * __ptr64,int,bool) __ptr64
+?EnableVTuneGroup@CVProfile@@QEAAXPEBD@Z	public: void __cdecl CVProfile::EnableVTuneGroup(char const * __ptr64) __ptr64
+?EnterScope@CVProfNode@@QEAAXXZ	public: void __cdecl CVProfNode::EnterScope(void) __ptr64
+?EnterScope@CVProfile@@QEAAXPEBDH0_N@Z	public: void __cdecl CVProfile::EnterScope(char const * __ptr64,int,char const * __ptr64,bool) __ptr64
+?EnterScope@CVProfile@@QEAAXPEBDH0_NH@Z	public: void __cdecl CVProfile::EnterScope(char const * __ptr64,int,char const * __ptr64,bool,int) __ptr64
+?ExitScope@CVProfNode@@QEAA_NXZ	public: bool __cdecl CVProfNode::ExitScope(void) __ptr64
+?ExitScope@CVProfile@@QEAAXXZ	public: void __cdecl CVProfile::ExitScope(void) __ptr64
+?FindBudgetGroupName@CVProfile@@IEAAHPEBD@Z	protected: int __cdecl CVProfile::FindBudgetGroupName(char const * __ptr64) __ptr64
+?FindNode@CVProfile@@QEAAPEAVCVProfNode@@PEAV2@PEBD@Z	public: class CVProfNode * __ptr64 __cdecl CVProfile::FindNode(class CVProfNode * __ptr64,char const * __ptr64) __ptr64
+?FindOrCreateCounter@CVProfile@@QEAAPEAHPEBDW4CounterGroup_t@@@Z	public: int * __ptr64 __cdecl CVProfile::FindOrCreateCounter(char const * __ptr64,enum CounterGroup_t) __ptr64
+?FreeNodes_R@CVProfile@@IEAAXPEAVCVProfNode@@@Z	protected: void __cdecl CVProfile::FreeNodes_R(class CVProfNode * __ptr64) __ptr64
+?Get@CThreadLocalBase@@QEBAPEAXXZ	public: void * __ptr64 __cdecl CThreadLocalBase::Get(void)const __ptr64
+?GetBudgetGroupColor@CVProfile@@QEAAXHAEAH000@Z	public: void __cdecl CVProfile::GetBudgetGroupColor(int,int & __ptr64,int & __ptr64,int & __ptr64,int & __ptr64) __ptr64
+?GetBudgetGroupFlags@CVProfile@@QEBAHH@Z	public: int __cdecl CVProfile::GetBudgetGroupFlags(int)const __ptr64
+?GetBudgetGroupID@CVProfNode@@QEAAHXZ	public: int __cdecl CVProfNode::GetBudgetGroupID(void) __ptr64
+?GetBudgetGroupName@CVProfile@@QEAAPEBDH@Z	public: char const * __ptr64 __cdecl CVProfile::GetBudgetGroupName(int) __ptr64
+?GetCallHandle@CWorkerThread@@QEAAAEAVCThreadEvent@@XZ	public: class CThreadEvent & __ptr64 __cdecl CWorkerThread::GetCallHandle(void) __ptr64
+?GetCallParam@CWorkerThread@@QEBAIPEAPEAVCFunctor@@@Z	public: unsigned int __cdecl CWorkerThread::GetCallParam(class CFunctor * __ptr64 * __ptr64)const __ptr64
+?GetChild@CVProfNode@@QEAAPEAV1@XZ	public: class CVProfNode * __ptr64 __cdecl CVProfNode::GetChild(void) __ptr64
+?GetClientData@CVProfNode@@QEBAHXZ	public: int __cdecl CVProfNode::GetClientData(void)const __ptr64
+?GetCounterGroup@CVProfile@@QEBA?AW4CounterGroup_t@@H@Z	public: enum CounterGroup_t __cdecl CVProfile::GetCounterGroup(int)const __ptr64
+?GetCounterName@CVProfile@@QEBAPEBDH@Z	public: char const * __ptr64 __cdecl CVProfile::GetCounterName(int)const __ptr64
+?GetCounterNameAndValue@CVProfile@@QEBAPEBDHAEAH@Z	public: char const * __ptr64 __cdecl CVProfile::GetCounterNameAndValue(int,int & __ptr64)const __ptr64
+?GetCounterValue@CVProfile@@QEBAHH@Z	public: int __cdecl CVProfile::GetCounterValue(int)const __ptr64
+?GetCurCalls@CVProfNode@@QEAAHXZ	public: int __cdecl CVProfNode::GetCurCalls(void) __ptr64
+?GetCurTime@CVProfNode@@QEAANXZ	public: double __cdecl CVProfNode::GetCurTime(void) __ptr64
+?GetCurTimeLessChildren@CVProfNode@@QEAANXZ	public: double __cdecl CVProfNode::GetCurTimeLessChildren(void) __ptr64
+?GetCurrentCThread@CThread@@SAPEAV1@XZ	public: static class CThread * __ptr64 __cdecl CThread::GetCurrentCThread(void)
+?GetCurrentNode@CVProfile@@QEAAPEAVCVProfNode@@XZ	public: class CVProfNode * __ptr64 __cdecl CVProfile::GetCurrentNode(void) __ptr64
+?GetDetailLevel@CVProfile@@QEBAHXZ	public: int __cdecl CVProfile::GetDetailLevel(void)const __ptr64
+?GetHandle@CThreadSyncObject@@QEBAQEAXXZ	public: void * __ptr64 __cdecl CThreadSyncObject::GetHandle(void)const __ptr64
+?GetL2CacheMisses@CVProfNode@@QEAAHXZ	public: int __cdecl CVProfNode::GetL2CacheMisses(void) __ptr64
+?GetName@CThread@@QEAAPEBDXZ	public: char const * __ptr64 __cdecl CThread::GetName(void) __ptr64
+?GetName@CVProfNode@@QEAAPEBDXZ	public: char const * __ptr64 __cdecl CVProfNode::GetName(void) __ptr64
+?GetNumBudgetGroups@CVProfile@@QEAAHXZ	public: int __cdecl CVProfile::GetNumBudgetGroups(void) __ptr64
+?GetNumCounters@CVProfile@@QEBAHXZ	public: int __cdecl CVProfile::GetNumCounters(void)const __ptr64
+?GetParent@CVProfNode@@QEAAPEAV1@XZ	public: class CVProfNode * __ptr64 __cdecl CVProfNode::GetParent(void) __ptr64
+?GetPeakFrameTime@CVProfile@@QEAANXZ	public: double __cdecl CVProfile::GetPeakFrameTime(void) __ptr64
+?GetPeakTime@CVProfNode@@QEAANXZ	public: double __cdecl CVProfNode::GetPeakTime(void) __ptr64
+?GetPrevCalls@CVProfNode@@QEAAHXZ	public: int __cdecl CVProfNode::GetPrevCalls(void) __ptr64
+?GetPrevL2CacheMissLessChildren@CVProfNode@@QEAAHXZ	public: int __cdecl CVProfNode::GetPrevL2CacheMissLessChildren(void) __ptr64
+?GetPrevLoadHitStoreLessChildren@CVProfNode@@QEAAHXZ	public: int __cdecl CVProfNode::GetPrevLoadHitStoreLessChildren(void) __ptr64
+?GetPrevSibling@CVProfNode@@QEAAPEAV1@XZ	public: class CVProfNode * __ptr64 __cdecl CVProfNode::GetPrevSibling(void) __ptr64
+?GetPrevTime@CVProfNode@@QEAANXZ	public: double __cdecl CVProfNode::GetPrevTime(void) __ptr64
+?GetPrevTimeLessChildren@CVProfNode@@QEAANXZ	public: double __cdecl CVProfNode::GetPrevTimeLessChildren(void) __ptr64
+?GetPriority@CThread@@QEBAHXZ	public: int __cdecl CThread::GetPriority(void)const __ptr64
+?GetResult@CThread@@QEAAHXZ	public: int __cdecl CThread::GetResult(void) __ptr64
+?GetRoot@CVProfile@@QEAAPEAVCVProfNode@@XZ	public: class CVProfNode * __ptr64 __cdecl CVProfile::GetRoot(void) __ptr64
+?GetSibling@CVProfNode@@QEAAPEAV1@XZ	public: class CVProfNode * __ptr64 __cdecl CVProfNode::GetSibling(void) __ptr64
+?GetSubNode@CVProfNode@@QEAAPEAV1@PEBDH0@Z	public: class CVProfNode * __ptr64 __cdecl CVProfNode::GetSubNode(char const * __ptr64,int,char const * __ptr64) __ptr64
+?GetSubNode@CVProfNode@@QEAAPEAV1@PEBDH0H@Z	public: class CVProfNode * __ptr64 __cdecl CVProfNode::GetSubNode(char const * __ptr64,int,char const * __ptr64,int) __ptr64
+?GetTargetThreadId@CVProfile@@QEAA_KXZ	public: unsigned __int64 __cdecl CVProfile::GetTargetThreadId(void) __ptr64
+?GetThreadHandle@CThread@@QEAAPEAXXZ	public: void * __ptr64 __cdecl CThread::GetThreadHandle(void) __ptr64
+?GetThreadID@CThread@@IEBAPEAUThreadHandle_t__@@XZ	protected: struct ThreadHandle_t__ * __ptr64 __cdecl CThread::GetThreadID(void)const __ptr64
+?GetThreadProc@CThread@@MEAAP6AIPEAX@ZXZ	protected: virtual unsigned int (__cdecl*__cdecl CThread::GetThreadProc(void) __ptr64)(void * __ptr64)
+?GetTimeLastFrame@CVProfile@@QEAANXZ	public: double __cdecl CVProfile::GetTimeLastFrame(void) __ptr64
+?GetTotalCalls@CVProfNode@@QEAAHXZ	public: int __cdecl CVProfNode::GetTotalCalls(void) __ptr64
+?GetTotalTime@CVProfNode@@QEAANXZ	public: double __cdecl CVProfNode::GetTotalTime(void) __ptr64
+?GetTotalTimeLessChildren@CVProfNode@@QEAANXZ	public: double __cdecl CVProfNode::GetTotalTimeLessChildren(void) __ptr64
+?GetTotalTimeSampled@CVProfile@@QEAANXZ	public: double __cdecl CVProfile::GetTotalTimeSampled(void) __ptr64
+?GetUniqueNodeID@CVProfNode@@AEBAHXZ	private: int __cdecl CVProfNode::GetUniqueNodeID(void)const __ptr64
+?HideBudgetGroup@CVProfile@@QEAAXH_N@Z	public: void __cdecl CVProfile::HideBudgetGroup(int,bool) __ptr64
+?HideBudgetGroup@CVProfile@@QEAAXPEBD_N@Z	public: void __cdecl CVProfile::HideBudgetGroup(char const * __ptr64,bool) __ptr64
+?InTargetThread@CVProfile@@QEAA_NXZ	public: bool __cdecl CVProfile::InTargetThread(void) __ptr64
+?Init@CClockSpeedInit@@SAXXZ	public: static void __cdecl CClockSpeedInit::Init(void)
+?Init@CThread@@MEAA_NXZ	protected: virtual bool __cdecl CThread::Init(void) __ptr64
+?IsAlive@CThread@@QEAA_NXZ	public: bool __cdecl CThread::IsAlive(void) __ptr64
+?IsEnabled@CVProfile@@QEBA_NXZ	public: bool __cdecl CVProfile::IsEnabled(void)const __ptr64
+?IsThreadRunning@CThread@@MEAA_NXZ	protected: virtual bool __cdecl CThread::IsThreadRunning(void) __ptr64
+?Join@CThread@@QEAA_NI@Z	public: bool __cdecl CThread::Join(unsigned int) __ptr64
+?Lock@CThreadFastMutex@@AECAX_KI@Z	private: void __cdecl CThreadFastMutex::Lock(unsigned __int64,unsigned int)volatile __ptr64
+?Lock@CThreadFullMutex@@QEAAXI@Z	public: void __cdecl CThreadFullMutex::Lock(unsigned int) __ptr64
+?Lock@CThreadFullMutex@@QEAAXXZ	public: void __cdecl CThreadFullMutex::Lock(void) __ptr64
+?Lock@CThreadMutex@@QEAAXXZ	public: void __cdecl CThreadMutex::Lock(void) __ptr64
+?Lock@CThreadMutex@@QEBAXXZ	public: void __cdecl CThreadMutex::Lock(void)const __ptr64
+?LockForRead@CThreadRWLock@@QEAAXXZ	public: void __cdecl CThreadRWLock::LockForRead(void) __ptr64
+?LockForRead@CThreadRWLock@@QEBAXXZ	public: void __cdecl CThreadRWLock::LockForRead(void)const __ptr64
+?LockForRead@CThreadSpinRWLock@@QEAAXXZ	public: void __cdecl CThreadSpinRWLock::LockForRead(void) __ptr64
+?LockForRead@CThreadSpinRWLock@@QEBAXXZ	public: void __cdecl CThreadSpinRWLock::LockForRead(void)const __ptr64
+?LockForWrite@CThreadRWLock@@QEAAXXZ	public: void __cdecl CThreadRWLock::LockForWrite(void) __ptr64
+?LockForWrite@CThreadRWLock@@QEBAXXZ	public: void __cdecl CThreadRWLock::LockForWrite(void)const __ptr64
+?LockForWrite@CThreadSpinRWLock@@QEAAXXZ	public: void __cdecl CThreadSpinRWLock::LockForWrite(void) __ptr64
+?LockForWrite@CThreadSpinRWLock@@QEBAXXZ	public: void __cdecl CThreadSpinRWLock::LockForWrite(void)const __ptr64
+?MarkFrame@CVProfNode@@QEAAXXZ	public: void __cdecl CVProfNode::MarkFrame(void) __ptr64
+?MarkFrame@CVProfile@@QEAAXXZ	public: void __cdecl CVProfile::MarkFrame(void) __ptr64
+?NumFramesSampled@CVProfile@@QEAAHXZ	public: int __cdecl CVProfile::NumFramesSampled(void) __ptr64
+?OnExit@CThread@@MEAAXXZ	protected: virtual void __cdecl CThread::OnExit(void) __ptr64
+?OutputReport@CVProfile@@QEAAXHPEBDH@Z	public: void __cdecl CVProfile::OutputReport(int,char const * __ptr64,int) __ptr64
+?PMEEnable@CVProfile@@QEAAX_N@Z	public: void __cdecl CVProfile::PMEEnable(bool) __ptr64
+?PMEInitialized@CVProfile@@QEAAX_N@Z	public: void __cdecl CVProfile::PMEInitialized(bool) __ptr64
+?Pause@CVProfNode@@QEAAXXZ	public: void __cdecl CVProfNode::Pause(void) __ptr64
+?Pause@CVProfile@@QEAAXXZ	public: void __cdecl CVProfile::Pause(void) __ptr64
+?PeekCall@CWorkerThread@@QEAA_NPEAIPEAPEAVCFunctor@@@Z	public: bool __cdecl CWorkerThread::PeekCall(unsigned int * __ptr64,class CFunctor * __ptr64 * __ptr64) __ptr64
+?PopGroup@CVProfile@@QEAAXXZ	public: void __cdecl CVProfile::PopGroup(void) __ptr64
+?PushGroup@CVProfile@@QEAAXH@Z	public: void __cdecl CVProfile::PushGroup(int) __ptr64
+?RegisterNumBudgetGroupsChangedCallBack@CVProfile@@QEAAXP6AXXZ@Z	public: void __cdecl CVProfile::RegisterNumBudgetGroupsChangedCallBack(void (__cdecl*)(void)) __ptr64
+?Release@CThreadFullMutex@@QEAA_NXZ	public: bool __cdecl CThreadFullMutex::Release(void) __ptr64
+?Release@CThreadSemaphore@@QEAA_NJPEAJ@Z	public: bool __cdecl CThreadSemaphore::Release(long,long * __ptr64) __ptr64
+?ReleaseParentStackReferences@CStackTop_ReferenceParentStack@@QEAAXXZ	public: void __cdecl CStackTop_ReferenceParentStack::ReleaseParentStackReferences(void) __ptr64
+?Reply@CWorkerThread@@QEAAXI@Z	public: void __cdecl CWorkerThread::Reply(unsigned int) __ptr64
+?Reset@CThreadEvent@@QEAA_NXZ	public: bool __cdecl CThreadEvent::Reset(void) __ptr64
+?Reset@CVProfNode@@QEAAXXZ	public: void __cdecl CVProfNode::Reset(void) __ptr64
+?Reset@CVProfile@@QEAAXXZ	public: void __cdecl CVProfile::Reset(void) __ptr64
+?ResetCounters@CVProfile@@QEAAXW4CounterGroup_t@@@Z	public: void __cdecl CVProfile::ResetCounters(enum CounterGroup_t) __ptr64
+?ResetPeak@CVProfNode@@QEAAXXZ	public: void __cdecl CVProfNode::ResetPeak(void) __ptr64
+?ResetPeaks@CVProfile@@QEAAXXZ	public: void __cdecl CVProfile::ResetPeaks(void) __ptr64
+?Resume@CThread@@QEAAIXZ	public: unsigned int __cdecl CThread::Resume(void) __ptr64
+?Resume@CVProfNode@@QEAAXXZ	public: void __cdecl CVProfNode::Resume(void) __ptr64
+?Resume@CVProfile@@QEAAXXZ	public: void __cdecl CVProfile::Resume(void) __ptr64
+?ResumeCooperative@CThread@@QEAAXXZ	public: void __cdecl CThread::ResumeCooperative(void) __ptr64
+?Set@CThreadEvent@@QEAA_NXZ	public: bool __cdecl CThreadEvent::Set(void) __ptr64
+?Set@CThreadLocalBase@@QEAAXPEAX@Z	public: void __cdecl CThreadLocalBase::Set(void * __ptr64) __ptr64
+?SetBudgetGroupID@CVProfNode@@QEAAXH@Z	public: void __cdecl CVProfNode::SetBudgetGroupID(int) __ptr64
+?SetClientData@CVProfNode@@QEAAXH@Z	public: void __cdecl CVProfNode::SetClientData(int) __ptr64
+?SetCurFrameTime@CVProfNode@@QEAAXK@Z	public: void __cdecl CVProfNode::SetCurFrameTime(unsigned long) __ptr64
+?SetName@CThread@@QEAAXPEBD@Z	public: void __cdecl CThread::SetName(char const * __ptr64) __ptr64
+?SetOutputStream@CVProfile@@QEAAXP6AXPEBDZZ@Z	public: void __cdecl CVProfile::SetOutputStream(void (__cdecl*)(char const * __ptr64,...)) __ptr64
+?SetPriority@CThread@@QEAA_NH@Z	public: bool __cdecl CThread::SetPriority(int) __ptr64
+?SetTargetThreadId@CVProfile@@QEAAX_K@Z	public: void __cdecl CVProfile::SetTargetThreadId(unsigned __int64) __ptr64
+?SetTrace@CThreadFullMutex@@QEAAX_N@Z	public: void __cdecl CThreadFullMutex::SetTrace(bool) __ptr64
+?SetTrace@CThreadMutex@@QEAAX_N@Z	public: void __cdecl CThreadMutex::SetTrace(bool) __ptr64
+?SetUniqueNodeID@CVProfNode@@AEAAXH@Z	private: void __cdecl CVProfNode::SetUniqueNodeID(int) __ptr64
+?Sleep@CThread@@SAXI@Z	public: static void __cdecl CThread::Sleep(unsigned int)
+?SpinLockForWrite@CThreadSpinRWLock@@AEAAXI@Z	private: void __cdecl CThreadSpinRWLock::SpinLockForWrite(unsigned int) __ptr64
+?Start@CThread@@UEAA_NI@Z	public: virtual bool __cdecl CThread::Start(unsigned int) __ptr64
+?Start@CVProfile@@QEAAXXZ	public: void __cdecl CVProfile::Start(void) __ptr64
+?Stop@CThread@@QEAAXH@Z	public: void __cdecl CThread::Stop(int) __ptr64
+?Stop@CVProfile@@QEAAXXZ	public: void __cdecl CVProfile::Stop(void) __ptr64
+?SumTimes@CVProfile@@IEAAXPEAVCVProfNode@@H@Z	protected: void __cdecl CVProfile::SumTimes(class CVProfNode * __ptr64,int) __ptr64
+?SumTimes@CVProfile@@IEAAXPEBDH@Z	protected: void __cdecl CVProfile::SumTimes(char const * __ptr64,int) __ptr64
+?Suspend@CThread@@QEAAIXZ	public: unsigned int __cdecl CThread::Suspend(void) __ptr64
+?SuspendCooperative@CThread@@QEAAXXZ	public: void __cdecl CThread::SuspendCooperative(void) __ptr64
+?Term@CVProfile@@QEAAXXZ	public: void __cdecl CVProfile::Term(void) __ptr64
+?Terminate@CThread@@QEAA_NH@Z	public: bool __cdecl CThread::Terminate(int) __ptr64
+?ThreadProc@CThread@@CAIPEAX@Z	private: static unsigned int __cdecl CThread::ThreadProc(void * __ptr64)
+?TryLock@CThreadMutex@@QEAA_NXZ	public: bool __cdecl CThreadMutex::TryLock(void) __ptr64
+?TryLock@CThreadMutex@@QEBA_NXZ	public: bool __cdecl CThreadMutex::TryLock(void)const __ptr64
+?TryLockForRead@CThreadSpinRWLock@@QEAA_NXZ	public: bool __cdecl CThreadSpinRWLock::TryLockForRead(void) __ptr64
+?TryLockForRead@CThreadSpinRWLock@@QEBA_NXZ	public: bool __cdecl CThreadSpinRWLock::TryLockForRead(void)const __ptr64
+?TryLockForWrite@CThreadSpinRWLock@@AEAA_NI@Z	private: bool __cdecl CThreadSpinRWLock::TryLockForWrite(unsigned int) __ptr64
+?TryLockForWrite@CThreadSpinRWLock@@QEAA_NXZ	public: bool __cdecl CThreadSpinRWLock::TryLockForWrite(void) __ptr64
+?TryLockForWrite@CThreadSpinRWLock@@QEBA_NXZ	public: bool __cdecl CThreadSpinRWLock::TryLockForWrite(void)const __ptr64
+?Unlock@CThreadFullMutex@@QEAAXXZ	public: void __cdecl CThreadFullMutex::Unlock(void) __ptr64
+?Unlock@CThreadMutex@@QEAAXXZ	public: void __cdecl CThreadMutex::Unlock(void) __ptr64
+?Unlock@CThreadMutex@@QEBAXXZ	public: void __cdecl CThreadMutex::Unlock(void)const __ptr64
+?UnlockRead@CThreadRWLock@@QEAAXXZ	public: void __cdecl CThreadRWLock::UnlockRead(void) __ptr64
+?UnlockRead@CThreadRWLock@@QEBAXXZ	public: void __cdecl CThreadRWLock::UnlockRead(void)const __ptr64
+?UnlockRead@CThreadSpinRWLock@@QEAAXXZ	public: void __cdecl CThreadSpinRWLock::UnlockRead(void) __ptr64
+?UnlockRead@CThreadSpinRWLock@@QEBAXXZ	public: void __cdecl CThreadSpinRWLock::UnlockRead(void)const __ptr64
+?UnlockWrite@CThreadRWLock@@QEAAXXZ	public: void __cdecl CThreadRWLock::UnlockWrite(void) __ptr64
+?UnlockWrite@CThreadRWLock@@QEBAXXZ	public: void __cdecl CThreadRWLock::UnlockWrite(void)const __ptr64
+?UnlockWrite@CThreadSpinRWLock@@QEAAXXZ	public: void __cdecl CThreadSpinRWLock::UnlockWrite(void) __ptr64
+?UnlockWrite@CThreadSpinRWLock@@QEBAXXZ	public: void __cdecl CThreadSpinRWLock::UnlockWrite(void)const __ptr64
+?UsePME@CVProfile@@QEAA_NXZ	public: bool __cdecl CVProfile::UsePME(void) __ptr64
+?VTuneGroupEnabled@CVProfile@@IEAA_NXZ	protected: bool __cdecl CVProfile::VTuneGroupEnabled(void) __ptr64
+?VTuneGroupID@CVProfile@@IEAAHXZ	protected: int __cdecl CVProfile::VTuneGroupID(void) __ptr64
+?Wait@CThreadEvent@@QEAA_NI@Z	public: bool __cdecl CThreadEvent::Wait(unsigned int) __ptr64
+?Wait@CThreadSyncObject@@QEAA_NI@Z	public: bool __cdecl CThreadSyncObject::Wait(unsigned int) __ptr64
+?WaitForCall@CWorkerThread@@QEAA_NIPEAI@Z	public: bool __cdecl CWorkerThread::WaitForCall(unsigned int,unsigned int * __ptr64) __ptr64
+?WaitForCall@CWorkerThread@@QEAA_NPEAI@Z	public: bool __cdecl CWorkerThread::WaitForCall(unsigned int * __ptr64) __ptr64
+?WaitForCreateComplete@CThread@@IEAA_NPEAVCThreadEvent@@@Z	protected: bool __cdecl CThread::WaitForCreateComplete(class CThreadEvent * __ptr64) __ptr64
+?WaitForRead@CThreadRWLock@@AEAAXXZ	private: void __cdecl CThreadRWLock::WaitForRead(void) __ptr64
+?WaitForReply@CWorkerThread@@IEAAHIP6AIHPEBQEAVCThreadEvent@@HI@Z@Z	protected: int __cdecl CWorkerThread::WaitForReply(unsigned int,unsigned int (__cdecl*)(int,class CThreadEvent * __ptr64 const * __ptr64,int,unsigned int)) __ptr64
+?WaitForReply@CWorkerThread@@QEAAHI@Z	public: int __cdecl CWorkerThread::WaitForReply(unsigned int) __ptr64
+?Yield@CThread@@SAXXZ	public: static void __cdecl CThread::Yield(void)
+AreAllAssertsDisabled	AreAllAssertsDisabled
+AssertValidStringPtr	AssertValidStringPtr
+AutoWriteMiniDumpUsingExceptionInfo	AutoWriteMiniDumpUsingExceptionInfo
+COM_TimestampedLog	COM_TimestampedLog
+CallAssertFailedNotifyFunc	CallAssertFailedNotifyFunc
+CatchAndWriteMiniDump	CatchAndWriteMiniDump
+CatchAndWriteMiniDumpEx	CatchAndWriteMiniDumpEx
+CatchAndWriteMiniDumpExForVoidPtrFn	CatchAndWriteMiniDumpExForVoidPtrFn
+CatchAndWriteMiniDumpExReturnsInt	CatchAndWriteMiniDumpExReturnsInt
+CatchAndWriteMiniDumpForVoidPtrFn	CatchAndWriteMiniDumpForVoidPtrFn
+ColorSpewMessage	ColorSpewMessage
+ColorSpewMessage2	ColorSpewMessage2
+CommandLine_Tier0	CommandLine_Tier0
+ConColorMsg	ConColorMsg
+ConDColorMsg	ConDColorMsg
+ConDLog	ConDLog
+ConDMsg	ConDMsg
+ConDWarning	ConDWarning
+ConLog	ConLog
+ConMsg	ConMsg
+ConWarning	ConWarning
+CrackSmokingCompiler	CrackSmokingCompiler
+CreateSimpleThread	CreateSimpleThread
+DLog	DLog
+DMsg	DMsg
+DWarning	DWarning
+DeclareCurrentThreadIsMainThread	DeclareCurrentThreadIsMainThread
+DecodeBinaryFromString	DecodeBinaryFromString
+DefaultSpewFunc	DefaultSpewFunc
+DefaultSpewFuncAbortOnAsserts	DefaultSpewFuncAbortOnAsserts
+DevLog	DevLog
+DevMsg	DevMsg
+DevWarning	DevWarning
+DoNewAssertDialog	DoNewAssertDialog
+ETWBegin	ETWBegin
+ETWEnd	ETWEnd
+ETWGetRenderFrameNumber	ETWGetRenderFrameNumber
+ETWKeyDown	ETWKeyDown
+ETWMark	ETWMark
+ETWMark1F	ETWMark1F
+ETWMark1I	ETWMark1I
+ETWMark1S	ETWMark1S
+ETWMark2F	ETWMark2F
+ETWMark2I	ETWMark2I
+ETWMark2S	ETWMark2S
+ETWMark3F	ETWMark3F
+ETWMark3I	ETWMark3I
+ETWMark4F	ETWMark4F
+ETWMark4I	ETWMark4I
+ETWMarkPrintf	ETWMarkPrintf
+ETWMouseDown	ETWMouseDown
+ETWMouseMove	ETWMouseMove
+ETWMouseUp	ETWMouseUp
+ETWMouseWheel	ETWMouseWheel
+ETWReadPacket	ETWReadPacket
+ETWRenderFrameMark	ETWRenderFrameMark
+ETWSendPacket	ETWSendPacket
+ETWSimFrameMark	ETWSimFrameMark
+ETWThrottled	ETWThrottled
+EnableCrashingOnCrashes	EnableCrashingOnCrashes
+EncodeBinaryToString	EncodeBinaryToString
+Error	Error
+ErrorV	ErrorV
+GetCPUFrequencyResults	GetCPUFrequencyResults
+GetCPUInformation	GetCPUInformation
+GetCPUUsage	GetCPUUsage
+GetCallStack	GetCallStack
+GetCallStack_Fast	GetCallStack_Fast
+GetCurrentDate	GetCurrentDate
+GetFileAndLineFromAddress	GetFileAndLineFromAddress
+GetMemoryInformation	GetMemoryInformation
+GetModuleNameFromAddress	GetModuleNameFromAddress
+GetSpewOutputColor	GetSpewOutputColor
+GetSpewOutputFunc	GetSpewOutputFunc
+GetSpewOutputGroup	GetSpewOutputGroup
+GetSpewOutputLevel	GetSpewOutputLevel
+GetSymbolNameFromAddress	GetSymbolNameFromAddress
+GetThreadedLoadLibraryFunc	GetThreadedLoadLibraryFunc
+HushAsserts	HushAsserts
+InitPME	InitPME
+InstallProgressReportHandler	InstallProgressReportHandler
+Is64BitOS	Is64BitOS
+IsSpewActive	IsSpewActive
+Log	Log
+LogV	LogV
+MemAllocOOMError	MemAllocOOMError
+MemAllocScratch	MemAllocScratch
+MemFreeScratch	MemFreeScratch
+MinidumpSetUnhandledExceptionFunction	MinidumpSetUnhandledExceptionFunction
+MinidumpUserStreamInfoAppend	MinidumpUserStreamInfoAppend
+MinidumpUserStreamInfoGet	MinidumpUserStreamInfoGet
+MinidumpUserStreamInfoSetHeader	MinidumpUserStreamInfoSetHeader
+Msg	Msg
+MsgV	MsgV
+NetLog	NetLog
+NetMsg	NetMsg
+NetWarning	NetWarning
+Plat_Alloc	Plat_Alloc
+Plat_ApplyHardwareDataBreakpointsToNewThread	Plat_ApplyHardwareDataBreakpointsToNewThread
+Plat_BeginWatchdogTimer	Plat_BeginWatchdogTimer
+Plat_DebugString	Plat_DebugString
+Plat_EndWatchdogTimer	Plat_EndWatchdogTimer
+Plat_ExitProcess	Plat_ExitProcess
+Plat_ExitProcessWithError	Plat_ExitProcessWithError
+Plat_FastVerifyHardwareKey	Plat_FastVerifyHardwareKey
+Plat_FileExists	Plat_FileExists
+Plat_FloatTime	Plat_FloatTime
+Plat_Free	Plat_Free
+Plat_GetCommandLine	Plat_GetCommandLine
+Plat_GetCommandLineA	Plat_GetCommandLineA
+Plat_GetEnv	Plat_GetEnv
+Plat_GetExecutablePath	Plat_GetExecutablePath
+Plat_GetMemPageSize	Plat_GetMemPageSize
+Plat_GetModuleFilename	Plat_GetModuleFilename
+Plat_GetPagedPoolInfo	Plat_GetPagedPoolInfo
+Plat_GetWatchdogTime	Plat_GetWatchdogTime
+Plat_IsInBenchmarkMode	Plat_IsInBenchmarkMode
+Plat_IsInDebugSession	Plat_IsInDebugSession
+Plat_MSTime	Plat_MSTime
+Plat_Realloc	Plat_Realloc
+Plat_SetAllocErrorFn	Plat_SetAllocErrorFn
+Plat_SetBenchmarkMode	Plat_SetBenchmarkMode
+Plat_SetExitProcessWithErrorCB	Plat_SetExitProcessWithErrorCB
+Plat_SetHardwareDataBreakpoint	Plat_SetHardwareDataBreakpoint
+Plat_SetWatchdogHandlerFunction	Plat_SetWatchdogHandlerFunction
+Plat_SimpleLog	Plat_SimpleLog
+Plat_USTime	Plat_USTime
+Plat_VerifyHardwareKey	Plat_VerifyHardwareKey
+Plat_VerifyHardwareKeyDriver	Plat_VerifyHardwareKeyDriver
+Plat_VerifyHardwareKeyPrompt	Plat_VerifyHardwareKeyPrompt
+Plat_chdir	Plat_chdir
+Plat_ctime	Plat_ctime
+Plat_getwd	Plat_getwd
+Plat_gmtime	Plat_gmtime
+Plat_localtime	Plat_localtime
+Plat_timegm	Plat_timegm
+PreloadStackInformation	PreloadStackInformation
+ReleaseThreadHandle	ReleaseThreadHandle
+ReportProgress	ReportProgress
+RunTSListTests	RunTSListTests
+RunTSQueueTests	RunTSQueueTests
+SecureRandomBytes	SecureRandomBytes
+SetAllAssertsDisabled	SetAllAssertsDisabled
+SetAssertFailedNotifyFunc	SetAssertFailedNotifyFunc
+SetCPUMonitoringInterval	SetCPUMonitoringInterval
+SetMiniDumpFunction	SetMiniDumpFunction
+SetMinidumpComment	SetMinidumpComment
+SetMinidumpFilenamePrefix	SetMinidumpFilenamePrefix
+SetStackTranslationSymbolSearchPath	SetStackTranslationSymbolSearchPath
+SetThreadedLoadLibraryFunc	SetThreadedLoadLibraryFunc
+SetupWin32ConsoleIO	SetupWin32ConsoleIO
+ShouldUseNewAssertDialog	ShouldUseNewAssertDialog
+ShutdownPME	ShutdownPME
+SpewActivate	SpewActivate
+SpewOutputFunc	SpewOutputFunc
+StackToolsNotify_LoadedLibrary	StackToolsNotify_LoadedLibrary
+TelemetrySetLevel	TelemetrySetLevel
+TelemetryTick	TelemetryTick
+ThreadDetach	ThreadDetach
+ThreadGetCurrentHandle	ThreadGetCurrentHandle
+ThreadGetCurrentId	ThreadGetCurrentId
+ThreadGetPriority	ThreadGetPriority
+ThreadInMainThread	ThreadInMainThread
+ThreadInterlockedAssignIf128	ThreadInterlockedAssignIf128
+ThreadJoin	ThreadJoin
+ThreadSetAffinity	ThreadSetAffinity
+ThreadSetDebugName	ThreadSetDebugName
+ThreadSetPriority	ThreadSetPriority
+ThreadSleep	ThreadSleep
+ThreadWaitForObjects	ThreadWaitForObjects
+TranslateStackInfo	TranslateStackInfo
+VoidFnPtrLookup_Tier0	VoidFnPtrLookup_Tier0
+Warning	Warning
+WarningV	WarningV
+WriteMiniDump	WriteMiniDump
+WriteMiniDumpUsingExceptionInfo	WriteMiniDumpUsingExceptionInfo
+_AssertValidReadPtr	_AssertValidReadPtr
+_AssertValidReadWritePtr	_AssertValidReadWritePtr
+_AssertValidWritePtr	_AssertValidWritePtr
+_DSpewMessage	_DSpewMessage
+_ExitOnFatalAssert	_ExitOnFatalAssert
+_SpewInfo	_SpewInfo
+_SpewMessage	_SpewMessage
+__IMPORT_DESCRIPTOR_tier0	__IMPORT_DESCRIPTOR_tier0
+__NULL_IMPORT_DESCRIPTOR	__NULL_IMPORT_DESCRIPTOR
+__imp_??0CCallStackStorage@@QEAA@AEBV0@@Z	public: __cdecl CCallStackStorage::CCallStackStorage(class CCallStackStorage const & __ptr64) __ptr64
+__imp_??0CCallStackStorage@@QEAA@P6AHPEAPEAXHH@ZI@Z	public: __cdecl CCallStackStorage::CCallStackStorage(int (__cdecl*)(void * __ptr64 * __ptr64,int,int),unsigned int) __ptr64
+__imp_??0CClockSpeedInit@@QEAA@XZ	public: __cdecl CClockSpeedInit::CClockSpeedInit(void) __ptr64
+__imp_??0CStackTop_CopyParentStack@@QEAA@PEBQEAXH@Z	public: __cdecl CStackTop_CopyParentStack::CStackTop_CopyParentStack(void * __ptr64 const * __ptr64,int) __ptr64
+__imp_??0CStackTop_ReferenceParentStack@@QEAA@PEBQEAXH@Z	public: __cdecl CStackTop_ReferenceParentStack::CStackTop_ReferenceParentStack(void * __ptr64 const * __ptr64,int) __ptr64
+__imp_??0CThread@@QEAA@XZ	public: __cdecl CThread::CThread(void) __ptr64
+__imp_??0CThreadEvent@@QEAA@PEAX@Z	public: __cdecl CThreadEvent::CThreadEvent(void * __ptr64) __ptr64
+__imp_??0CThreadEvent@@QEAA@_N@Z	public: __cdecl CThreadEvent::CThreadEvent(bool) __ptr64
+__imp_??0CThreadFullMutex@@QEAA@_NPEBD@Z	public: __cdecl CThreadFullMutex::CThreadFullMutex(bool,char const * __ptr64) __ptr64
+__imp_??0CThreadLocalBase@@QEAA@XZ	public: __cdecl CThreadLocalBase::CThreadLocalBase(void) __ptr64
+__imp_??0CThreadMutex@@QEAA@XZ	public: __cdecl CThreadMutex::CThreadMutex(void) __ptr64
+__imp_??0CThreadRWLock@@QEAA@XZ	public: __cdecl CThreadRWLock::CThreadRWLock(void) __ptr64
+__imp_??0CThreadSemaphore@@QEAA@JJ@Z	public: __cdecl CThreadSemaphore::CThreadSemaphore(long,long) __ptr64
+__imp_??0CThreadSpinRWLock@@QEAA@XZ	public: __cdecl CThreadSpinRWLock::CThreadSpinRWLock(void) __ptr64
+__imp_??0CThreadSyncObject@@IEAA@XZ	protected: __cdecl CThreadSyncObject::CThreadSyncObject(void) __ptr64
+__imp_??0CVProfNode@@QEAA@PEBDHPEAV0@0H@Z	public: __cdecl CVProfNode::CVProfNode(char const * __ptr64,int,class CVProfNode * __ptr64,char const * __ptr64,int) __ptr64
+__imp_??0CVProfile@@QEAA@XZ	public: __cdecl CVProfile::CVProfile(void) __ptr64
+__imp_??0CValidatableThread@@QEAA@XZ	public: __cdecl CValidatableThread::CValidatableThread(void) __ptr64
+__imp_??0CWorkerThread@@QEAA@XZ	public: __cdecl CWorkerThread::CWorkerThread(void) __ptr64
+__imp_??1CStackTop_CopyParentStack@@QEAA@XZ	public: __cdecl CStackTop_CopyParentStack::~CStackTop_CopyParentStack(void) __ptr64
+__imp_??1CStackTop_ReferenceParentStack@@QEAA@XZ	public: __cdecl CStackTop_ReferenceParentStack::~CStackTop_ReferenceParentStack(void) __ptr64
+__imp_??1CThread@@UEAA@XZ	public: virtual __cdecl CThread::~CThread(void) __ptr64
+__imp_??1CThreadEvent@@QEAA@XZ	public: __cdecl CThreadEvent::~CThreadEvent(void) __ptr64
+__imp_??1CThreadFullMutex@@QEAA@XZ	public: __cdecl CThreadFullMutex::~CThreadFullMutex(void) __ptr64
+__imp_??1CThreadLocalBase@@QEAA@XZ	public: __cdecl CThreadLocalBase::~CThreadLocalBase(void) __ptr64
+__imp_??1CThreadMutex@@QEAA@XZ	public: __cdecl CThreadMutex::~CThreadMutex(void) __ptr64
+__imp_??1CThreadRWLock@@QEAA@XZ	public: __cdecl CThreadRWLock::~CThreadRWLock(void) __ptr64
+__imp_??1CThreadSemaphore@@QEAA@XZ	public: __cdecl CThreadSemaphore::~CThreadSemaphore(void) __ptr64
+__imp_??1CThreadSyncObject@@QEAA@XZ	public: __cdecl CThreadSyncObject::~CThreadSyncObject(void) __ptr64
+__imp_??1CVProfNode@@QEAA@XZ	public: __cdecl CVProfNode::~CVProfNode(void) __ptr64
+__imp_??1CVProfile@@QEAA@XZ	public: __cdecl CVProfile::~CVProfile(void) __ptr64
+__imp_??1CValidatableThread@@UEAA@XZ	public: virtual __cdecl CValidatableThread::~CValidatableThread(void) __ptr64
+__imp_??1CWorkerThread@@UEAA@XZ	public: virtual __cdecl CWorkerThread::~CWorkerThread(void) __ptr64
+__imp_??4CCallStackStorage@@QEAAAEAV0@AEBV0@@Z	public: class CCallStackStorage & __ptr64 __cdecl CCallStackStorage::operator=(class CCallStackStorage const & __ptr64) __ptr64
+__imp_??4CClockSpeedInit@@QEAAAEAV0@$$QEAV0@@Z	public: class CClockSpeedInit & __ptr64 __cdecl CClockSpeedInit::operator=(class CClockSpeedInit && __ptr64) __ptr64
+__imp_??4CClockSpeedInit@@QEAAAEAV0@AEBV0@@Z	public: class CClockSpeedInit & __ptr64 __cdecl CClockSpeedInit::operator=(class CClockSpeedInit const & __ptr64) __ptr64
+__imp_??4CStackTop_Base@@QEAAAEAV0@$$QEAV0@@Z	public: class CStackTop_Base & __ptr64 __cdecl CStackTop_Base::operator=(class CStackTop_Base && __ptr64) __ptr64
+__imp_??4CStackTop_Base@@QEAAAEAV0@AEBV0@@Z	public: class CStackTop_Base & __ptr64 __cdecl CStackTop_Base::operator=(class CStackTop_Base const & __ptr64) __ptr64
+__imp_??4CStackTop_CopyParentStack@@QEAAAEAV0@AEBV0@@Z	public: class CStackTop_CopyParentStack & __ptr64 __cdecl CStackTop_CopyParentStack::operator=(class CStackTop_CopyParentStack const & __ptr64) __ptr64
+__imp_??4CStackTop_ReferenceParentStack@@QEAAAEAV0@AEBV0@@Z	public: class CStackTop_ReferenceParentStack & __ptr64 __cdecl CStackTop_ReferenceParentStack::operator=(class CStackTop_ReferenceParentStack const & __ptr64) __ptr64
+__imp_??4CThreadLocalBase@@QEAAAEAV0@AEBV0@@Z	public: class CThreadLocalBase & __ptr64 __cdecl CThreadLocalBase::operator=(class CThreadLocalBase const & __ptr64) __ptr64
+__imp_??4CVProfNode@@QEAAAEAV0@AEBV0@@Z	public: class CVProfNode & __ptr64 __cdecl CVProfNode::operator=(class CVProfNode const & __ptr64) __ptr64
+__imp_??4CVProfile@@QEAAAEAV0@AEBV0@@Z	public: class CVProfile & __ptr64 __cdecl CVProfile::operator=(class CVProfile const & __ptr64) __ptr64
+__imp_??7CThreadSyncObject@@QEBA_NXZ	public: bool __cdecl CThreadSyncObject::operator!(void)const __ptr64
+__imp_??BCThreadSyncObject@@QEAAPEAXXZ	public: __cdecl CThreadSyncObject::operator void * __ptr64(void) __ptr64
+__imp_??_7CThread@@6B@	const CThread::`vftable'
+__imp_??_7CValidatableThread@@6B@	const CValidatableThread::`vftable'
+__imp_??_7CWorkerThread@@6B@	const CWorkerThread::`vftable'
+__imp_??_FCCallStackStorage@@QEAAXXZ	public: void __cdecl CCallStackStorage::`default constructor closure'(void) __ptr64
+__imp_??_FCStackTop_ReferenceParentStack@@QEAAXXZ	public: void __cdecl CStackTop_ReferenceParentStack::`default constructor closure'(void) __ptr64
+__imp_??_FCThreadEvent@@QEAAXXZ	public: void __cdecl CThreadEvent::`default constructor closure'(void) __ptr64
+__imp_??_FCThreadFullMutex@@QEAAXXZ	public: void __cdecl CThreadFullMutex::`default constructor closure'(void) __ptr64
+__imp_?AddBudgetGroupName@CVProfile@@IEAAHPEBDH@Z	protected: int __cdecl CVProfile::AddBudgetGroupName(char const * __ptr64,int) __ptr64
+__imp_?AssertOwnedByCurrentThread@CThreadFullMutex@@QEAA_NXZ	public: bool __cdecl CThreadFullMutex::AssertOwnedByCurrentThread(void) __ptr64
+__imp_?AssertOwnedByCurrentThread@CThreadMutex@@QEAA_NXZ	public: bool __cdecl CThreadMutex::AssertOwnedByCurrentThread(void) __ptr64
+__imp_?AssertUseable@CThreadSyncObject@@IEAAXXZ	protected: void __cdecl CThreadSyncObject::AssertUseable(void) __ptr64
+__imp_?AssignIf@CThreadSpinRWLock@@AEAA_NAEBULockInfo_t@1@0@Z	private: bool __cdecl CThreadSpinRWLock::AssignIf(struct CThreadSpinRWLock::LockInfo_t const & __ptr64,struct CThreadSpinRWLock::LockInfo_t const & __ptr64) __ptr64
+__imp_?AtRoot@CVProfile@@QEBA_NXZ	public: bool __cdecl CVProfile::AtRoot(void)const __ptr64
+__imp_?BWaitForThreadSuspendCooperative@CThread@@QEAAXXZ	public: void __cdecl CThread::BWaitForThreadSuspendCooperative(void) __ptr64
+__imp_?BoostPriority@CWorkerThread@@QEAAHXZ	public: int __cdecl CWorkerThread::BoostPriority(void) __ptr64
+__imp_?BudgetGroupNameToBudgetGroupID@CVProfile@@QEAAHPEBD@Z	public: int __cdecl CVProfile::BudgetGroupNameToBudgetGroupID(char const * __ptr64) __ptr64
+__imp_?BudgetGroupNameToBudgetGroupID@CVProfile@@QEAAHPEBDH@Z	public: int __cdecl CVProfile::BudgetGroupNameToBudgetGroupID(char const * __ptr64,int) __ptr64
+__imp_?BudgetGroupNameToBudgetGroupIDNoCreate@CVProfile@@QEAAHPEBD@Z	public: int __cdecl CVProfile::BudgetGroupNameToBudgetGroupIDNoCreate(char const * __ptr64) __ptr64
+__imp_?CalcStackDepth@CThread@@QEAA_KPEAX@Z	public: unsigned __int64 __cdecl CThread::CalcStackDepth(void * __ptr64) __ptr64
+__imp_?Call@CWorkerThread@@IEAAHII_NP6AIHPEBQEAVCThreadEvent@@HI@ZPEAVCFunctor@@@Z	protected: int __cdecl CWorkerThread::Call(unsigned int,unsigned int,bool,unsigned int (__cdecl*)(int,class CThreadEvent * __ptr64 const * __ptr64,int,unsigned int),class CFunctor * __ptr64) __ptr64
+__imp_?CallMaster@CWorkerThread@@QEAAHII@Z	public: int __cdecl CWorkerThread::CallMaster(unsigned int,unsigned int) __ptr64
+__imp_?CallWorker@CWorkerThread@@QEAAHII_NPEAVCFunctor@@@Z	public: int __cdecl CWorkerThread::CallWorker(unsigned int,unsigned int,bool,class CFunctor * __ptr64) __ptr64
+__imp_?Check@CThreadEvent@@QEAA_NXZ	public: bool __cdecl CThreadEvent::Check(void) __ptr64
+__imp_?Cleanup@CThread@@IEAAXXZ	protected: void __cdecl CThread::Cleanup(void) __ptr64
+__imp_?ClearPrevTime@CVProfNode@@QEAAXXZ	public: void __cdecl CVProfNode::ClearPrevTime(void) __ptr64
+__imp_?ConColorMsg@@YAXAEBVColor@@PEBDZZ	void __cdecl ConColorMsg(class Color const & __ptr64,char const * __ptr64,...)
+__imp_?ConLog@@YAXPEBDZZ	void __cdecl ConLog(char const * __ptr64,...)
+__imp_?ConMsg@@YAXPEBDZZ	void __cdecl ConMsg(char const * __ptr64,...)
+__imp_?ConWarning@@YAXPEBDZZ	void __cdecl ConWarning(char const * __ptr64,...)
+__imp_?CreateSimpleThread@@YAPEAUThreadHandle_t__@@P6A_KPEAX@Z0PEA_KI@Z	struct ThreadHandle_t__ * __ptr64 __cdecl CreateSimpleThread(unsigned __int64 (__cdecl*)(void * __ptr64),void * __ptr64,unsigned __int64 * __ptr64,unsigned int)
+__imp_?DevLog@@YAXPEBDZZ	void __cdecl DevLog(char const * __ptr64,...)
+__imp_?DevMsg@@YAXPEBDZZ	void __cdecl DevMsg(char const * __ptr64,...)
+__imp_?DevWarning@@YAXPEBDZZ	void __cdecl DevWarning(char const * __ptr64,...)
+__imp_?DisableVTuneGroup@CVProfile@@QEAAXXZ	public: void __cdecl CVProfile::DisableVTuneGroup(void) __ptr64
+__imp_?DumpNodes@CVProfile@@IEAAXPEAVCVProfNode@@H_N@Z	protected: void __cdecl CVProfile::DumpNodes(class CVProfNode * __ptr64,int,bool) __ptr64
+__imp_?EnableVTuneGroup@CVProfile@@QEAAXPEBD@Z	public: void __cdecl CVProfile::EnableVTuneGroup(char const * __ptr64) __ptr64
+__imp_?EnterScope@CVProfNode@@QEAAXXZ	public: void __cdecl CVProfNode::EnterScope(void) __ptr64
+__imp_?EnterScope@CVProfile@@QEAAXPEBDH0_N@Z	public: void __cdecl CVProfile::EnterScope(char const * __ptr64,int,char const * __ptr64,bool) __ptr64
+__imp_?EnterScope@CVProfile@@QEAAXPEBDH0_NH@Z	public: void __cdecl CVProfile::EnterScope(char const * __ptr64,int,char const * __ptr64,bool,int) __ptr64
+__imp_?ExitScope@CVProfNode@@QEAA_NXZ	public: bool __cdecl CVProfNode::ExitScope(void) __ptr64
+__imp_?ExitScope@CVProfile@@QEAAXXZ	public: void __cdecl CVProfile::ExitScope(void) __ptr64
+__imp_?FindBudgetGroupName@CVProfile@@IEAAHPEBD@Z	protected: int __cdecl CVProfile::FindBudgetGroupName(char const * __ptr64) __ptr64
+__imp_?FindNode@CVProfile@@QEAAPEAVCVProfNode@@PEAV2@PEBD@Z	public: class CVProfNode * __ptr64 __cdecl CVProfile::FindNode(class CVProfNode * __ptr64,char const * __ptr64) __ptr64
+__imp_?FindOrCreateCounter@CVProfile@@QEAAPEAHPEBDW4CounterGroup_t@@@Z	public: int * __ptr64 __cdecl CVProfile::FindOrCreateCounter(char const * __ptr64,enum CounterGroup_t) __ptr64
+__imp_?FreeNodes_R@CVProfile@@IEAAXPEAVCVProfNode@@@Z	protected: void __cdecl CVProfile::FreeNodes_R(class CVProfNode * __ptr64) __ptr64
+__imp_?Get@CThreadLocalBase@@QEBAPEAXXZ	public: void * __ptr64 __cdecl CThreadLocalBase::Get(void)const __ptr64
+__imp_?GetBudgetGroupColor@CVProfile@@QEAAXHAEAH000@Z	public: void __cdecl CVProfile::GetBudgetGroupColor(int,int & __ptr64,int & __ptr64,int & __ptr64,int & __ptr64) __ptr64
+__imp_?GetBudgetGroupFlags@CVProfile@@QEBAHH@Z	public: int __cdecl CVProfile::GetBudgetGroupFlags(int)const __ptr64
+__imp_?GetBudgetGroupID@CVProfNode@@QEAAHXZ	public: int __cdecl CVProfNode::GetBudgetGroupID(void) __ptr64
+__imp_?GetBudgetGroupName@CVProfile@@QEAAPEBDH@Z	public: char const * __ptr64 __cdecl CVProfile::GetBudgetGroupName(int) __ptr64
+__imp_?GetCallHandle@CWorkerThread@@QEAAAEAVCThreadEvent@@XZ	public: class CThreadEvent & __ptr64 __cdecl CWorkerThread::GetCallHandle(void) __ptr64
+__imp_?GetCallParam@CWorkerThread@@QEBAIPEAPEAVCFunctor@@@Z	public: unsigned int __cdecl CWorkerThread::GetCallParam(class CFunctor * __ptr64 * __ptr64)const __ptr64
+__imp_?GetChild@CVProfNode@@QEAAPEAV1@XZ	public: class CVProfNode * __ptr64 __cdecl CVProfNode::GetChild(void) __ptr64
+__imp_?GetClientData@CVProfNode@@QEBAHXZ	public: int __cdecl CVProfNode::GetClientData(void)const __ptr64
+__imp_?GetCounterGroup@CVProfile@@QEBA?AW4CounterGroup_t@@H@Z	public: enum CounterGroup_t __cdecl CVProfile::GetCounterGroup(int)const __ptr64
+__imp_?GetCounterName@CVProfile@@QEBAPEBDH@Z	public: char const * __ptr64 __cdecl CVProfile::GetCounterName(int)const __ptr64
+__imp_?GetCounterNameAndValue@CVProfile@@QEBAPEBDHAEAH@Z	public: char const * __ptr64 __cdecl CVProfile::GetCounterNameAndValue(int,int & __ptr64)const __ptr64
+__imp_?GetCounterValue@CVProfile@@QEBAHH@Z	public: int __cdecl CVProfile::GetCounterValue(int)const __ptr64
+__imp_?GetCurCalls@CVProfNode@@QEAAHXZ	public: int __cdecl CVProfNode::GetCurCalls(void) __ptr64
+__imp_?GetCurTime@CVProfNode@@QEAANXZ	public: double __cdecl CVProfNode::GetCurTime(void) __ptr64
+__imp_?GetCurTimeLessChildren@CVProfNode@@QEAANXZ	public: double __cdecl CVProfNode::GetCurTimeLessChildren(void) __ptr64
+__imp_?GetCurrentCThread@CThread@@SAPEAV1@XZ	public: static class CThread * __ptr64 __cdecl CThread::GetCurrentCThread(void)
+__imp_?GetCurrentNode@CVProfile@@QEAAPEAVCVProfNode@@XZ	public: class CVProfNode * __ptr64 __cdecl CVProfile::GetCurrentNode(void) __ptr64
+__imp_?GetDetailLevel@CVProfile@@QEBAHXZ	public: int __cdecl CVProfile::GetDetailLevel(void)const __ptr64
+__imp_?GetHandle@CThreadSyncObject@@QEBAQEAXXZ	public: void * __ptr64 __cdecl CThreadSyncObject::GetHandle(void)const __ptr64
+__imp_?GetL2CacheMisses@CVProfNode@@QEAAHXZ	public: int __cdecl CVProfNode::GetL2CacheMisses(void) __ptr64
+__imp_?GetName@CThread@@QEAAPEBDXZ	public: char const * __ptr64 __cdecl CThread::GetName(void) __ptr64
+__imp_?GetName@CVProfNode@@QEAAPEBDXZ	public: char const * __ptr64 __cdecl CVProfNode::GetName(void) __ptr64
+__imp_?GetNumBudgetGroups@CVProfile@@QEAAHXZ	public: int __cdecl CVProfile::GetNumBudgetGroups(void) __ptr64
+__imp_?GetNumCounters@CVProfile@@QEBAHXZ	public: int __cdecl CVProfile::GetNumCounters(void)const __ptr64
+__imp_?GetParent@CVProfNode@@QEAAPEAV1@XZ	public: class CVProfNode * __ptr64 __cdecl CVProfNode::GetParent(void) __ptr64
+__imp_?GetPeakFrameTime@CVProfile@@QEAANXZ	public: double __cdecl CVProfile::GetPeakFrameTime(void) __ptr64
+__imp_?GetPeakTime@CVProfNode@@QEAANXZ	public: double __cdecl CVProfNode::GetPeakTime(void) __ptr64
+__imp_?GetPrevCalls@CVProfNode@@QEAAHXZ	public: int __cdecl CVProfNode::GetPrevCalls(void) __ptr64
+__imp_?GetPrevL2CacheMissLessChildren@CVProfNode@@QEAAHXZ	public: int __cdecl CVProfNode::GetPrevL2CacheMissLessChildren(void) __ptr64
+__imp_?GetPrevLoadHitStoreLessChildren@CVProfNode@@QEAAHXZ	public: int __cdecl CVProfNode::GetPrevLoadHitStoreLessChildren(void) __ptr64
+__imp_?GetPrevSibling@CVProfNode@@QEAAPEAV1@XZ	public: class CVProfNode * __ptr64 __cdecl CVProfNode::GetPrevSibling(void) __ptr64
+__imp_?GetPrevTime@CVProfNode@@QEAANXZ	public: double __cdecl CVProfNode::GetPrevTime(void) __ptr64
+__imp_?GetPrevTimeLessChildren@CVProfNode@@QEAANXZ	public: double __cdecl CVProfNode::GetPrevTimeLessChildren(void) __ptr64
+__imp_?GetPriority@CThread@@QEBAHXZ	public: int __cdecl CThread::GetPriority(void)const __ptr64
+__imp_?GetResult@CThread@@QEAAHXZ	public: int __cdecl CThread::GetResult(void) __ptr64
+__imp_?GetRoot@CVProfile@@QEAAPEAVCVProfNode@@XZ	public: class CVProfNode * __ptr64 __cdecl CVProfile::GetRoot(void) __ptr64
+__imp_?GetSibling@CVProfNode@@QEAAPEAV1@XZ	public: class CVProfNode * __ptr64 __cdecl CVProfNode::GetSibling(void) __ptr64
+__imp_?GetSubNode@CVProfNode@@QEAAPEAV1@PEBDH0@Z	public: class CVProfNode * __ptr64 __cdecl CVProfNode::GetSubNode(char const * __ptr64,int,char const * __ptr64) __ptr64
+__imp_?GetSubNode@CVProfNode@@QEAAPEAV1@PEBDH0H@Z	public: class CVProfNode * __ptr64 __cdecl CVProfNode::GetSubNode(char const * __ptr64,int,char const * __ptr64,int) __ptr64
+__imp_?GetTargetThreadId@CVProfile@@QEAA_KXZ	public: unsigned __int64 __cdecl CVProfile::GetTargetThreadId(void) __ptr64
+__imp_?GetThreadHandle@CThread@@QEAAPEAXXZ	public: void * __ptr64 __cdecl CThread::GetThreadHandle(void) __ptr64
+__imp_?GetThreadID@CThread@@IEBAPEAUThreadHandle_t__@@XZ	protected: struct ThreadHandle_t__ * __ptr64 __cdecl CThread::GetThreadID(void)const __ptr64
+__imp_?GetThreadProc@CThread@@MEAAP6AIPEAX@ZXZ	protected: virtual unsigned int (__cdecl*__cdecl CThread::GetThreadProc(void) __ptr64)(void * __ptr64)
+__imp_?GetTimeLastFrame@CVProfile@@QEAANXZ	public: double __cdecl CVProfile::GetTimeLastFrame(void) __ptr64
+__imp_?GetTotalCalls@CVProfNode@@QEAAHXZ	public: int __cdecl CVProfNode::GetTotalCalls(void) __ptr64
+__imp_?GetTotalTime@CVProfNode@@QEAANXZ	public: double __cdecl CVProfNode::GetTotalTime(void) __ptr64
+__imp_?GetTotalTimeLessChildren@CVProfNode@@QEAANXZ	public: double __cdecl CVProfNode::GetTotalTimeLessChildren(void) __ptr64
+__imp_?GetTotalTimeSampled@CVProfile@@QEAANXZ	public: double __cdecl CVProfile::GetTotalTimeSampled(void) __ptr64
+__imp_?GetUniqueNodeID@CVProfNode@@AEBAHXZ	private: int __cdecl CVProfNode::GetUniqueNodeID(void)const __ptr64
+__imp_?HideBudgetGroup@CVProfile@@QEAAXH_N@Z	public: void __cdecl CVProfile::HideBudgetGroup(int,bool) __ptr64
+__imp_?HideBudgetGroup@CVProfile@@QEAAXPEBD_N@Z	public: void __cdecl CVProfile::HideBudgetGroup(char const * __ptr64,bool) __ptr64
+__imp_?InTargetThread@CVProfile@@QEAA_NXZ	public: bool __cdecl CVProfile::InTargetThread(void) __ptr64
+__imp_?Init@CClockSpeedInit@@SAXXZ	public: static void __cdecl CClockSpeedInit::Init(void)
+__imp_?Init@CThread@@MEAA_NXZ	protected: virtual bool __cdecl CThread::Init(void) __ptr64
+__imp_?IsAlive@CThread@@QEAA_NXZ	public: bool __cdecl CThread::IsAlive(void) __ptr64
+__imp_?IsEnabled@CVProfile@@QEBA_NXZ	public: bool __cdecl CVProfile::IsEnabled(void)const __ptr64
+__imp_?IsThreadRunning@CThread@@MEAA_NXZ	protected: virtual bool __cdecl CThread::IsThreadRunning(void) __ptr64
+__imp_?Join@CThread@@QEAA_NI@Z	public: bool __cdecl CThread::Join(unsigned int) __ptr64
+__imp_?Lock@CThreadFastMutex@@AECAX_KI@Z	private: void __cdecl CThreadFastMutex::Lock(unsigned __int64,unsigned int)volatile __ptr64
+__imp_?Lock@CThreadFullMutex@@QEAAXI@Z	public: void __cdecl CThreadFullMutex::Lock(unsigned int) __ptr64
+__imp_?Lock@CThreadFullMutex@@QEAAXXZ	public: void __cdecl CThreadFullMutex::Lock(void) __ptr64
+__imp_?Lock@CThreadMutex@@QEAAXXZ	public: void __cdecl CThreadMutex::Lock(void) __ptr64
+__imp_?Lock@CThreadMutex@@QEBAXXZ	public: void __cdecl CThreadMutex::Lock(void)const __ptr64
+__imp_?LockForRead@CThreadRWLock@@QEAAXXZ	public: void __cdecl CThreadRWLock::LockForRead(void) __ptr64
+__imp_?LockForRead@CThreadRWLock@@QEBAXXZ	public: void __cdecl CThreadRWLock::LockForRead(void)const __ptr64
+__imp_?LockForRead@CThreadSpinRWLock@@QEAAXXZ	public: void __cdecl CThreadSpinRWLock::LockForRead(void) __ptr64
+__imp_?LockForRead@CThreadSpinRWLock@@QEBAXXZ	public: void __cdecl CThreadSpinRWLock::LockForRead(void)const __ptr64
+__imp_?LockForWrite@CThreadRWLock@@QEAAXXZ	public: void __cdecl CThreadRWLock::LockForWrite(void) __ptr64
+__imp_?LockForWrite@CThreadRWLock@@QEBAXXZ	public: void __cdecl CThreadRWLock::LockForWrite(void)const __ptr64
+__imp_?LockForWrite@CThreadSpinRWLock@@QEAAXXZ	public: void __cdecl CThreadSpinRWLock::LockForWrite(void) __ptr64
+__imp_?LockForWrite@CThreadSpinRWLock@@QEBAXXZ	public: void __cdecl CThreadSpinRWLock::LockForWrite(void)const __ptr64
+__imp_?MarkFrame@CVProfNode@@QEAAXXZ	public: void __cdecl CVProfNode::MarkFrame(void) __ptr64
+__imp_?MarkFrame@CVProfile@@QEAAXXZ	public: void __cdecl CVProfile::MarkFrame(void) __ptr64
+__imp_?NumFramesSampled@CVProfile@@QEAAHXZ	public: int __cdecl CVProfile::NumFramesSampled(void) __ptr64
+__imp_?OnExit@CThread@@MEAAXXZ	protected: virtual void __cdecl CThread::OnExit(void) __ptr64
+__imp_?OutputReport@CVProfile@@QEAAXHPEBDH@Z	public: void __cdecl CVProfile::OutputReport(int,char const * __ptr64,int) __ptr64
+__imp_?PMEEnable@CVProfile@@QEAAX_N@Z	public: void __cdecl CVProfile::PMEEnable(bool) __ptr64
+__imp_?PMEInitialized@CVProfile@@QEAAX_N@Z	public: void __cdecl CVProfile::PMEInitialized(bool) __ptr64
+__imp_?Pause@CVProfNode@@QEAAXXZ	public: void __cdecl CVProfNode::Pause(void) __ptr64
+__imp_?Pause@CVProfile@@QEAAXXZ	public: void __cdecl CVProfile::Pause(void) __ptr64
+__imp_?PeekCall@CWorkerThread@@QEAA_NPEAIPEAPEAVCFunctor@@@Z	public: bool __cdecl CWorkerThread::PeekCall(unsigned int * __ptr64,class CFunctor * __ptr64 * __ptr64) __ptr64
+__imp_?PopGroup@CVProfile@@QEAAXXZ	public: void __cdecl CVProfile::PopGroup(void) __ptr64
+__imp_?PushGroup@CVProfile@@QEAAXH@Z	public: void __cdecl CVProfile::PushGroup(int) __ptr64
+__imp_?RegisterNumBudgetGroupsChangedCallBack@CVProfile@@QEAAXP6AXXZ@Z	public: void __cdecl CVProfile::RegisterNumBudgetGroupsChangedCallBack(void (__cdecl*)(void)) __ptr64
+__imp_?Release@CThreadFullMutex@@QEAA_NXZ	public: bool __cdecl CThreadFullMutex::Release(void) __ptr64
+__imp_?Release@CThreadSemaphore@@QEAA_NJPEAJ@Z	public: bool __cdecl CThreadSemaphore::Release(long,long * __ptr64) __ptr64
+__imp_?ReleaseParentStackReferences@CStackTop_ReferenceParentStack@@QEAAXXZ	public: void __cdecl CStackTop_ReferenceParentStack::ReleaseParentStackReferences(void) __ptr64
+__imp_?Reply@CWorkerThread@@QEAAXI@Z	public: void __cdecl CWorkerThread::Reply(unsigned int) __ptr64
+__imp_?Reset@CThreadEvent@@QEAA_NXZ	public: bool __cdecl CThreadEvent::Reset(void) __ptr64
+__imp_?Reset@CVProfNode@@QEAAXXZ	public: void __cdecl CVProfNode::Reset(void) __ptr64
+__imp_?Reset@CVProfile@@QEAAXXZ	public: void __cdecl CVProfile::Reset(void) __ptr64
+__imp_?ResetCounters@CVProfile@@QEAAXW4CounterGroup_t@@@Z	public: void __cdecl CVProfile::ResetCounters(enum CounterGroup_t) __ptr64
+__imp_?ResetPeak@CVProfNode@@QEAAXXZ	public: void __cdecl CVProfNode::ResetPeak(void) __ptr64
+__imp_?ResetPeaks@CVProfile@@QEAAXXZ	public: void __cdecl CVProfile::ResetPeaks(void) __ptr64
+__imp_?Resume@CThread@@QEAAIXZ	public: unsigned int __cdecl CThread::Resume(void) __ptr64
+__imp_?Resume@CVProfNode@@QEAAXXZ	public: void __cdecl CVProfNode::Resume(void) __ptr64
+__imp_?Resume@CVProfile@@QEAAXXZ	public: void __cdecl CVProfile::Resume(void) __ptr64
+__imp_?ResumeCooperative@CThread@@QEAAXXZ	public: void __cdecl CThread::ResumeCooperative(void) __ptr64
+__imp_?Set@CThreadEvent@@QEAA_NXZ	public: bool __cdecl CThreadEvent::Set(void) __ptr64
+__imp_?Set@CThreadLocalBase@@QEAAXPEAX@Z	public: void __cdecl CThreadLocalBase::Set(void * __ptr64) __ptr64
+__imp_?SetBudgetGroupID@CVProfNode@@QEAAXH@Z	public: void __cdecl CVProfNode::SetBudgetGroupID(int) __ptr64
+__imp_?SetClientData@CVProfNode@@QEAAXH@Z	public: void __cdecl CVProfNode::SetClientData(int) __ptr64
+__imp_?SetCurFrameTime@CVProfNode@@QEAAXK@Z	public: void __cdecl CVProfNode::SetCurFrameTime(unsigned long) __ptr64
+__imp_?SetName@CThread@@QEAAXPEBD@Z	public: void __cdecl CThread::SetName(char const * __ptr64) __ptr64
+__imp_?SetOutputStream@CVProfile@@QEAAXP6AXPEBDZZ@Z	public: void __cdecl CVProfile::SetOutputStream(void (__cdecl*)(char const * __ptr64,...)) __ptr64
+__imp_?SetPriority@CThread@@QEAA_NH@Z	public: bool __cdecl CThread::SetPriority(int) __ptr64
+__imp_?SetTargetThreadId@CVProfile@@QEAAX_K@Z	public: void __cdecl CVProfile::SetTargetThreadId(unsigned __int64) __ptr64
+__imp_?SetTrace@CThreadFullMutex@@QEAAX_N@Z	public: void __cdecl CThreadFullMutex::SetTrace(bool) __ptr64
+__imp_?SetTrace@CThreadMutex@@QEAAX_N@Z	public: void __cdecl CThreadMutex::SetTrace(bool) __ptr64
+__imp_?SetUniqueNodeID@CVProfNode@@AEAAXH@Z	private: void __cdecl CVProfNode::SetUniqueNodeID(int) __ptr64
+__imp_?Sleep@CThread@@SAXI@Z	public: static void __cdecl CThread::Sleep(unsigned int)
+__imp_?SpinLockForWrite@CThreadSpinRWLock@@AEAAXI@Z	private: void __cdecl CThreadSpinRWLock::SpinLockForWrite(unsigned int) __ptr64
+__imp_?Start@CThread@@UEAA_NI@Z	public: virtual bool __cdecl CThread::Start(unsigned int) __ptr64
+__imp_?Start@CVProfile@@QEAAXXZ	public: void __cdecl CVProfile::Start(void) __ptr64
+__imp_?Stop@CThread@@QEAAXH@Z	public: void __cdecl CThread::Stop(int) __ptr64
+__imp_?Stop@CVProfile@@QEAAXXZ	public: void __cdecl CVProfile::Stop(void) __ptr64
+__imp_?SumTimes@CVProfile@@IEAAXPEAVCVProfNode@@H@Z	protected: void __cdecl CVProfile::SumTimes(class CVProfNode * __ptr64,int) __ptr64
+__imp_?SumTimes@CVProfile@@IEAAXPEBDH@Z	protected: void __cdecl CVProfile::SumTimes(char const * __ptr64,int) __ptr64
+__imp_?Suspend@CThread@@QEAAIXZ	public: unsigned int __cdecl CThread::Suspend(void) __ptr64
+__imp_?SuspendCooperative@CThread@@QEAAXXZ	public: void __cdecl CThread::SuspendCooperative(void) __ptr64
+__imp_?Term@CVProfile@@QEAAXXZ	public: void __cdecl CVProfile::Term(void) __ptr64
+__imp_?Terminate@CThread@@QEAA_NH@Z	public: bool __cdecl CThread::Terminate(int) __ptr64
+__imp_?ThreadProc@CThread@@CAIPEAX@Z	private: static unsigned int __cdecl CThread::ThreadProc(void * __ptr64)
+__imp_?TryLock@CThreadMutex@@QEAA_NXZ	public: bool __cdecl CThreadMutex::TryLock(void) __ptr64
+__imp_?TryLock@CThreadMutex@@QEBA_NXZ	public: bool __cdecl CThreadMutex::TryLock(void)const __ptr64
+__imp_?TryLockForRead@CThreadSpinRWLock@@QEAA_NXZ	public: bool __cdecl CThreadSpinRWLock::TryLockForRead(void) __ptr64
+__imp_?TryLockForRead@CThreadSpinRWLock@@QEBA_NXZ	public: bool __cdecl CThreadSpinRWLock::TryLockForRead(void)const __ptr64
+__imp_?TryLockForWrite@CThreadSpinRWLock@@AEAA_NI@Z	private: bool __cdecl CThreadSpinRWLock::TryLockForWrite(unsigned int) __ptr64
+__imp_?TryLockForWrite@CThreadSpinRWLock@@QEAA_NXZ	public: bool __cdecl CThreadSpinRWLock::TryLockForWrite(void) __ptr64
+__imp_?TryLockForWrite@CThreadSpinRWLock@@QEBA_NXZ	public: bool __cdecl CThreadSpinRWLock::TryLockForWrite(void)const __ptr64
+__imp_?Unlock@CThreadFullMutex@@QEAAXXZ	public: void __cdecl CThreadFullMutex::Unlock(void) __ptr64
+__imp_?Unlock@CThreadMutex@@QEAAXXZ	public: void __cdecl CThreadMutex::Unlock(void) __ptr64
+__imp_?Unlock@CThreadMutex@@QEBAXXZ	public: void __cdecl CThreadMutex::Unlock(void)const __ptr64
+__imp_?UnlockRead@CThreadRWLock@@QEAAXXZ	public: void __cdecl CThreadRWLock::UnlockRead(void) __ptr64
+__imp_?UnlockRead@CThreadRWLock@@QEBAXXZ	public: void __cdecl CThreadRWLock::UnlockRead(void)const __ptr64
+__imp_?UnlockRead@CThreadSpinRWLock@@QEAAXXZ	public: void __cdecl CThreadSpinRWLock::UnlockRead(void) __ptr64
+__imp_?UnlockRead@CThreadSpinRWLock@@QEBAXXZ	public: void __cdecl CThreadSpinRWLock::UnlockRead(void)const __ptr64
+__imp_?UnlockWrite@CThreadRWLock@@QEAAXXZ	public: void __cdecl CThreadRWLock::UnlockWrite(void) __ptr64
+__imp_?UnlockWrite@CThreadRWLock@@QEBAXXZ	public: void __cdecl CThreadRWLock::UnlockWrite(void)const __ptr64
+__imp_?UnlockWrite@CThreadSpinRWLock@@QEAAXXZ	public: void __cdecl CThreadSpinRWLock::UnlockWrite(void) __ptr64
+__imp_?UnlockWrite@CThreadSpinRWLock@@QEBAXXZ	public: void __cdecl CThreadSpinRWLock::UnlockWrite(void)const __ptr64
+__imp_?UsePME@CVProfile@@QEAA_NXZ	public: bool __cdecl CVProfile::UsePME(void) __ptr64
+__imp_?VTuneGroupEnabled@CVProfile@@IEAA_NXZ	protected: bool __cdecl CVProfile::VTuneGroupEnabled(void) __ptr64
+__imp_?VTuneGroupID@CVProfile@@IEAAHXZ	protected: int __cdecl CVProfile::VTuneGroupID(void) __ptr64
+__imp_?Wait@CThreadEvent@@QEAA_NI@Z	public: bool __cdecl CThreadEvent::Wait(unsigned int) __ptr64
+__imp_?Wait@CThreadSyncObject@@QEAA_NI@Z	public: bool __cdecl CThreadSyncObject::Wait(unsigned int) __ptr64
+__imp_?WaitForCall@CWorkerThread@@QEAA_NIPEAI@Z	public: bool __cdecl CWorkerThread::WaitForCall(unsigned int,unsigned int * __ptr64) __ptr64
+__imp_?WaitForCall@CWorkerThread@@QEAA_NPEAI@Z	public: bool __cdecl CWorkerThread::WaitForCall(unsigned int * __ptr64) __ptr64
+__imp_?WaitForCreateComplete@CThread@@IEAA_NPEAVCThreadEvent@@@Z	protected: bool __cdecl CThread::WaitForCreateComplete(class CThreadEvent * __ptr64) __ptr64
+__imp_?WaitForRead@CThreadRWLock@@AEAAXXZ	private: void __cdecl CThreadRWLock::WaitForRead(void) __ptr64
+__imp_?WaitForReply@CWorkerThread@@IEAAHIP6AIHPEBQEAVCThreadEvent@@HI@Z@Z	protected: int __cdecl CWorkerThread::WaitForReply(unsigned int,unsigned int (__cdecl*)(int,class CThreadEvent * __ptr64 const * __ptr64,int,unsigned int)) __ptr64
+__imp_?WaitForReply@CWorkerThread@@QEAAHI@Z	public: int __cdecl CWorkerThread::WaitForReply(unsigned int) __ptr64
+__imp_?Yield@CThread@@SAXXZ	public: static void __cdecl CThread::Yield(void)
+__imp_?g_bInException@@3_NA	bool g_bInException
+__imp_?oldValue@?1??TryLockForWrite@CThreadSpinRWLock@@AEAA_NI@Z@4ULockInfo_t@2@B	struct CThreadSpinRWLock::LockInfo_t const `private: bool __cdecl CThreadSpinRWLock::TryLockForWrite(unsigned int) __ptr64'::`2'::oldValue
+__imp_?s_iCurrentUniqueNodeID@CVProfNode@@0HA	private: static int CVProfNode::s_iCurrentUniqueNodeID
+__imp_AreAllAssertsDisabled	AreAllAssertsDisabled
+__imp_AssertValidStringPtr	AssertValidStringPtr
+__imp_AutoWriteMiniDumpUsingExceptionInfo	AutoWriteMiniDumpUsingExceptionInfo
+__imp_COM_TimestampedLog	COM_TimestampedLog
+__imp_CallAssertFailedNotifyFunc	CallAssertFailedNotifyFunc
+__imp_CatchAndWriteMiniDump	CatchAndWriteMiniDump
+__imp_CatchAndWriteMiniDumpEx	CatchAndWriteMiniDumpEx
+__imp_CatchAndWriteMiniDumpExForVoidPtrFn	CatchAndWriteMiniDumpExForVoidPtrFn
+__imp_CatchAndWriteMiniDumpExReturnsInt	CatchAndWriteMiniDumpExReturnsInt
+__imp_CatchAndWriteMiniDumpForVoidPtrFn	CatchAndWriteMiniDumpForVoidPtrFn
+__imp_ColorSpewMessage	ColorSpewMessage
+__imp_ColorSpewMessage2	ColorSpewMessage2
+__imp_CommandLine_Tier0	CommandLine_Tier0
+__imp_ConColorMsg	ConColorMsg
+__imp_ConDColorMsg	ConDColorMsg
+__imp_ConDLog	ConDLog
+__imp_ConDMsg	ConDMsg
+__imp_ConDWarning	ConDWarning
+__imp_ConLog	ConLog
+__imp_ConMsg	ConMsg
+__imp_ConWarning	ConWarning
+__imp_CrackSmokingCompiler	CrackSmokingCompiler
+__imp_CreateSimpleThread	CreateSimpleThread
+__imp_DLog	DLog
+__imp_DMsg	DMsg
+__imp_DWarning	DWarning
+__imp_DeclareCurrentThreadIsMainThread	DeclareCurrentThreadIsMainThread
+__imp_DecodeBinaryFromString	DecodeBinaryFromString
+__imp_DefaultSpewFunc	DefaultSpewFunc
+__imp_DefaultSpewFuncAbortOnAsserts	DefaultSpewFuncAbortOnAsserts
+__imp_DevLog	DevLog
+__imp_DevMsg	DevMsg
+__imp_DevWarning	DevWarning
+__imp_DoNewAssertDialog	DoNewAssertDialog
+__imp_ETWBegin	ETWBegin
+__imp_ETWEnd	ETWEnd
+__imp_ETWGetRenderFrameNumber	ETWGetRenderFrameNumber
+__imp_ETWKeyDown	ETWKeyDown
+__imp_ETWMark	ETWMark
+__imp_ETWMark1F	ETWMark1F
+__imp_ETWMark1I	ETWMark1I
+__imp_ETWMark1S	ETWMark1S
+__imp_ETWMark2F	ETWMark2F
+__imp_ETWMark2I	ETWMark2I
+__imp_ETWMark2S	ETWMark2S
+__imp_ETWMark3F	ETWMark3F
+__imp_ETWMark3I	ETWMark3I
+__imp_ETWMark4F	ETWMark4F
+__imp_ETWMark4I	ETWMark4I
+__imp_ETWMarkPrintf	ETWMarkPrintf
+__imp_ETWMouseDown	ETWMouseDown
+__imp_ETWMouseMove	ETWMouseMove
+__imp_ETWMouseUp	ETWMouseUp
+__imp_ETWMouseWheel	ETWMouseWheel
+__imp_ETWReadPacket	ETWReadPacket
+__imp_ETWRenderFrameMark	ETWRenderFrameMark
+__imp_ETWSendPacket	ETWSendPacket
+__imp_ETWSimFrameMark	ETWSimFrameMark
+__imp_ETWThrottled	ETWThrottled
+__imp_EnableCrashingOnCrashes	EnableCrashingOnCrashes
+__imp_EncodeBinaryToString	EncodeBinaryToString
+__imp_Error	Error
+__imp_ErrorV	ErrorV
+__imp_GetCPUFrequencyResults	GetCPUFrequencyResults
+__imp_GetCPUInformation	GetCPUInformation
+__imp_GetCPUUsage	GetCPUUsage
+__imp_GetCallStack	GetCallStack
+__imp_GetCallStack_Fast	GetCallStack_Fast
+__imp_GetCurrentDate	GetCurrentDate
+__imp_GetFileAndLineFromAddress	GetFileAndLineFromAddress
+__imp_GetMemoryInformation	GetMemoryInformation
+__imp_GetModuleNameFromAddress	GetModuleNameFromAddress
+__imp_GetSpewOutputColor	GetSpewOutputColor
+__imp_GetSpewOutputFunc	GetSpewOutputFunc
+__imp_GetSpewOutputGroup	GetSpewOutputGroup
+__imp_GetSpewOutputLevel	GetSpewOutputLevel
+__imp_GetSymbolNameFromAddress	GetSymbolNameFromAddress
+__imp_GetThreadedLoadLibraryFunc	GetThreadedLoadLibraryFunc
+__imp_HushAsserts	HushAsserts
+__imp_InitPME	InitPME
+__imp_InstallProgressReportHandler	InstallProgressReportHandler
+__imp_Is64BitOS	Is64BitOS
+__imp_IsSpewActive	IsSpewActive
+__imp_Log	Log
+__imp_LogV	LogV
+__imp_MemAllocOOMError	MemAllocOOMError
+__imp_MemAllocScratch	MemAllocScratch
+__imp_MemFreeScratch	MemFreeScratch
+__imp_MinidumpSetUnhandledExceptionFunction	MinidumpSetUnhandledExceptionFunction
+__imp_MinidumpUserStreamInfoAppend	MinidumpUserStreamInfoAppend
+__imp_MinidumpUserStreamInfoGet	MinidumpUserStreamInfoGet
+__imp_MinidumpUserStreamInfoSetHeader	MinidumpUserStreamInfoSetHeader
+__imp_Msg	Msg
+__imp_MsgV	MsgV
+__imp_NetLog	NetLog
+__imp_NetMsg	NetMsg
+__imp_NetWarning	NetWarning
+__imp_Plat_Alloc	Plat_Alloc
+__imp_Plat_ApplyHardwareDataBreakpointsToNewThread	Plat_ApplyHardwareDataBreakpointsToNewThread
+__imp_Plat_BeginWatchdogTimer	Plat_BeginWatchdogTimer
+__imp_Plat_DebugString	Plat_DebugString
+__imp_Plat_EndWatchdogTimer	Plat_EndWatchdogTimer
+__imp_Plat_ExitProcess	Plat_ExitProcess
+__imp_Plat_ExitProcessWithError	Plat_ExitProcessWithError
+__imp_Plat_FastVerifyHardwareKey	Plat_FastVerifyHardwareKey
+__imp_Plat_FileExists	Plat_FileExists
+__imp_Plat_FloatTime	Plat_FloatTime
+__imp_Plat_Free	Plat_Free
+__imp_Plat_GetCommandLine	Plat_GetCommandLine
+__imp_Plat_GetCommandLineA	Plat_GetCommandLineA
+__imp_Plat_GetEnv	Plat_GetEnv
+__imp_Plat_GetExecutablePath	Plat_GetExecutablePath
+__imp_Plat_GetMemPageSize	Plat_GetMemPageSize
+__imp_Plat_GetModuleFilename	Plat_GetModuleFilename
+__imp_Plat_GetPagedPoolInfo	Plat_GetPagedPoolInfo
+__imp_Plat_GetWatchdogTime	Plat_GetWatchdogTime
+__imp_Plat_IsInBenchmarkMode	Plat_IsInBenchmarkMode
+__imp_Plat_IsInDebugSession	Plat_IsInDebugSession
+__imp_Plat_MSTime	Plat_MSTime
+__imp_Plat_Realloc	Plat_Realloc
+__imp_Plat_SetAllocErrorFn	Plat_SetAllocErrorFn
+__imp_Plat_SetBenchmarkMode	Plat_SetBenchmarkMode
+__imp_Plat_SetExitProcessWithErrorCB	Plat_SetExitProcessWithErrorCB
+__imp_Plat_SetHardwareDataBreakpoint	Plat_SetHardwareDataBreakpoint
+__imp_Plat_SetWatchdogHandlerFunction	Plat_SetWatchdogHandlerFunction
+__imp_Plat_SimpleLog	Plat_SimpleLog
+__imp_Plat_USTime	Plat_USTime
+__imp_Plat_VerifyHardwareKey	Plat_VerifyHardwareKey
+__imp_Plat_VerifyHardwareKeyDriver	Plat_VerifyHardwareKeyDriver
+__imp_Plat_VerifyHardwareKeyPrompt	Plat_VerifyHardwareKeyPrompt
+__imp_Plat_chdir	Plat_chdir
+__imp_Plat_ctime	Plat_ctime
+__imp_Plat_getwd	Plat_getwd
+__imp_Plat_gmtime	Plat_gmtime
+__imp_Plat_localtime	Plat_localtime
+__imp_Plat_timegm	Plat_timegm
+__imp_PreloadStackInformation	PreloadStackInformation
+__imp_ReleaseThreadHandle	ReleaseThreadHandle
+__imp_ReportProgress	ReportProgress
+__imp_RunTSListTests	RunTSListTests
+__imp_RunTSQueueTests	RunTSQueueTests
+__imp_SecureRandomBytes	SecureRandomBytes
+__imp_SetAllAssertsDisabled	SetAllAssertsDisabled
+__imp_SetAssertFailedNotifyFunc	SetAssertFailedNotifyFunc
+__imp_SetCPUMonitoringInterval	SetCPUMonitoringInterval
+__imp_SetMiniDumpFunction	SetMiniDumpFunction
+__imp_SetMinidumpComment	SetMinidumpComment
+__imp_SetMinidumpFilenamePrefix	SetMinidumpFilenamePrefix
+__imp_SetStackTranslationSymbolSearchPath	SetStackTranslationSymbolSearchPath
+__imp_SetThreadedLoadLibraryFunc	SetThreadedLoadLibraryFunc
+__imp_SetupWin32ConsoleIO	SetupWin32ConsoleIO
+__imp_ShouldUseNewAssertDialog	ShouldUseNewAssertDialog
+__imp_ShutdownPME	ShutdownPME
+__imp_SpewActivate	SpewActivate
+__imp_SpewOutputFunc	SpewOutputFunc
+__imp_StackToolsNotify_LoadedLibrary	StackToolsNotify_LoadedLibrary
+__imp_TelemetrySetLevel	TelemetrySetLevel
+__imp_TelemetryTick	TelemetryTick
+__imp_ThreadDetach	ThreadDetach
+__imp_ThreadGetCurrentHandle	ThreadGetCurrentHandle
+__imp_ThreadGetCurrentId	ThreadGetCurrentId
+__imp_ThreadGetPriority	ThreadGetPriority
+__imp_ThreadInMainThread	ThreadInMainThread
+__imp_ThreadInterlockedAssignIf128	ThreadInterlockedAssignIf128
+__imp_ThreadJoin	ThreadJoin
+__imp_ThreadSetAffinity	ThreadSetAffinity
+__imp_ThreadSetDebugName	ThreadSetDebugName
+__imp_ThreadSetPriority	ThreadSetPriority
+__imp_ThreadSleep	ThreadSleep
+__imp_ThreadWaitForObjects	ThreadWaitForObjects
+__imp_TranslateStackInfo	TranslateStackInfo
+__imp_VoidFnPtrLookup_Tier0	VoidFnPtrLookup_Tier0
+__imp_Warning	Warning
+__imp_WarningV	WarningV
+__imp_WriteMiniDump	WriteMiniDump
+__imp_WriteMiniDumpUsingExceptionInfo	WriteMiniDumpUsingExceptionInfo
+__imp__AssertValidReadPtr	_AssertValidReadPtr
+__imp__AssertValidReadWritePtr	_AssertValidReadWritePtr
+__imp__AssertValidWritePtr	_AssertValidWritePtr
+__imp__DSpewMessage	_DSpewMessage
+__imp__ExitOnFatalAssert	_ExitOnFatalAssert
+__imp__SpewInfo	_SpewInfo
+__imp__SpewMessage	_SpewMessage
+__imp_g_ClockSpeed	g_ClockSpeed
+__imp_g_ClockSpeedMicrosecondsMultiplier	g_ClockSpeedMicrosecondsMultiplier
+__imp_g_ClockSpeedMillisecondsMultiplier	g_ClockSpeedMillisecondsMultiplier
+__imp_g_ClockSpeedSecondsMultiplier	g_ClockSpeedSecondsMultiplier
+__imp_g_Telemetry	g_Telemetry
+__imp_g_VProfCurrentProfile	g_VProfCurrentProfile
+__imp_g_VProfSignalSpike	g_VProfSignalSpike
+__imp_g_dwClockSpeed	g_dwClockSpeed
+__imp_g_pMemAlloc	g_pMemAlloc
+__imp_g_pVCR	g_pVCR
+__imp_vtune	vtune
+vtune	vtune
+tier0_NULL_THUNK_DATA	tier0_NULL_THUNK_DATA

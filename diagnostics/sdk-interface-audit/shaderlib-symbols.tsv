@@ -1,0 +1,201 @@
+decorated	demangled
+??0?$CUtlMemory@PEAVIShader@@H@@QEAA@HH@Z	public: __cdecl CUtlMemory<class IShader * __ptr64,int>::CUtlMemory<class IShader * __ptr64,int>(int,int) __ptr64
+??0CBaseShader@@QEAA@XZ	public: __cdecl CBaseShader::CBaseShader(void) __ptr64
+??0CShaderDLL@@QEAA@XZ	public: __cdecl CShaderDLL::CShaderDLL(void) __ptr64
+??1?$CUtlMemory@PEAVIShader@@H@@QEAA@XZ	public: __cdecl CUtlMemory<class IShader * __ptr64,int>::~CUtlMemory<class IShader * __ptr64,int>(void) __ptr64
+??_7CBaseShader@@6B@	const CBaseShader::`vftable'
+??_7CShaderDLL@@6BIShaderDLL@@@	const CShaderDLL::`vftable'{for `IShaderDLL'}
+??_7CShaderDLL@@6BIShaderDLLInternal@@@	const CShaderDLL::`vftable'{for `IShaderDLLInternal'}
+??_7CShaderLibConVarAccessor@@6B@	const CShaderLibConVarAccessor::`vftable'
+??_7IShader@@6B@	const IShader::`vftable'
+??_7IShaderDLL@@6B@	const IShaderDLL::`vftable'
+??_7IShaderDLLInternal@@6B@	const IShaderDLLInternal::`vftable'
+??_C@_01GBGANLPD@0@	`string'
+??_C@_03HLLJOCDO@1?40@	`string'
+??_C@_05GECEPKB@flags@	`string'
+??_C@_05IAEKHIAN@alpha@	`string'
+??_C@_05PEENBMOG@color@	`string'
+??_C@_06BBBOCMPD@$flags@	`string'
+??_C@_06EMKHIFEA@flags2@	`string'
+??_C@_06JHBGBLFP@$alpha@	`string'
+??_C@_06KEONFOCA@color2@	`string'
+??_C@_06NPMBDFBB@$frame@	`string'
+??_C@_06ODBBHPLE@$color@	`string'
+??_C@_07CBJPDCJL@$color2@	`string'
+??_C@_07INOGPGGA@?$FL1?51?51?$FN@	`string'
+??_C@_07MJNFOJPL@$flags2@	`string'
+??_C@_09DFNDCFLK@$srgbtint@	`string'
+??_C@_0BA@GAJLMDIE@$flags_defined2@	`string'
+??_C@_0BA@ICDFCBDO@ShaderSystem002@	`string'
+??_C@_0BA@IPLPKCPL@Animation?5Frame@	`string'
+??_C@_0BD@HANHFBDE@VMaterialSystem082@	`string'
+??_C@_0BD@OEFGBNBD@$flashlighttexture@	`string'
+??_C@_0BG@CPMMPAAK@$basetexturetransform@	`string'
+??_C@_0BG@DCPCIEMH@effects?1flashlight001@	`string'
+??_C@_0BH@JAMKOLPG@shadertest?1BaseTexture@	`string'
+??_C@_0BI@FBLAAOOF@$flashlighttextureframe@	`string'
+??_C@_0BJ@KJJBHLEN@VMaterialSystemConfig002@	`string'
+??_C@_0CA@CMOGODCE@MaterialSystemHardwareConfig012@	`string'
+??_C@_0CA@FNHEODEF@Animation?5Frame?5for?5$flashlight@	`string'
+??_C@_0CA@IPALKODP@Base?5Texture?5Texcoord?5Transform@	`string'
+??_C@_0CD@IJMMJMM@flashlight?5spotlight?5shape?5text@	`string'
+??_C@_0CE@NAOMCFML@Base?5Texture?5with?5lighting?5buil@	`string'
+??_C@_0CO@CGOPOACG@center?5?45?5?45?5scale?51?51?5rotate?50@	`string'
+??_C@_0DO@JEGLGEMI@tint?5value?5to?5be?5applied?5when?5r@	`string'
+??_C@_0N@NEFMJPPI@$basetexture@	`string'
+??_C@_0N@OBPFIHDD@ShaderDLL004@	`string'
+??_C@_0O@OHELCBMC@flags_defined@	`string'
+??_C@_0P@EDPJKOMO@mat_fullbright@	`string'
+??_C@_0P@JEJGAOCB@flags2_defined@	`string'
+??_C@_0P@ODJKAABP@$flags_defined@	`string'
+??_R0?AVCBaseShader@@@8	class CBaseShader `RTTI Type Descriptor'
+??_R0?AVCShaderDLL@@@8	class CShaderDLL `RTTI Type Descriptor'
+??_R0?AVCShaderLibConVarAccessor@@@8	class CShaderLibConVarAccessor `RTTI Type Descriptor'
+??_R0?AVIConCommandBaseAccessor@@@8	class IConCommandBaseAccessor `RTTI Type Descriptor'
+??_R0?AVIShader@@@8	class IShader `RTTI Type Descriptor'
+??_R0?AVIShaderDLL@@@8	class IShaderDLL `RTTI Type Descriptor'
+??_R0?AVIShaderDLLInternal@@@8	class IShaderDLLInternal `RTTI Type Descriptor'
+??_R17?0A@EA@IShaderDLL@@8	IShaderDLL::`RTTI Base Class Descriptor at (8,-1,0,64)'
+??_R1A@?0A@EA@CBaseShader@@8	CBaseShader::`RTTI Base Class Descriptor at (0,-1,0,64)'
+??_R1A@?0A@EA@CShaderDLL@@8	CShaderDLL::`RTTI Base Class Descriptor at (0,-1,0,64)'
+??_R1A@?0A@EA@CShaderLibConVarAccessor@@8	CShaderLibConVarAccessor::`RTTI Base Class Descriptor at (0,-1,0,64)'
+??_R1A@?0A@EA@IConCommandBaseAccessor@@8	IConCommandBaseAccessor::`RTTI Base Class Descriptor at (0,-1,0,64)'
+??_R1A@?0A@EA@IShader@@8	IShader::`RTTI Base Class Descriptor at (0,-1,0,64)'
+??_R1A@?0A@EA@IShaderDLL@@8	IShaderDLL::`RTTI Base Class Descriptor at (0,-1,0,64)'
+??_R1A@?0A@EA@IShaderDLLInternal@@8	IShaderDLLInternal::`RTTI Base Class Descriptor at (0,-1,0,64)'
+??_R2CBaseShader@@8	CBaseShader::`RTTI Base Class Array'
+??_R2CShaderDLL@@8	CShaderDLL::`RTTI Base Class Array'
+??_R2CShaderLibConVarAccessor@@8	CShaderLibConVarAccessor::`RTTI Base Class Array'
+??_R2IConCommandBaseAccessor@@8	IConCommandBaseAccessor::`RTTI Base Class Array'
+??_R2IShader@@8	IShader::`RTTI Base Class Array'
+??_R2IShaderDLL@@8	IShaderDLL::`RTTI Base Class Array'
+??_R2IShaderDLLInternal@@8	IShaderDLLInternal::`RTTI Base Class Array'
+??_R3CBaseShader@@8	CBaseShader::`RTTI Class Hierarchy Descriptor'
+??_R3CShaderDLL@@8	CShaderDLL::`RTTI Class Hierarchy Descriptor'
+??_R3CShaderLibConVarAccessor@@8	CShaderLibConVarAccessor::`RTTI Class Hierarchy Descriptor'
+??_R3IConCommandBaseAccessor@@8	IConCommandBaseAccessor::`RTTI Class Hierarchy Descriptor'
+??_R3IShader@@8	IShader::`RTTI Class Hierarchy Descriptor'
+??_R3IShaderDLL@@8	IShaderDLL::`RTTI Class Hierarchy Descriptor'
+??_R3IShaderDLLInternal@@8	IShaderDLLInternal::`RTTI Class Hierarchy Descriptor'
+??_R4CBaseShader@@6B@	const CBaseShader::`RTTI Complete Object Locator'
+??_R4CShaderDLL@@6BIShaderDLL@@@	const CShaderDLL::`RTTI Complete Object Locator'{for `IShaderDLL'}
+??_R4CShaderDLL@@6BIShaderDLLInternal@@@	const CShaderDLL::`RTTI Complete Object Locator'{for `IShaderDLLInternal'}
+??_R4CShaderLibConVarAccessor@@6B@	const CShaderLibConVarAccessor::`RTTI Complete Object Locator'
+??_R4IShader@@6B@	const IShader::`RTTI Complete Object Locator'
+??_R4IShaderDLL@@6B@	const IShaderDLL::`RTTI Complete Object Locator'
+??_R4IShaderDLLInternal@@6B@	const IShaderDLLInternal::`RTTI Complete Object Locator'
+?ApplyColor2Factor@CBaseShader@@QEBAXPEAM@Z	public: void __cdecl CBaseShader::ApplyColor2Factor(float * __ptr64)const __ptr64
+?BindTexture@CBaseShader@@QEAAXW4Sampler_t@@0HH@Z	public: void __cdecl CBaseShader::BindTexture(enum Sampler_t,enum Sampler_t,int,int) __ptr64
+?BindTexture@CBaseShader@@QEAAXW4Sampler_t@@0PEAVITexture@@H@Z	public: void __cdecl CBaseShader::BindTexture(enum Sampler_t,enum Sampler_t,class ITexture * __ptr64,int) __ptr64
+?BindTexture@CBaseShader@@QEAAXW4Sampler_t@@HH@Z	public: void __cdecl CBaseShader::BindTexture(enum Sampler_t,int,int) __ptr64
+?BindTexture@CBaseShader@@QEAAXW4Sampler_t@@PEAVITexture@@H@Z	public: void __cdecl CBaseShader::BindTexture(enum Sampler_t,class ITexture * __ptr64,int) __ptr64
+?CanUseEditorMaterials@CBaseShader@@QEAA_NXZ	public: bool __cdecl CBaseShader::CanUseEditorMaterials(void) __ptr64
+?CleanupDynamicStateFixedFunction@CBaseShader@@QEAAXXZ	public: void __cdecl CBaseShader::CleanupDynamicStateFixedFunction(void) __ptr64
+?ComputeModulationColor@CBaseShader@@QEAAXPEAM@Z	public: void __cdecl CBaseShader::ComputeModulationColor(float * __ptr64) __ptr64
+?ComputeModulationFlags@CBaseShader@@UEAAHPEAPEAVIMaterialVar@@PEAVIShaderDynamicAPI@@@Z	public: virtual int __cdecl CBaseShader::ComputeModulationFlags(class IMaterialVar * __ptr64 * __ptr64,class IShaderDynamicAPI * __ptr64) __ptr64
+?Connect@CShaderDLL@@UEAA_NP6APEAXPEBDPEAH@Z@Z	public: virtual bool __cdecl CShaderDLL::Connect(void * __ptr64 (__cdecl*)(char const * __ptr64,int * __ptr64)) __ptr64
+?Connect@CShaderDLL@@UEAA_NP6APEAXPEBDPEAH@Z_N@Z	public: virtual bool __cdecl CShaderDLL::Connect(void * __ptr64 (__cdecl*)(char const * __ptr64,int * __ptr64),bool) __ptr64
+?DefaultFog@CBaseShader@@QEAAXXZ	public: void __cdecl CBaseShader::DefaultFog(void) __ptr64
+?DisableAlphaBlending@CBaseShader@@QEAAXXZ	public: void __cdecl CBaseShader::DisableAlphaBlending(void) __ptr64
+?DisableFog@CBaseShader@@QEAAXXZ	public: void __cdecl CBaseShader::DisableFog(void) __ptr64
+?Disconnect@CShaderDLL@@UEAAXXZ	public: virtual void __cdecl CShaderDLL::Disconnect(void) __ptr64
+?Disconnect@CShaderDLL@@UEAAX_N@Z	public: virtual void __cdecl CShaderDLL::Disconnect(bool) __ptr64
+?Draw@CBaseShader@@QEAAX_N@Z	public: void __cdecl CBaseShader::Draw(bool) __ptr64
+?DrawElements@CBaseShader@@UEAAXPEAPEAVIMaterialVar@@HPEAVIShaderShadow@@PEAVIShaderDynamicAPI@@W4VertexCompressionType_t@@PEAPEAVCBasePerMaterialContextData@@@Z	public: virtual void __cdecl CBaseShader::DrawElements(class IMaterialVar * __ptr64 * __ptr64,int,class IShaderShadow * __ptr64,class IShaderDynamicAPI * __ptr64,enum VertexCompressionType_t,class CBasePerMaterialContextData * __ptr64 * __ptr64) __ptr64
+?DrawFlashlight_dx70@CBaseShader@@QEAAXPEAPEAVIMaterialVar@@PEAVIShaderDynamicAPI@@PEAVIShaderShadow@@HH_N@Z	public: void __cdecl CBaseShader::DrawFlashlight_dx70(class IMaterialVar * __ptr64 * __ptr64,class IShaderDynamicAPI * __ptr64,class IShaderShadow * __ptr64,int,int,bool) __ptr64
+?EnableAlphaBlending@CBaseShader@@QEAAXW4ShaderBlendFactor_t@@0@Z	public: void __cdecl CBaseShader::EnableAlphaBlending(enum ShaderBlendFactor_t,enum ShaderBlendFactor_t) __ptr64
+?FindParamIndex@CBaseShader@@QEBAHPEBD@Z	public: int __cdecl CBaseShader::FindParamIndex(char const * __ptr64)const __ptr64
+?FixedFunctionAdditiveMaskedEnvmapPass@CBaseShader@@QEAAXHHHHHHHHH@Z	public: void __cdecl CBaseShader::FixedFunctionAdditiveMaskedEnvmapPass(int,int,int,int,int,int,int,int,int) __ptr64
+?FixedFunctionBaseTimesDetailPass@CBaseShader@@QEAAXHHHHH@Z	public: void __cdecl CBaseShader::FixedFunctionBaseTimesDetailPass(int,int,int,int,int) __ptr64
+?FixedFunctionMaskedEnvmapPass@CBaseShader@@QEAAXHHHHHHHHH@Z	public: void __cdecl CBaseShader::FixedFunctionMaskedEnvmapPass(int,int,int,int,int,int,int,int,int) __ptr64
+?FixedFunctionMultiplyByDetailPass@CBaseShader@@QEAAXHHHHH@Z	public: void __cdecl CBaseShader::FixedFunctionMultiplyByDetailPass(int,int,int,int,int) __ptr64
+?FixedFunctionMultiplyByLightmapPass@CBaseShader@@QEAAXHHHM@Z	public: void __cdecl CBaseShader::FixedFunctionMultiplyByLightmapPass(int,int,int,float) __ptr64
+?FixedFunctionSelfIlluminationPass@CBaseShader@@QEAAXW4Sampler_t@@HHHH@Z	public: void __cdecl CBaseShader::FixedFunctionSelfIlluminationPass(enum Sampler_t,int,int,int,int) __ptr64
+?FogToBlack@CBaseShader@@QEAAXXZ	public: void __cdecl CBaseShader::FogToBlack(void) __ptr64
+?FogToFogColor@CBaseShader@@QEAAXXZ	public: void __cdecl CBaseShader::FogToFogColor(void) __ptr64
+?FogToGrey@CBaseShader@@QEAAXXZ	public: void __cdecl CBaseShader::FogToGrey(void) __ptr64
+?FogToOOOverbright@CBaseShader@@QEAAXXZ	public: void __cdecl CBaseShader::FogToOOOverbright(void) __ptr64
+?FogToWhite@CBaseShader@@QEAAXXZ	public: void __cdecl CBaseShader::FogToWhite(void) __ptr64
+?GetAlpha@CBaseShader@@QEAAMPEAPEAVIMaterialVar@@@Z	public: float __cdecl CBaseShader::GetAlpha(class IMaterialVar * __ptr64 * __ptr64) __ptr64
+?GetColorParameter@CBaseShader@@QEBAXPEAPEAVIMaterialVar@@PEAM@Z	public: void __cdecl CBaseShader::GetColorParameter(class IMaterialVar * __ptr64 * __ptr64,float * __ptr64)const __ptr64
+?GetFallbackShader@CBaseShader@@UEBAPEBDPEAPEAVIMaterialVar@@@Z	public: virtual char const * __ptr64 __cdecl CBaseShader::GetFallbackShader(class IMaterialVar * __ptr64 * __ptr64)const __ptr64
+?GetNumParams@CBaseShader@@UEBAHXZ	public: virtual int __cdecl CBaseShader::GetNumParams(void)const __ptr64
+?GetParamDefault@CBaseShader@@UEBAPEBDH@Z	public: virtual char const * __ptr64 __cdecl CBaseShader::GetParamDefault(int)const __ptr64
+?GetParamFlags@CBaseShader@@UEBAHH@Z	public: virtual int __cdecl CBaseShader::GetParamFlags(int)const __ptr64
+?GetParamHelp@CBaseShader@@UEBAPEBDH@Z	public: virtual char const * __ptr64 __cdecl CBaseShader::GetParamHelp(int)const __ptr64
+?GetParamName@CBaseShader@@UEBAPEBDH@Z	public: virtual char const * __ptr64 __cdecl CBaseShader::GetParamName(int)const __ptr64
+?GetParamType@CBaseShader@@UEBA?AW4ShaderParamType_t@@H@Z	public: virtual enum ShaderParamType_t __cdecl CBaseShader::GetParamType(int)const __ptr64
+?GetShader@CShaderDLL@@UEAAPEAVIShader@@H@Z	public: virtual class IShader * __ptr64 __cdecl CShaderDLL::GetShader(int) __ptr64
+?GetShaderAPITextureBindHandle@CBaseShader@@QEAA_JHHH@Z	public: __int64 __cdecl CBaseShader::GetShaderAPITextureBindHandle(int,int,int) __ptr64
+?GetShaderDLL@@YAPEAVIShaderDLL@@XZ	class IShaderDLL * __ptr64 __cdecl GetShaderDLL(void)
+?GetShaderDLLInternal@@YAPEAVIShaderDLLInternal@@XZ	class IShaderDLLInternal * __ptr64 __cdecl GetShaderDLLInternal(void)
+?GetSoftwareVertexShader@CBaseShader@@UEBAQ6AXAEAVCMeshBuilder@@PEAPEAVIMaterialVar@@PEAVIShaderDynamicAPI@@@ZXZ	public: virtual void (__cdecl*__cdecl CBaseShader::GetSoftwareVertexShader(void)const __ptr64)(class CMeshBuilder & __ptr64,class IMaterialVar * __ptr64 * __ptr64,class IShaderDynamicAPI * __ptr64)
+?GetTextureDimensions@CBaseShader@@QEAAXPEAM0H@Z	public: void __cdecl CBaseShader::GetTextureDimensions(float * __ptr64,float * __ptr64,int) __ptr64
+?Grow@?$CUtlMemory@PEAVIShader@@H@@QEAAXH@Z	public: void __cdecl CUtlMemory<class IShader * __ptr64,int>::Grow(int) __ptr64
+?GrowVector@?$CUtlVector@PEAVIShader@@V?$CUtlMemory@PEAVIShader@@H@@@@IEAAXH@Z	protected: void __cdecl CUtlVector<class IShader * __ptr64,class CUtlMemory<class IShader * __ptr64,int> >::GrowVector(int) __ptr64
+?InitShaderInstance@CBaseShader@@UEAAXPEAPEAVIMaterialVar@@PEAVIShaderInit@@PEBD2@Z	public: virtual void __cdecl CBaseShader::InitShaderInstance(class IMaterialVar * __ptr64 * __ptr64,class IShaderInit * __ptr64,char const * __ptr64,char const * __ptr64) __ptr64
+?InitShaderLibCVars@@YAXP6APEAXPEBDPEAH@Z@Z	void __cdecl InitShaderLibCVars(void * __ptr64 (__cdecl*)(char const * __ptr64,int * __ptr64))
+?InitShaderParams@CBaseShader@@UEAAXPEAPEAVIMaterialVar@@PEBD@Z	public: virtual void __cdecl CBaseShader::InitShaderParams(class IMaterialVar * __ptr64 * __ptr64,char const * __ptr64) __ptr64
+?InsertBefore@?$CUtlVector@PEAVIShader@@V?$CUtlMemory@PEAVIShader@@H@@@@QEAAHHAEBQEAVIShader@@@Z	public: int __cdecl CUtlVector<class IShader * __ptr64,class CUtlMemory<class IShader * __ptr64,int> >::InsertBefore(int,class IShader * __ptr64 const & __ptr64) __ptr64
+?InsertShader@CShaderDLL@@UEAAXPEAVIShader@@@Z	public: virtual void __cdecl CShaderDLL::InsertShader(class IShader * __ptr64) __ptr64
+?IsAlphaModulating@CBaseShader@@QEAA_NXZ	public: bool __cdecl CBaseShader::IsAlphaModulating(void) __ptr64
+?IsColorModulating@CBaseShader@@QEAA_NXZ	public: bool __cdecl CBaseShader::IsColorModulating(void) __ptr64
+?IsExternallyAllocated@?$CUtlMemory@PEAVIShader@@H@@QEBA_NXZ	public: bool __cdecl CUtlMemory<class IShader * __ptr64,int>::IsExternallyAllocated(void)const __ptr64
+?IsHDREnabled@CBaseShader@@QEAA_NXZ	public: bool __cdecl CBaseShader::IsHDREnabled(void) __ptr64
+?IsTranslucent@CBaseShader@@UEBA_NPEAPEAVIMaterialVar@@@Z	public: virtual bool __cdecl CBaseShader::IsTranslucent(class IMaterialVar * __ptr64 * __ptr64)const __ptr64
+?IsUsingGraphics@CBaseShader@@QEAA_NXZ	public: bool __cdecl CBaseShader::IsUsingGraphics(void) __ptr64
+?LoadBumpMap@CBaseShader@@QEAAXH@Z	public: void __cdecl CBaseShader::LoadBumpMap(int) __ptr64
+?LoadCameraSpaceSphereMapTransform@CBaseShader@@QEAAXW4MaterialMatrixMode_t@@@Z	public: void __cdecl CBaseShader::LoadCameraSpaceSphereMapTransform(enum MaterialMatrixMode_t) __ptr64
+?LoadCameraToWorldTransform@CBaseShader@@QEAAXW4MaterialMatrixMode_t@@@Z	public: void __cdecl CBaseShader::LoadCameraToWorldTransform(enum MaterialMatrixMode_t) __ptr64
+?LoadCubeMap@CBaseShader@@QEAAXHH@Z	public: void __cdecl CBaseShader::LoadCubeMap(int,int) __ptr64
+?LoadIdentity@CBaseShader@@QEAAXW4MaterialMatrixMode_t@@@Z	public: void __cdecl CBaseShader::LoadIdentity(enum MaterialMatrixMode_t) __ptr64
+?LoadTexture@CBaseShader@@QEAAXHH@Z	public: void __cdecl CBaseShader::LoadTexture(int,int) __ptr64
+?MeshBuilder@CBaseShader@@QEAAPEAVCMeshBuilder@@XZ	public: class CMeshBuilder * __ptr64 __cdecl CBaseShader::MeshBuilder(void) __ptr64
+?NeedsFullFrameBufferTexture@CBaseShader@@UEBA_NPEAPEAVIMaterialVar@@_N@Z	public: virtual bool __cdecl CBaseShader::NeedsFullFrameBufferTexture(class IMaterialVar * __ptr64 * __ptr64,bool)const __ptr64
+?NeedsPowerOfTwoFrameBufferTexture@CBaseShader@@UEBA_NPEAPEAVIMaterialVar@@_N@Z	public: virtual bool __cdecl CBaseShader::NeedsPowerOfTwoFrameBufferTexture(class IMaterialVar * __ptr64 * __ptr64,bool)const __ptr64
+?OnInitShaderParams@CBaseShader@@UEAAXPEAPEAVIMaterialVar@@PEBD@Z	public: virtual void __cdecl CBaseShader::OnInitShaderParams(class IMaterialVar * __ptr64 * __ptr64,char const * __ptr64) __ptr64
+?Purge@?$CUtlMemory@PEAVIShader@@H@@QEAAXXZ	public: void __cdecl CUtlMemory<class IShader * __ptr64,int>::Purge(void) __ptr64
+?RegisterConCommandBase@CShaderLibConVarAccessor@@UEAA_NPEAVConCommandBase@@@Z	public: virtual bool __cdecl CShaderLibConVarAccessor::RegisterConCommandBase(class ConCommandBase * __ptr64) __ptr64
+?RemoveAll@?$CUtlVector@PEAVIShader@@V?$CUtlMemory@PEAVIShader@@H@@@@QEAAXXZ	public: void __cdecl CUtlVector<class IShader * __ptr64,class CUtlMemory<class IShader * __ptr64,int> >::RemoveAll(void) __ptr64
+?SetAdditiveBlendingShadowState@CBaseShader@@QEAAXH_N@Z	public: void __cdecl CBaseShader::SetAdditiveBlendingShadowState(int,bool) __ptr64
+?SetBlendingShadowState@CBaseShader@@QEAAXW4BlendType_t@@@Z	public: void __cdecl CBaseShader::SetBlendingShadowState(enum BlendType_t) __ptr64
+?SetColorState@CBaseShader@@QEAAXH_N@Z	public: void __cdecl CBaseShader::SetColorState(int,bool) __ptr64
+?SetDefaultBlendingShadowState@CBaseShader@@QEAAXH_N@Z	public: void __cdecl CBaseShader::SetDefaultBlendingShadowState(int,bool) __ptr64
+?SetDynamicEnvMappingState@CBaseShader@@QEAAXHHHHHHHHH@Z	public: void __cdecl CBaseShader::SetDynamicEnvMappingState(int,int,int,int,int,int,int,int,int) __ptr64
+?SetFixedFunctionTextureScale@CBaseShader@@QEAAXW4MaterialMatrixMode_t@@H@Z	public: void __cdecl CBaseShader::SetFixedFunctionTextureScale(enum MaterialMatrixMode_t,int) __ptr64
+?SetFixedFunctionTextureScaledTransform@CBaseShader@@QEAAXW4MaterialMatrixMode_t@@HH@Z	public: void __cdecl CBaseShader::SetFixedFunctionTextureScaledTransform(enum MaterialMatrixMode_t,int,int) __ptr64
+?SetFixedFunctionTextureTransform@CBaseShader@@QEAAXW4MaterialMatrixMode_t@@H@Z	public: void __cdecl CBaseShader::SetFixedFunctionTextureTransform(enum MaterialMatrixMode_t,int) __ptr64
+?SetFixedFunctionTextureTranslation@CBaseShader@@QEAAXW4MaterialMatrixMode_t@@H@Z	public: void __cdecl CBaseShader::SetFixedFunctionTextureTranslation(enum MaterialMatrixMode_t,int) __ptr64
+?SetFlashlightFixedFunctionTextureTransform@CBaseShader@@QEAAXW4MaterialMatrixMode_t@@@Z	public: void __cdecl CBaseShader::SetFlashlightFixedFunctionTextureTransform(enum MaterialMatrixMode_t) __ptr64
+?SetInitialShadowState@CBaseShader@@QEAAXXZ	public: void __cdecl CBaseShader::SetInitialShadowState(void) __ptr64
+?SetModulationDynamicState@CBaseShader@@QEAAXH@Z	public: void __cdecl CBaseShader::SetModulationDynamicState(int) __ptr64
+?SetModulationShadowState@CBaseShader@@QEAAXH@Z	public: void __cdecl CBaseShader::SetModulationShadowState(int) __ptr64
+?SetNormalBlendingShadowState@CBaseShader@@QEAAXH_N@Z	public: void __cdecl CBaseShader::SetNormalBlendingShadowState(int,bool) __ptr64
+?SetShadowEnvMappingState@CBaseShader@@QEAAHHH@Z	public: int __cdecl CBaseShader::SetShadowEnvMappingState(int,int) __ptr64
+?ShaderCount@CShaderDLL@@UEBAHXZ	public: virtual int __cdecl CShaderDLL::ShaderCount(void)const __ptr64
+?ShiftElementsRight@?$CUtlVector@PEAVIShader@@V?$CUtlMemory@PEAVIShader@@H@@@@IEAAXHH@Z	protected: void __cdecl CUtlVector<class IShader * __ptr64,class CUtlMemory<class IShader * __ptr64,int> >::ShiftElementsRight(int,int) __ptr64
+?SingleTextureLightmapBlendMode@CBaseShader@@QEAAXXZ	public: void __cdecl CBaseShader::SingleTextureLightmapBlendMode(void) __ptr64
+?TextureIsTranslucent@CBaseShader@@QEAA_NH_N@Z	public: bool __cdecl CBaseShader::TextureIsTranslucent(int,bool) __ptr64
+?UsingEditor@CBaseShader@@QEBA_NPEAPEAVIMaterialVar@@@Z	public: bool __cdecl CBaseShader::UsingEditor(class IMaterialVar * __ptr64 * __ptr64)const __ptr64
+?UsingFlashlight@CBaseShader@@QEBA_NPEAPEAVIMaterialVar@@@Z	public: bool __cdecl CBaseShader::UsingFlashlight(class IMaterialVar * __ptr64 * __ptr64)const __ptr64
+?g_ConVarAccessor@@3VCShaderLibConVarAccessor@@A	class CShaderLibConVarAccessor g_ConVarAccessor
+?g_pConfig@@3PEBUMaterialSystem_Config_t@@EB	struct MaterialSystem_Config_t const * __ptr64 const __ptr64 g_pConfig
+?g_pHardwareConfig@@3PEAVIMaterialSystemHardwareConfig@@EA	class IMaterialSystemHardwareConfig * __ptr64 __ptr64 g_pHardwareConfig
+?g_pSLShaderSystem@@3PEAVIShaderSystem@@EA	class IShaderSystem * __ptr64 __ptr64 g_pSLShaderSystem
+?g_shaderConfigDumpEnable@@3_NA	bool g_shaderConfigDumpEnable
+?s_nModulationFlags@CBaseShader@@0HA	private: static int CBaseShader::s_nModulationFlags
+?s_pMeshBuilder@CBaseShader@@0PEAVCMeshBuilder@@EA	private: static class CMeshBuilder * __ptr64 __ptr64 CBaseShader::s_pMeshBuilder
+?s_pShaderAPI@CBaseShader@@1PEAVIShaderDynamicAPI@@EA	protected: static class IShaderDynamicAPI * __ptr64 __ptr64 CBaseShader::s_pShaderAPI
+?s_pShaderInit@CBaseShader@@1PEAVIShaderInit@@EA	protected: static class IShaderInit * __ptr64 __ptr64 CBaseShader::s_pShaderInit
+?s_pShaderShadow@CBaseShader@@1PEAVIShaderShadow@@EA	protected: static class IShaderShadow * __ptr64 __ptr64 CBaseShader::s_pShaderShadow
+?s_pTextureGroupName@CBaseShader@@1PEBDEB	protected: static char const * __ptr64 const __ptr64 CBaseShader::s_pTextureGroupName
+?s_ppParams@CBaseShader@@2PEAPEAVIMaterialVar@@EA	public: static class IMaterialVar * __ptr64 * __ptr64 __ptr64 CBaseShader::s_ppParams
+?shaderlib_lib_is_a_release_build@@3HA	int shaderlib_lib_is_a_release_build
+__real@3f800000	__real@3f800000
+__real@40000000	__real@40000000
+__real@400ccccd	__real@400ccccd
+__real@437f0000	__real@437f0000
+__xmm@000000003f8000000000000000000000	__xmm@000000003f8000000000000000000000
+__xmm@3f8000003f8000003f8000003f800000	__xmm@3f8000003f8000003f8000003f800000
+__xmm@7fffffff7fffffff7fffffff7fffffff	__xmm@7fffffff7fffffff7fffffff7fffffff
+fabsf	fabsf

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Copyright (c) 2026 Error7E35 Studio
+     See the repository LICENSE.txt for Blue Engine licensing terms. -->
+
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+ <ItemGroup Label="ProjectConfigurations">
+  <ProjectConfiguration Include="Debug|x64"><Configuration>Debug</Configuration><Platform>x64</Platform></ProjectConfiguration>
+  <ProjectConfiguration Include="Release|x64"><Configuration>Release</Configuration><Platform>x64</Platform></ProjectConfiguration>
+ </ItemGroup>
+ <PropertyGroup Label="Globals"><ProjectGuid>{B8FA9096-643B-439E-8A65-A243264B0061}</ProjectGuid><Keyword>Win32Proj</Keyword><RootNamespace>MaterialSystem_bgfx</RootNamespace></PropertyGroup>
+ <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+ <PropertyGroup Label="Configuration"><ConfigurationType>Utility</ConfigurationType><PlatformToolset>v143</PlatformToolset></PropertyGroup>
+ <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+ <PropertyGroup><OutDir Condition="'$(OutDir)'==''">$(SolutionDir)x64\$(Configuration)\</OutDir><DisableFastUpToDateCheck>true</DisableFastUpToDateCheck><BlueMaterialBuildArguments Condition="'$(BlueMaterialBuild)'!=''">--build &quot;$(BlueMaterialBuild)&quot;</BlueMaterialBuildArguments></PropertyGroup>
+ <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+ <Target Name="BuildBlueMaterialModules" BeforeTargets="Build" Condition="'$(DesignTimeBuild)'!='true'">
+  <Exec Command="python &quot;$(MSBuildThisFileDirectory)BuildMaterialModules.py&quot; --configuration $(Configuration) --output &quot;$(OutDir).&quot; $(BlueMaterialBuildArguments)" />
+ </Target>
+ <ItemGroup><None Include="CMakeLists.txt"/><None Include="BuildMaterialModules.py"/><None Include="PatchBgfxSharedData.cmake"/><ClInclude Include="BlueMaterialSystemAPI.h"/></ItemGroup>
+ <ItemGroup><ProjectReference Include="..\IArchitecture\IArchitecture.vcxproj"><Project>{CF757432-D049-4824-B626-7961E4DC3DDE}</Project><LinkLibraryDependencies>false</LinkLibraryDependencies></ProjectReference></ItemGroup>
+</Project>

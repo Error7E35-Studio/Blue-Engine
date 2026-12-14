@@ -1,0 +1,31 @@
+{
+  "format": 1,
+  "backends": [
+    {
+      "id": "visual-studio-2022",
+      "label": "Visual Studio 2022 (.sln / .vcxproj)",
+      "driver": "msbuild"
+    }
+  ],
+  "targets": [
+    {
+      "id": "windows-nt6-amd64-vs2022",
+      "label": "Windows NT 6.x+ / AMD64 / MSVC v143",
+      "os": "Windows NT 6.x+",
+      "arch": "AMD64",
+      "toolchain": "MSVC v143",
+      "backend": "visual-studio-2022",
+      "msbuild_platform": "x64",
+      "platform_toolset": "v143",
+      "hosts": ["windows", "linux", "macos"],
+      "configurations": ["Release", "Debug"],
+      "scopes": ["full", "game"],
+      "public_libraries": {
+        "engine": {"path": "Blue Engine Core/lib/public"},
+        "sdk": {"path": "source-sdk-2013-master/src/lib/public/x64"}
+      },
+      "build_hosts": ["windows"],
+      "notes": "Generation is host-independent. Building requires an installed Windows MSVC toolchain. No other full-engine target is certified."
+    }
+  ]
+}

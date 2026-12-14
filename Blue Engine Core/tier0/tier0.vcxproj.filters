@@ -1,0 +1,181 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003" ToolsVersion="4.0">
+  <ItemGroup>
+    <Filter Include="源文件">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;c++;cppm;ixx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="头文件">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;h++;hm;inl;inc;ipp;xsd</Extensions>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="include\BlueAssert.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="include\Log.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="include\OS.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="include\Platform.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="include\Tier0.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="include\Types.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="BlueTier0API.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="BlueSyncAPI.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="BlueTlsAPI.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Bridge\Bridge\BlueWaitAPI.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="BlueUtilityAPI.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="BlueThreadHostAPI.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="BlueTraceAPI.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="BlueMemoryAPI.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="BlueDiagnosticsAPI.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="RuntimeServices.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="BlueThreadCompatAPI.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="DebugPolicy.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="BlueClockAPI.h">
+      <Filter>源文件</Filter>
+    </ClInclude>
+    <ClInclude Include="BlueConsoleAPI.h">
+      <Filter>源文件</Filter>
+    </ClInclude>
+    <ClInclude Include="BlueCpuInfoAPI.h">
+      <Filter>源文件</Filter>
+    </ClInclude>
+    <ClInclude Include="BlueThreadAPI.h">
+      <Filter>源文件</Filter>
+    </ClInclude>
+    <ClInclude Include="BlueModuleAPI.h">
+      <Filter>源文件</Filter>
+    </ClInclude>
+    <ClInclude Include="BlueWindowsLiveAPI.h">
+      <Filter>源文件</Filter>
+    </ClInclude>
+    <ClInclude Include="BlueCrashInternal.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="BlueCrashAPI.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="BlueCrashLog.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="BlueCrashScreenWin32.h">
+      <Filter>源文件</Filter>
+    </ClInclude>
+    <ClInclude Include="CrashLocalization.h">
+      <Filter>源文件</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="src\Assert.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Log.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="src\OSWin32.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Tier0.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="RuntimeServices.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="BlueTier0API.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="BlueThreadAPI.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="BlueWaitAPI.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="BlueTlsAPI.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="BlueUtilityAPI.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="BlueSyncAPI.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="BlueThreadHostAPI.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="BlueDiagnosticsAPI.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="BlueTraceAPI.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="BlueMemoryAPI.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="BlueClockAPI.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="BlueConsoleAPI.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="BlueCpuInfoAPI.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="BlueThreadCompatAPI.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="BlueModuleAPI.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="BlueWindowsLiveAPI.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="BlueCrashScreenWin32.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="CrashLocalization.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="BlueCrashService.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="BlueSharedNew.inl">
+      <Filter>头文件</Filter>
+    </None>
+  </ItemGroup>
+</Project>

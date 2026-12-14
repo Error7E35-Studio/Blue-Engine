@@ -1,0 +1,23 @@
+[
+  {
+    "path": "LICENSES/Apache-2.0.txt",
+    "source": "https://www.apache.org/licenses/LICENSE-2.0.txt",
+    "source_sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+    "saved_sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+    "publisher_example_header_removed": false
+  },
+  {
+    "path": "LICENSES/OFL-1.1.txt",
+    "source": "https://openfontlicense.org/documents/OFL.txt",
+    "source_sha256": "1d361a8f8e8ce6e68457dcd93fb56e162e6baa3bbb7e7573a290d44399f6b57e",
+    "saved_sha256": "6863ff4dc820f24756b6acfb38a2c6bc19d5b8d71b17030330a6f16eb4cee348",
+    "publisher_example_header_removed": true
+  },
+  {
+    "path": "LICENSES/assets/CC-BY-4.0.txt",
+    "source": "https://creativecommons.org/licenses/by/4.0/legalcode.txt",
+    "source_sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+    "saved_sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+    "publisher_example_header_removed": false
+  }
+]

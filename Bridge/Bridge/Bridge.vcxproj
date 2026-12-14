@@ -1,0 +1,372 @@
+<?xml version='1.0' encoding='utf-8'?>
+<!-- Copyright (c) 2026 Error7E35 Studio (Blue Engine contributions).
+     See the repository LICENSE.txt for Blue Engine licensing terms. -->
+
+<Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003" DefaultTargets="Build">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|Win32">
+      <Configuration>Debug</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|Win32">
+      <Configuration>Release</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="BlueSourceBridge.cpp" />
+    <ClCompile Include="BridgeCrashCapture.cpp" />
+    <ClCompile Include="BridgeRuntime.cpp" />
+    <ClCompile Include="BspBridge.cpp" />
+    <ClCompile Include="ContentSystem.cpp" />
+    <ClCompile Include="SourceAssertExports.cpp" />
+    <ClCompile Include="SourceAssetLoader.cpp" />
+    <ClCompile Include="SourceBenchmarkExports.cpp" />
+    <ClCompile Include="SourceClockExports.cpp" />
+    <ClCompile Include="SourceCommandLineExports.cpp" />
+    <ClCompile Include="SourceCommandTokenizer.cpp">
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Release|x64'">true</ExcludedFromBuild>
+    </ClCompile>
+    <ClCompile Include="SourceConsoleExports.cpp" />
+    <ClCompile Include="SourceCpuExports.cpp" />
+    <ClCompile Include="SourceCvarProvider.cpp" />
+    <ClCompile Include="SourceDataCache.cpp" />
+    <ClCompile Include="SourceDiagnosticsExports.cpp" />
+    <ClCompile Include="SourceEngineServerCompile.cpp" />
+    <ClCompile Include="SourceGameEvents.cpp" />
+    <ClCompile Include="SourceGameHostProvider.cpp" />
+    <ClCompile Include="SourceGameModules.cpp" />
+    <ClCompile Include="SourceHostCvars.cpp" />
+    <ClCompile Include="SourceHostServerCommands.cpp" />
+    <ClCompile Include="SourceInitTest.cpp" />
+    <ClCompile Include="SourceInputSystem.cpp" />
+    <ClCompile Include="SourceKeyValues.cpp" />
+    <ClCompile Include="SourceKeyValuesBinding.cpp" />
+    <ClCompile Include="SourceMdlLoader.cpp" />
+    <ClCompile Include="SourceMemoryExports.cpp" />
+    <ClCompile Include="SourcePakReader.cpp" />
+    <ClCompile Include="SourceProcessProvider.cpp" />
+    <ClCompile Include="SourceQueuedLoader.cpp" />
+    <ClCompile Include="SourceRandomProvider.cpp" />
+    <ClCompile Include="SourceSceneCodec.cpp" />
+    <ClCompile Include="SourceSceneFileCache.cpp" />
+    <ClCompile Include="SourceServerCommandExecutor.cpp" />
+    <ClCompile Include="SourceServerStringTables.cpp" />
+    <ClCompile Include="SourceSpatialPartition.cpp" />
+    <ClCompile Include="SourceStaticProps.cpp" />
+    <ClCompile Include="SourceSyncExports.cpp" />
+    <ClCompile Include="SourceTelemetryExports.cpp" />
+    <ClCompile Include="SourceThreadCompatExports.cpp" />
+    <ClCompile Include="SourceThreadExports.cpp" />
+    <ClCompile Include="SourceThreadObjects.cpp" />
+    <ClCompile Include="SourceTier0Exports.cpp" />
+    <ClCompile Include="SourceTlsExports.cpp" />
+    <ClCompile Include="SourceTraceExports.cpp" />
+    <ClCompile Include="SourceTSContainerTests.cpp" />
+    <ClCompile Include="SourceUtilityExports.cpp" />
+    <ClCompile Include="SourceVCRExports.cpp" />
+    <ClCompile Include="SourceVGUIProvider.cpp" />
+    <ClCompile Include="SourceVmtLoader.cpp" />
+    <ClCompile Include="SourceVoiceProvider.cpp" />
+    <ClCompile Include="SourceVProfExports.cpp" />
+    <ClCompile Include="SourceVtfLoader.cpp" />
+    <ClCompile Include="SourceWaitExports.cpp" />
+    <ClCompile Include="SourceWorldBrushVolumes.cpp" />
+    <ClCompile Include="VpkReader.cpp" />
+    <ClCompile Include="legacy\SourceBridgeCamera.cpp" />
+    <ClCompile Include="legacy\BlueCameraExchange.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="BlueEntityBinding.h" />
+    <ClInclude Include="BlueEntitySpatialBoundsBinding.h" />
+    <ClInclude Include="BridgeCrashCapture.h" />
+    <ClInclude Include="BlueEntityTransformBinding.h" />
+    <ClInclude Include="BluePhysicsTraceBinding.h" />
+    <ClInclude Include="BlueSourceBridge.h" />
+    <ClInclude Include="BlueSourceEntityPose.h" />
+    <ClInclude Include="BlueSpatialQueryBinding.h" />
+    <ClInclude Include="BlueThreadCompatBinding.h" />
+    <ClInclude Include="BlueWorldServiceBinding.h" />
+    <ClInclude Include="BridgeExport.h" />
+    <ClInclude Include="BlueTier0Binding.h" />
+    <ClInclude Include="BspBridge.h" />
+    <ClInclude Include="ContentSystem.h" />
+    <ClInclude Include="SourceAssetLoader.h" />
+    <ClInclude Include="SourceAssetTypes.h" />
+    <ClInclude Include="SourceCrtSupport.h" />
+    <ClInclude Include="SourceEdictStore.h" />
+    <ClInclude Include="SourceEngineServerBase.h" />
+    <ClInclude Include="SourceEngineTraceBase.h" />
+    <ClInclude Include="SourceEntityBoxTrace.h" />
+    <ClInclude Include="SourceEntityTransformSync.h" />
+    <ClInclude Include="SourceInputCodes.h" />
+    <ClInclude Include="SourceKeyValues.h" />
+    <ClInclude Include="SourceMdlLoader.h" />
+    <ClInclude Include="SourceModelPrecache.h" />
+    <ClInclude Include="SourcePakReader.h" />
+    <ClInclude Include="SourceSceneCodec.h" />
+    <ClInclude Include="SourceSceneImage.h" />
+    <ClInclude Include="SourceScreenNotice.h" />
+    <ClInclude Include="SourceSentenceCatalog.h" />
+    <ClInclude Include="SourceServerCommandContext.h" />
+    <ClInclude Include="SourceServerCommandQueue.h" />
+    <ClInclude Include="SourceServerLifecycle.h" />
+    <ClInclude Include="SourceServerMapState.h" />
+    <ClInclude Include="SourceServerMessages.h" />
+    <ClInclude Include="SourceServerResourceCache.h" />
+    <ClInclude Include="SourceServerTransmission.h" />
+    <ClInclude Include="SourceServerVisibility.h" />
+    <ClInclude Include="SourceSimulationClock.h" />
+    <ClInclude Include="SourceStaticPropLoader.h" />
+    <ClInclude Include="SourceThreadABI.h" />
+    <ClInclude Include="SourceTitles.h" />
+    <ClInclude Include="SourceVisibilityImport.h" />
+    <ClInclude Include="SourceVmtLoader.h" />
+    <ClInclude Include="SourceVtfLoader.h" />
+    <ClInclude Include="SourceWorldBrushInfo.h" />
+    <ClInclude Include="SourceWorldTrace.h" />
+    <ClInclude Include="SourceWorldTraceAdapter.h" />
+    <ClInclude Include="VpkReader.h" />
+    <ClInclude Include="legacy\SourceBridgeCamera.h" />
+    <ClInclude Include="legacy\SourceBridgeCameraTypes.h" />
+    <ClInclude Include="legacy\ISourceBridgeCamera.h" />
+    <ClInclude Include="legacy\BlueCameraExchange.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <Library Include="..\..\source-sdk-2013-master\src\lib\public\x64\tier1.lib" />
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <VCProjectVersion>17.0</VCProjectVersion>
+    <Keyword>Win32Proj</Keyword>
+    <ProjectGuid>{b95ed500-76a7-4c5e-aff3-fa7cd84d1ea4}</ProjectGuid>
+    <RootNamespace>Bridge</RootNamespace>
+    <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>DynamicLibrary</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <WholeProgramOptimization>false</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+    <UseOfMfc>false</UseOfMfc>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="Shared">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <TargetExt>.dll</TargetExt>
+  </PropertyGroup>
+  <ItemDefinitionGroup>
+    <ClCompile>
+      <AdditionalOptions>/utf-8 %(AdditionalOptions)</AdditionalOptions>
+      <AdditionalIncludeDirectories>$(ProjectDir)..\..\Blue Engine Core\Engine;$(ProjectDir)..\..\source-sdk-2013-master\src\public;$(ProjectDir)..\..\source-sdk-2013-master\src\public\tier0;$(ProjectDir)..\..\source-sdk-2013-master\src\public\tier1;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <LanguageStandard>stdcpp17</LanguageStandard>
+    </ClCompile>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>WIN32;_DEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>WIN32;NDEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>BLUE_ENGINE_DEBUG=1;_DEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <RuntimeLibrary>MultiThreadedDebug</RuntimeLibrary>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>NDEBUG;_ITERATOR_DEBUG_LEVEL=0;_CONSOLE;JPH_DISABLE_CUSTOM_ALLOCATOR;_SILENCE_CXX20_U8PATH_DEPRECATION_WARNING;BLUE_BRIDGE_EXPORTS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <RuntimeLibrary>MultiThreaded</RuntimeLibrary>
+      <AdditionalIncludeDirectories>$(ProjectDir)..\..\Blue Engine Core\Engine;$(ProjectDir)..\..\source-sdk-2013-master\src\vphysics_jolt\joltphysics\src;$(ProjectDir)..\..\Blue Engine Core\tier0\;$(ProjectDir)..\..\Blue Engine Core\tier0\include;$(ProjectDir)..\..\source-sdk-2013-master\src\public;$(ProjectDir)..\..\source-sdk-2013-master\src\public\tier0;$(ProjectDir)..\..\source-sdk-2013-master\src\public\tier1;$(ProjectDir)..\..\source-sdk-2013-master\src\common;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+  </ItemDefinitionGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+  <ItemGroup>
+    <ClCompile Include="SourceEngineServerProvider.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="SourceAudio.h" />
+    <ClInclude Include="SourceSoundFile.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="SourceEngineSoundProvider.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="SourceVoxLoader.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="SourceModelInfoProvider.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="SourceModelDetails.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="SourceEngineTraceProvider.cpp" />
+    <ClCompile Include="SourceFileSystemProvider.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="SourceSoundParameters.cpp" />
+    <ClCompile Include="SourceSoundEmitterProvider.cpp" />
+    <ClCompile Include="SourceGameStatsProvider.cpp" />
+    <ClCompile Include="SourceServerPluginProvider.cpp" />
+    <ClInclude Include="SourceSoundScriptSupport.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="BlueBridgeServiceAPI.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="SourceMaterialSystemProvider.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="SourcePhysicsProvider.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="SourceServerToolsProvider.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="SourceSharedNew.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="SourceVGUISurface.inl" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="SourceClientCollisionProvider.cpp" />
+    <ClCompile Include="SourceClientDebugProvider.cpp" />
+    <ClCompile Include="SourceClientEffectsProvider.cpp" />
+    <ClCompile Include="SourceClientSceneProvider.cpp" />
+    <ClCompile Include="SourceClientShadowProvider.cpp" />
+    <ClCompile Include="SourceClientStringTables.cpp" />
+    <ClCompile Include="SourceClientToolsProvider.cpp" />
+    <ClCompile Include="SourceEngineClientProvider.cpp" />
+    <ClCompile Include="SourceMaterialRenderContext.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="SourceVGUIInput.inl" />
+    <ClInclude Include="SourceVGUIPlatform.inl" />
+    <ClInclude Include="SourceVGUIResources.inl" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="SourceGameUIHost.cpp" />
+    <ClCompile Include="SourceGameUIProviders.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="SourceModuleLoader.cpp" />
+    <ClInclude Include="SourceModuleLoader.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="SourceVGUIAudio.inl" />
+  </ItemGroup>
+  <ItemGroup><ClCompile Include="SourceGameConsole.cpp" /><ClInclude Include="SourceGameConsole.h" /></ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="SourceVideoSettings.cpp" />
+    <ClInclude Include="SourceVideoSettings.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="SourceGraphicsPreferences.cpp" />
+    <ClInclude Include="SourceGraphicsPreferences.h" />
+    <ClInclude Include="SourceGraphicsBackendUI.inl" />
+    <ClInclude Include="SourceGraphicsRestartNotice.inl" />
+  </ItemGroup>
+  <ItemGroup><ClInclude Include="SourceClientConfig.inl" /></ItemGroup>
+<ItemGroup><None Include="SourceRigidPhysics.inl" /><None Include="SourceRigidEnvironment.inl" /><None Include="SourcePhysicsCollision.inl" /></ItemGroup><ItemGroup><ClCompile Include="SourceVirtualModel.cpp" /></ItemGroup>  <ItemGroup>
+    <None Include="ContentSteamRoots.inl" />
+    <None Include="SourceVehicleParameters.inl" />
+    <None Include="SourceRigidVehicle.inl" />
+    <None Include="SourceRigidContacts.inl" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="SourceWorldRender.cpp" />
+    <ClInclude Include="SourceWorldRender.h" />
+    <ClInclude Include="BlueSourceModelPacket.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="SourceLocalClient.inl" />
+    <ClInclude Include="SourceClientWorldQuery.inl" />
+    <ClInclude Include="SourceRigidPlayer.inl" />
+    <ClInclude Include="SourceRigidShadow.inl" />
+  </ItemGroup>
+</Project>

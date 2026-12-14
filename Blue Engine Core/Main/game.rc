@@ -1,0 +1,10 @@
+// Copyright (c) 2026 Error7E35 Studio
+// See the repository LICENSE.txt for Blue Engine licensing terms.
+
+#include <windows.h>
+#include "resource.h"
+
+// Blue Engine / Game Application Icon
+// Windows executable icon resource
+
+IDI_ICON1 ICON "game.ico"

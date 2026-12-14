@@ -1,0 +1,6 @@
+#!/bin/sh
+# Copyright (c) 2026 Error7E35 Studio
+# See the repository LICENSE.txt for Blue Engine licensing terms.
+set -eu
+task_bundle_bin=$(CDPATH= cd -- "$(dirname -- "$0")/../BPC.app/Contents/MacOS" && pwd)
+exec "$task_bundle_bin/bpc-cli" "$@"

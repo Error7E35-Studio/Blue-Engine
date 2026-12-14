@@ -1,0 +1,337 @@
+decorated	demangled
+??$AdvanceVertexF@$06$07@CVertexBuilder@@QEAAXXZ	public: void __cdecl CVertexBuilder::AdvanceVertexF<7,8>(void) __ptr64
+??$Min@H@@YAHAEBH0@Z	int __cdecl Min<int>(int const & __ptr64,int const & __ptr64)
+??$min@H@@YAAEBHAEBH0@Z	int const & __ptr64 __cdecl min<int>(int const & __ptr64,int const & __ptr64)
+??0?$CUtlMemory@PEAVKeyValues@@H@@QEAA@HH@Z	public: __cdecl CUtlMemory<class KeyValues * __ptr64,int>::CUtlMemory<class KeyValues * __ptr64,int>(int,int) __ptr64
+??0?$CUtlMemory@VCUtlString@@H@@QEAA@HH@Z	public: __cdecl CUtlMemory<class CUtlString,int>::CUtlMemory<class CUtlString,int>(int,int) __ptr64
+??0CMaterialReference@@QEAA@PEBD0_N@Z	public: __cdecl CMaterialReference::CMaterialReference(char const * __ptr64,char const * __ptr64,bool) __ptr64
+??0CP4Factory@@QEAA@XZ	public: __cdecl CP4Factory::CP4Factory(void) __ptr64
+??0CP4File@@QEAA@PEBD@Z	public: __cdecl CP4File::CP4File(char const * __ptr64) __ptr64
+??0CTextureReference@@QEAA@AEBV0@@Z	public: __cdecl CTextureReference::CTextureReference(class CTextureReference const & __ptr64) __ptr64
+??0CTextureReference@@QEAA@XZ	public: __cdecl CTextureReference::CTextureReference(void) __ptr64
+??0CUtlStreamBuffer@@QEAA@PEBD0H_N@Z	public: __cdecl CUtlStreamBuffer::CUtlStreamBuffer(char const * __ptr64,char const * __ptr64,int,bool) __ptr64
+??0CUtlStreamBuffer@@QEAA@XZ	public: __cdecl CUtlStreamBuffer::CUtlStreamBuffer(void) __ptr64
+??0InFileRIFF@@QEAA@PEBDAEAVIFileReadBinary@@@Z	public: __cdecl InFileRIFF::InFileRIFF(char const * __ptr64,class IFileReadBinary & __ptr64) __ptr64
+??0IterateOutputRIFF@@QEAA@AEAV0@@Z	public: __cdecl IterateOutputRIFF::IterateOutputRIFF(class IterateOutputRIFF & __ptr64) __ptr64
+??0IterateOutputRIFF@@QEAA@AEAVOutFileRIFF@@@Z	public: __cdecl IterateOutputRIFF::IterateOutputRIFF(class OutFileRIFF & __ptr64) __ptr64
+??0IterateRIFF@@QEAA@AEAV0@@Z	public: __cdecl IterateRIFF::IterateRIFF(class IterateRIFF & __ptr64) __ptr64
+??0IterateRIFF@@QEAA@AEAVInFileRIFF@@H@Z	public: __cdecl IterateRIFF::IterateRIFF(class InFileRIFF & __ptr64,int) __ptr64
+??0OutFileRIFF@@QEAA@PEBDAEAVIFileWriteBinary@@@Z	public: __cdecl OutFileRIFF::OutFileRIFF(char const * __ptr64,class IFileWriteBinary & __ptr64) __ptr64
+??1?$CUtlMemory@EH@@QEAA@XZ	public: __cdecl CUtlMemory<unsigned char,int>::~CUtlMemory<unsigned char,int>(void) __ptr64
+??1?$CUtlMemory@PEAVKeyValues@@H@@QEAA@XZ	public: __cdecl CUtlMemory<class KeyValues * __ptr64,int>::~CUtlMemory<class KeyValues * __ptr64,int>(void) __ptr64
+??1?$CUtlMemory@VCUtlString@@H@@QEAA@XZ	public: __cdecl CUtlMemory<class CUtlString,int>::~CUtlMemory<class CUtlString,int>(void) __ptr64
+??1CMaterialReference@@QEAA@XZ	public: __cdecl CMaterialReference::~CMaterialReference(void) __ptr64
+??1CP4Factory@@QEAA@XZ	public: __cdecl CP4Factory::~CP4Factory(void) __ptr64
+??1CP4File@@UEAA@XZ	public: virtual __cdecl CP4File::~CP4File(void) __ptr64
+??1CTextureReference@@QEAA@XZ	public: __cdecl CTextureReference::~CTextureReference(void) __ptr64
+??1CUtlStreamBuffer@@QEAA@XZ	public: __cdecl CUtlStreamBuffer::~CUtlStreamBuffer(void) __ptr64
+??1InFileRIFF@@QEAA@XZ	public: __cdecl InFileRIFF::~InFileRIFF(void) __ptr64
+??1OutFileRIFF@@QEAA@XZ	public: __cdecl OutFileRIFF::~OutFileRIFF(void) __ptr64
+??4CTextureReference@@QEAAXAEAV0@@Z	public: void __cdecl CTextureReference::operator=(class CTextureReference & __ptr64) __ptr64
+??_7CFSIOReadBinary@@6B@	const CFSIOReadBinary::`vftable'
+??_7CFSIOWriteBinary@@6B@	const CFSIOWriteBinary::`vftable'
+??_7CP4File@@6B@	const CP4File::`vftable'
+??_7CP4File_Dummy@@6B@	const CP4File_Dummy::`vftable'
+??_C@_00CNPNBAHC@@	`string'
+??_C@_01KICIPPFI@?2@	`string'
+??_C@_01LFCBOECM@?4@	`string'
+??_C@_02DJGKEECL@?4?4@	`string'
+??_C@_02DKCKIIND@?$CFs@	`string'
+??_C@_02GMLFBBN@wb@	`string'
+??_C@_02JDPG@rb@	`string'
+??_C@_02LNLKOMPL@xx@	`string'
+??_C@_03FIBGOAPP@MOD@	`string'
+??_C@_03OFAPEBGM@?$CFs?6@	`string'
+??_C@_04EDLLLMBI@?$CFs?2?$CK@	`string'
+??_C@_04FKBCGBBJ@?4360@	`string'
+??_C@_04HHHPGODM@glob@	`string'
+??_C@_05BMGBEOOC@?$CFs?2?$CFs@	`string'
+??_C@_05EIDBELPO@LOCAL@	`string'
+??_C@_05IBKHEPBK@?$CDglob@	`string'
+??_C@_06EDIJKDPN@VP4002@	`string'
+??_C@_07GPFILPNN@?$CDinsert@	`string'
+??_C@_07OKONOJC@?4?4done?6@	`string'
+??_C@_07PMAMKJOL@?$CDupdate@	`string'
+??_C@_08BIMOEOOH@GAMEROOT@	`string'
+??_C@_08DEDIIPBD@$ignorez@	`string'
+??_C@_08KPNJGLF@?$CFs?4360?$CFs@	`string'
+??_C@_09EJHLMDCH@wireframe@	`string'
+??_C@_09FNKPAMHJ@MOD_WRITE@	`string'
+??_C@_0BA@DJHJNDEB@bind?5?$CC?$CFs?$CC?5?$CC?$CFs?$CC?6@	`string'
+??_C@_0BA@GOABPCHJ@__utilWireframe@	`string'
+??_C@_0BB@DHLFOMEN@filesystem_stdio@	`string'
+??_C@_0BB@LDCMLIBC@filesystem_steam@	`string'
+??_C@_0BC@LDFGJHOB@VBAllocTracker001@	`string'
+??_C@_0BC@LOJLMAAH@__utilVertexColor@	`string'
+??_C@_0BD@HANHFBDE@VMaterialSystem082@	`string'
+??_C@_0BE@PCBACOML@DebugTextureInfo001@	`string'
+??_C@_0BG@BKNMCPPE@InputSystemVersion001@	`string'
+??_C@_0BG@MBFCMPAD@Not?5a?5RIFF?5File?5?$FL?$CFs?$FN?6@	`string'
+??_C@_0BH@DOFLPHEK@QueuedLoaderVersion004@	`string'
+??_C@_0BH@FJBCHFHD@__utilWireframeIgnoreZ@	`string'
+??_C@_0BI@OFANKHPJ@NetworkSystemVersion001@	`string'
+??_C@_0BJ@BBBFPOIL@__utilVertexColorIgnoreZ@	`string'
+??_C@_0BJ@MAMHAPGH@DrawScreenSpaceRectangle@	`string'
+??_C@_0BJ@OJPGLPMA@Unable?5to?5read?5file?5?$CFs?$CB?6@	`string'
+??_C@_0BK@BIOKFMO@COLORCORRECTION_VERSION_1@	`string'
+??_C@_0BL@EMNJCLA@File?5has?5not?5been?5opened?$CB?6@	`string'
+??_C@_0BM@PKGDJIOG@oops?0?5format?5tag?5too?5big?$CB?$CB?$CB@	`string'
+??_C@_0BP@NMKGDEBN@Error?3?5?$CDinsert?5empty?5file?3?5?$CFs?6@	`string'
+??_C@_0CA@CMOGODCE@MaterialSystemHardwareConfig012@	`string'
+??_C@_0CH@KIFAKOEE@Error?3?5?$CDinsert?5couldn?8t?5read?5fi@	`string'
+??_C@_0CH@NIKDJDPB@Error?3?5?$CDinsert?5couldn?8t?5open?5fi@	`string'
+??_C@_0DD@IFLGBGFG@CUtlStreamBuffer?3?3Close?$CI?$CJ?5Unabl@	`string'
+??_C@_0DF@HBIPMFCE@CUtlStreamBuffer?3?3Close?$CI?$CJ?5Write@	`string'
+??_C@_0EF@MIMKDNMM@C?3?2buildworker?2rel_multiplayer_@	`string'
+??_C@_0FE@HCLLEPMI@Error?3?5?$CDinsert?5on?5key?5without?5s@	`string'
+??_C@_0GA@FJNKONNP@Error?3?5?$CDupdate?5on?5key?5without?5a@	`string'
+??_C@_0GB@CLMLCGJH@Error?3?5?$CDinsert?5on?5key?5with?5subk@	`string'
+??_C@_0GF@DAMDHIHN@Error?3?5?$CDupdate?5has?5a?5key?5with?5s@	`string'
+??_C@_0GM@EKGLLCED@Error?3?5?$CDinsert?5on?5key?5with?5empt@	`string'
+??_C@_0HC@IIEAHMLA@Error?3?5?$CDinsert?5on?5key?5without?5a@	`string'
+??_C@_0L@JKJAFMO@VMDLLIB001@	`string'
+??_C@_0L@KGGPDNCA@?$AN?$CFs?5?3?5?$CFd?$CF?$CF@	`string'
+??_C@_0M@OAOKKMLA@Environment@	`string'
+??_C@_0M@OPEJJIPB@CONTENTROOT@	`string'
+??_C@_0N@LPLAFHMO@$vertexalpha@	`string'
+??_C@_0N@MLLHDDCF@$vertexcolor@	`string'
+??_C@_0N@OECMIMEL@unlitgeneric@	`string'
+??_C@_0P@IPHNCBGP@VFileSystem022@	`string'
+??_GCP4File@@UEAAPEAXI@Z	public: virtual void * __ptr64 __cdecl CP4File::`scalar deleting destructor'(unsigned int) __ptr64
+??_GCP4File_Dummy@@UEAAPEAXI@Z	public: virtual void * __ptr64 __cdecl CP4File_Dummy::`scalar deleting destructor'(unsigned int) __ptr64
+??_R0?AVCFSIOReadBinary@@@8	class CFSIOReadBinary `RTTI Type Descriptor'
+??_R0?AVCFSIOWriteBinary@@@8	class CFSIOWriteBinary `RTTI Type Descriptor'
+??_R0?AVCP4File@@@8	class CP4File `RTTI Type Descriptor'
+??_R0?AVCP4File_Dummy@@@8	class CP4File_Dummy `RTTI Type Descriptor'
+??_R0?AVIFileReadBinary@@@8	class IFileReadBinary `RTTI Type Descriptor'
+??_R0?AVIFileWriteBinary@@@8	class IFileWriteBinary `RTTI Type Descriptor'
+??_R1A@?0A@EA@CFSIOReadBinary@@8	CFSIOReadBinary::`RTTI Base Class Descriptor at (0,-1,0,64)'
+??_R1A@?0A@EA@CFSIOWriteBinary@@8	CFSIOWriteBinary::`RTTI Base Class Descriptor at (0,-1,0,64)'
+??_R1A@?0A@EA@CP4File@@8	CP4File::`RTTI Base Class Descriptor at (0,-1,0,64)'
+??_R1A@?0A@EA@CP4File_Dummy@@8	CP4File_Dummy::`RTTI Base Class Descriptor at (0,-1,0,64)'
+??_R1A@?0A@EA@IFileReadBinary@@8	IFileReadBinary::`RTTI Base Class Descriptor at (0,-1,0,64)'
+??_R1A@?0A@EA@IFileWriteBinary@@8	IFileWriteBinary::`RTTI Base Class Descriptor at (0,-1,0,64)'
+??_R2CFSIOReadBinary@@8	CFSIOReadBinary::`RTTI Base Class Array'
+??_R2CFSIOWriteBinary@@8	CFSIOWriteBinary::`RTTI Base Class Array'
+??_R2CP4File@@8	CP4File::`RTTI Base Class Array'
+??_R2CP4File_Dummy@@8	CP4File_Dummy::`RTTI Base Class Array'
+??_R2IFileReadBinary@@8	IFileReadBinary::`RTTI Base Class Array'
+??_R2IFileWriteBinary@@8	IFileWriteBinary::`RTTI Base Class Array'
+??_R3CFSIOReadBinary@@8	CFSIOReadBinary::`RTTI Class Hierarchy Descriptor'
+??_R3CFSIOWriteBinary@@8	CFSIOWriteBinary::`RTTI Class Hierarchy Descriptor'
+??_R3CP4File@@8	CP4File::`RTTI Class Hierarchy Descriptor'
+??_R3CP4File_Dummy@@8	CP4File_Dummy::`RTTI Class Hierarchy Descriptor'
+??_R3IFileReadBinary@@8	IFileReadBinary::`RTTI Class Hierarchy Descriptor'
+??_R3IFileWriteBinary@@8	IFileWriteBinary::`RTTI Class Hierarchy Descriptor'
+??_R4CFSIOReadBinary@@6B@	const CFSIOReadBinary::`RTTI Complete Object Locator'
+??_R4CFSIOWriteBinary@@6B@	const CFSIOWriteBinary::`RTTI Complete Object Locator'
+??_R4CP4File@@6B@	const CP4File::`RTTI Complete Object Locator'
+??_R4CP4File_Dummy@@6B@	const CP4File_Dummy::`RTTI Complete Object Locator'
+?AccessFile@CP4Factory@@QEBAPEAVCP4File@@PEBD@Z	public: class CP4File * __ptr64 __cdecl CP4Factory::AccessFile(char const * __ptr64)const __ptr64
+?Add@CP4File@@UEAA_NXZ	public: virtual bool __cdecl CP4File::Add(void) __ptr64
+?Add@CP4File_Dummy@@UEAA_NXZ	public: virtual bool __cdecl CP4File_Dummy::Add(void) __ptr64
+?AddFilesToList@@YAXAEAV?$CUtlVector@VCUtlString@@V?$CUtlMemory@VCUtlString@@H@@@@PEBD11@Z	void __cdecl AddFilesToList(class CUtlVector<class CUtlString,class CUtlMemory<class CUtlString,int> > & __ptr64,char const * __ptr64,char const * __ptr64,char const * __ptr64)
+?AdvanceVertex@CVertexBuilder@@QEAAXXZ	public: void __cdecl CVertexBuilder::AdvanceVertex(void) __ptr64
+?AttachBegin@CVertexBuilder@@QEAAXPEAVIMesh@@HAEBUMeshDesc_t@@@Z	public: void __cdecl CVertexBuilder::AttachBegin(class IMesh * __ptr64,int,struct MeshDesc_t const & __ptr64) __ptr64
+?ButtonNameForBinding@CKeyBindings@@QEAAPEBDPEBD@Z	public: char const * __ptr64 __cdecl CKeyBindings::ButtonNameForBinding(char const * __ptr64) __ptr64
+?ChunkAvailable@IterateRIFF@@QEAA_NXZ	public: bool __cdecl IterateRIFF::ChunkAvailable(void) __ptr64
+?ChunkClear@IterateRIFF@@AEAAXXZ	private: void __cdecl IterateRIFF::ChunkClear(void) __ptr64
+?ChunkFinish@IterateOutputRIFF@@QEAAXXZ	public: void __cdecl IterateOutputRIFF::ChunkFinish(void) __ptr64
+?ChunkGetPosition@IterateOutputRIFF@@QEAAIXZ	public: unsigned int __cdecl IterateOutputRIFF::ChunkGetPosition(void) __ptr64
+?ChunkName@IterateRIFF@@QEAAIXZ	public: unsigned int __cdecl IterateRIFF::ChunkName(void) __ptr64
+?ChunkNext@IterateRIFF@@QEAA_NXZ	public: bool __cdecl IterateRIFF::ChunkNext(void) __ptr64
+?ChunkRead@IterateRIFF@@QEAAHPEAX@Z	public: int __cdecl IterateRIFF::ChunkRead(void * __ptr64) __ptr64
+?ChunkReadInt@IterateRIFF@@QEAAHXZ	public: int __cdecl IterateRIFF::ChunkReadInt(void) __ptr64
+?ChunkReadPartial@IterateRIFF@@QEAAHPEAXH@Z	public: int __cdecl IterateRIFF::ChunkReadPartial(void * __ptr64,int) __ptr64
+?ChunkSetPosition@IterateOutputRIFF@@QEAAXH@Z	public: void __cdecl IterateOutputRIFF::ChunkSetPosition(int) __ptr64
+?ChunkSetup@IterateRIFF@@AEAAXXZ	private: void __cdecl IterateRIFF::ChunkSetup(void) __ptr64
+?ChunkSize@IterateRIFF@@QEAAIXZ	public: unsigned int __cdecl IterateRIFF::ChunkSize(void) __ptr64
+?ChunkStart@IterateOutputRIFF@@QEAAXI@Z	public: void __cdecl IterateOutputRIFF::ChunkStart(unsigned int) __ptr64
+?ChunkWrite@IterateOutputRIFF@@QEAAXIPEAXH@Z	public: void __cdecl IterateOutputRIFF::ChunkWrite(unsigned int,void * __ptr64,int) __ptr64
+?ChunkWriteData@IterateOutputRIFF@@QEAAXPEAXH@Z	public: void __cdecl IterateOutputRIFF::ChunkWriteData(void * __ptr64,int) __ptr64
+?ChunkWriteInt@IterateOutputRIFF@@QEAAXH@Z	public: void __cdecl IterateOutputRIFF::ChunkWriteInt(int) __ptr64
+?Close@CUtlStreamBuffer@@QEAAXXZ	public: void __cdecl CUtlStreamBuffer::Close(void) __ptr64
+?ComputeModContentFilename@@YAXPEBDPEAD_K@Z	void __cdecl ComputeModContentFilename(char const * __ptr64,char * __ptr64,unsigned __int64)
+?ComputeModFilename@@YAXPEBDPEAD_K@Z	void __cdecl ComputeModFilename(char const * __ptr64,char * __ptr64,unsigned __int64)
+?ComputeProjectionMatrix@@YAXPEAVVMatrix@@AEBUCamera_t@@HH@Z	void __cdecl ComputeProjectionMatrix(class VMatrix * __ptr64,struct Camera_t const & __ptr64,int,int)
+?ComputeScreenSpacePosition@@YAXPEAVVector2D@@AEBVVector@@AEBUCamera_t@@HH@Z	void __cdecl ComputeScreenSpacePosition(class Vector2D * __ptr64,class Vector const & __ptr64,struct Camera_t const & __ptr64,int,int)
+?ComputeViewMatrix@@YAXPEAUmatrix3x4_t@@AEBUCamera_t@@@Z	void __cdecl ComputeViewMatrix(struct matrix3x4_t * __ptr64,struct Camera_t const & __ptr64)
+?ComputeViewMatrix@@YAXPEAVVMatrix@@AEBUCamera_t@@@Z	void __cdecl ComputeViewMatrix(class VMatrix * __ptr64,struct Camera_t const & __ptr64)
+?ConnectDataModel@@YA_NP6APEAXPEBDPEAH@Z@Z	bool __cdecl ConnectDataModel(void * __ptr64 (__cdecl*)(char const * __ptr64,int * __ptr64))
+?ConnectTier2Libraries@@YAXPEAP6APEAXPEBDPEAH@ZH@Z	void __cdecl ConnectTier2Libraries(void * __ptr64 (__cdecl** __ptr64)(char const * __ptr64,int * __ptr64),int)
+?ConvertObsoleteVConfigRegistrySetting@@YA_NPEBD@Z	bool __cdecl ConvertObsoleteVConfigRegistrySetting(char const * __ptr64)
+?CopyChunkData@IterateOutputRIFF@@QEAAXAEAVIterateRIFF@@@Z	public: void __cdecl IterateOutputRIFF::CopyChunkData(class IterateRIFF & __ptr64) __ptr64
+?CreateX360Filename@@YAPEADPEBDPEADH@Z	char * __ptr64 __cdecl CreateX360Filename(char const * __ptr64,char * __ptr64,int)
+?DefaultCreateInterfaceFn@@YAPEAXPEBDPEAH@Z	void * __ptr64 __cdecl DefaultCreateInterfaceFn(char const * __ptr64,int * __ptr64)
+?Delete@CP4File@@UEAA_NXZ	public: virtual bool __cdecl CP4File::Delete(void) __ptr64
+?DisconnectDataModel@@YAXXZ	void __cdecl DisconnectDataModel(void)
+?DisconnectTier2Libraries@@YAXXZ	void __cdecl DisconnectTier2Libraries(void)
+?DrawScreenSpaceRectangle@@YAXPEAVIMaterial@@HHHHMMMMHHPEAXHHM@Z	void __cdecl DrawScreenSpaceRectangle(class IMaterial * __ptr64,int,int,int,int,float,float,float,float,int,int,void * __ptr64,int,int,float)
+?Edit@CP4File@@UEAA_NXZ	public: virtual bool __cdecl CP4File::Edit(void) __ptr64
+?Edit@CP4File_Dummy@@UEAA_NXZ	public: virtual bool __cdecl CP4File_Dummy::Edit(void) __ptr64
+?End@CBeamSegDraw@@QEAAXXZ	public: void __cdecl CBeamSegDraw::End(void) __ptr64
+?End@CMeshBuilder@@QEAAX_N0@Z	public: void __cdecl CMeshBuilder::End(bool,bool) __ptr64
+?GenerateFullPath@@YA_NPEBD0PEADH@Z	bool __cdecl GenerateFullPath(char const * __ptr64,char const * __ptr64,char * __ptr64,int)
+?GenerateLineLoopIndexBuffer@@YAXPEAGHH@Z	void __cdecl GenerateLineLoopIndexBuffer(unsigned short * __ptr64,int,int)
+?GenerateLineStripIndexBuffer@@YAXPEAGHH@Z	void __cdecl GenerateLineStripIndexBuffer(unsigned short * __ptr64,int,int)
+?GeneratePolygonIndexBuffer@@YAXPEAGHH@Z	void __cdecl GeneratePolygonIndexBuffer(unsigned short * __ptr64,int,int)
+?GenerateQuadIndexBuffer@@YAXPEAGHH@Z	void __cdecl GenerateQuadIndexBuffer(unsigned short * __ptr64,int,int)
+?GenerateSequentialIndexBuffer@@YAXPEAGHH@Z	void __cdecl GenerateSequentialIndexBuffer(unsigned short * __ptr64,int,int)
+?GetBindingCount@CKeyBindings@@QEBAHXZ	public: int __cdecl CKeyBindings::GetBindingCount(void)const __ptr64
+?GetBindingForButton@CKeyBindings@@QEAAPEBDW4ButtonCode_t@@@Z	public: char const * __ptr64 __cdecl CKeyBindings::GetBindingForButton(enum ButtonCode_t) __ptr64
+?GetFileState@CP4File@@UEAA?AW4P4FileState_t@@XZ	public: virtual enum P4FileState_t __cdecl CP4File::GetFileState(void) __ptr64
+?GetModContentSubdirectory@@YAXPEBDPEADH@Z	void __cdecl GetModContentSubdirectory(char const * __ptr64,char * __ptr64,int)
+?GetModSubdirectory@@YAXPEBDPEADH@Z	void __cdecl GetModSubdirectory(char const * __ptr64,char * __ptr64,int)
+?GetSearchPath@@YAXAEAV?$CUtlVector@VCUtlString@@V?$CUtlMemory@VCUtlString@@H@@@@PEBD@Z	void __cdecl GetSearchPath(class CUtlVector<class CUtlString,class CUtlMemory<class CUtlString,int> > & __ptr64,char const * __ptr64)
+?GetVConfigRegistrySetting@@YA_NPEBDPEADH@Z	bool __cdecl GetVConfigRegistrySetting(char const * __ptr64,char * __ptr64,int)
+?GetWavSoundDuration@@YAMPEBD@Z	float __cdecl GetWavSoundDuration(char const * __ptr64)
+?GlobMatch@@YA_NPEBD0@Z	bool __cdecl GlobMatch(char const * __ptr64,char const * __ptr64)
+?Grow@?$CUtlMemory@EH@@QEAAXH@Z	public: void __cdecl CUtlMemory<unsigned char,int>::Grow(int) __ptr64
+?Grow@?$CUtlMemory@PEADH@@QEAAXH@Z	public: void __cdecl CUtlMemory<char * __ptr64,int>::Grow(int) __ptr64
+?Grow@?$CUtlMemory@PEAVKeyValues@@H@@QEAAXH@Z	public: void __cdecl CUtlMemory<class KeyValues * __ptr64,int>::Grow(int) __ptr64
+?Grow@?$CUtlMemory@VCUtlString@@H@@QEAAXH@Z	public: void __cdecl CUtlMemory<class CUtlString,int>::Grow(int) __ptr64
+?GrowAllocatedSize@CUtlStreamBuffer@@AEAAXH@Z	private: void __cdecl CUtlStreamBuffer::GrowAllocatedSize(int) __ptr64
+?GrowVector@?$CUtlVector@PEADV?$CUtlMemory@PEADH@@@@IEAAXH@Z	protected: void __cdecl CUtlVector<char * __ptr64,class CUtlMemory<char * __ptr64,int> >::GrowVector(int) __ptr64
+?GrowVector@?$CUtlVector@PEAVKeyValues@@V?$CUtlMemory@PEAVKeyValues@@H@@@@IEAAXH@Z	protected: void __cdecl CUtlVector<class KeyValues * __ptr64,class CUtlMemory<class KeyValues * __ptr64,int> >::GrowVector(int) __ptr64
+?GrowVector@?$CUtlVector@VCUtlString@@V?$CUtlMemory@VCUtlString@@H@@@@IEAAXH@Z	protected: void __cdecl CUtlVector<class CUtlString,class CUtlMemory<class CUtlString,int> >::GrowVector(int) __ptr64
+?HandleKeyValuesMacros@@YAPEAVKeyValues@@PEAV1@0@Z	class KeyValues * __ptr64 __cdecl HandleKeyValuesMacros(class KeyValues * __ptr64,class KeyValues * __ptr64)
+?HasLISETData@OutFileRIFF@@QEAAXH@Z	public: void __cdecl OutFileRIFF::HasLISETData(int) __ptr64
+?Init@CMaterialReference@@QEAAXAEAV1@@Z	public: void __cdecl CMaterialReference::Init(class CMaterialReference & __ptr64) __ptr64
+?Init@CMaterialReference@@QEAAXPEAVIMaterial@@@Z	public: void __cdecl CMaterialReference::Init(class IMaterial * __ptr64) __ptr64
+?Init@CMaterialReference@@QEAAXPEBD0PEAVKeyValues@@@Z	public: void __cdecl CMaterialReference::Init(char const * __ptr64,char const * __ptr64,class KeyValues * __ptr64) __ptr64
+?Init@CMaterialReference@@QEAAXPEBD0_N@Z	public: void __cdecl CMaterialReference::Init(char const * __ptr64,char const * __ptr64,bool) __ptr64
+?Init@CMaterialReference@@QEAAXPEBDPEAVKeyValues@@@Z	public: void __cdecl CMaterialReference::Init(char const * __ptr64,class KeyValues * __ptr64) __ptr64
+?Init@CTextureReference@@QEAAXPEAVITexture@@@Z	public: void __cdecl CTextureReference::Init(class ITexture * __ptr64) __ptr64
+?Init@CTextureReference@@QEAAXPEBD0_N@Z	public: void __cdecl CTextureReference::Init(char const * __ptr64,char const * __ptr64,bool) __ptr64
+?InitCommandLineProgram@@YAXHPEAPEAD@Z	void __cdecl InitCommandLineProgram(int,char * __ptr64 * __ptr64)
+?InitDataModel@@YA?AW4InitReturnVal_t@@XZ	enum InitReturnVal_t __cdecl InitDataModel(void)
+?InitDefaultFileSystem@@YAXXZ	void __cdecl InitDefaultFileSystem(void)
+?InitProceduralTexture@CTextureReference@@QEAAXPEBD0HHW4ImageFormat@@H@Z	public: void __cdecl CTextureReference::InitProceduralTexture(char const * __ptr64,char const * __ptr64,int,int,enum ImageFormat,int) __ptr64
+?InitRenderTarget@CTextureReference@@QEAAXHHW4RenderTargetSizeMode_t@@W4ImageFormat@@W4MaterialRenderTargetDepth_t@@_NPEAD@Z	public: void __cdecl CTextureReference::InitRenderTarget(int,int,enum RenderTargetSizeMode_t,enum ImageFormat,enum MaterialRenderTargetDepth_t,bool,char * __ptr64) __ptr64
+?InitializeStandardMaterials@@YAXXZ	void __cdecl InitializeStandardMaterials(void)
+?InsertBefore@?$CUtlVector@PEADV?$CUtlMemory@PEADH@@@@QEAAHHAEBQEAD@Z	public: int __cdecl CUtlVector<char * __ptr64,class CUtlMemory<char * __ptr64,int> >::InsertBefore(int,char * __ptr64 const & __ptr64) __ptr64
+?InsertBefore@?$CUtlVector@PEAVKeyValues@@V?$CUtlMemory@PEAVKeyValues@@H@@@@QEAAHHAEBQEAVKeyValues@@@Z	public: int __cdecl CUtlVector<class KeyValues * __ptr64,class CUtlMemory<class KeyValues * __ptr64,int> >::InsertBefore(int,class KeyValues * __ptr64 const & __ptr64) __ptr64
+?InsertBefore@?$CUtlVector@VCUtlString@@V?$CUtlMemory@VCUtlString@@H@@@@QEAAHHAEBVCUtlString@@@Z	public: int __cdecl CUtlVector<class CUtlString,class CUtlMemory<class CUtlString,int> >::InsertBefore(int,class CUtlString const & __ptr64) __ptr64
+?IsExternallyAllocated@?$CUtlMemory@EH@@QEBA_NXZ	public: bool __cdecl CUtlMemory<unsigned char,int>::IsExternallyAllocated(void)const __ptr64
+?IsExternallyAllocated@?$CUtlMemory@PEADH@@QEBA_NXZ	public: bool __cdecl CUtlMemory<char * __ptr64,int>::IsExternallyAllocated(void)const __ptr64
+?IsExternallyAllocated@?$CUtlMemory@PEAVKeyValues@@H@@QEBA_NXZ	public: bool __cdecl CUtlMemory<class KeyValues * __ptr64,int>::IsExternallyAllocated(void)const __ptr64
+?IsExternallyAllocated@?$CUtlMemory@VCUtlString@@H@@QEBA_NXZ	public: bool __cdecl CUtlMemory<class CUtlString,int>::IsExternallyAllocated(void)const __ptr64
+?IsFileInPerforce@CP4File@@UEAA_NXZ	public: virtual bool __cdecl CP4File::IsFileInPerforce(void) __ptr64
+?IsFileInPerforce@CP4File_Dummy@@UEAA_NXZ	public: virtual bool __cdecl CP4File_Dummy::IsFileInPerforce(void) __ptr64
+?IsOpen@CUtlStreamBuffer@@QEBA_NXZ	public: bool __cdecl CUtlStreamBuffer::IsOpen(void)const __ptr64
+?NextSeg@CBeamSegDraw@@UEAAXPEAUBeamSeg_t@@@Z	public: virtual void __cdecl CBeamSegDraw::NextSeg(struct BeamSeg_t * __ptr64) __ptr64
+?NextSeg@CBeamSegDrawArbitrary@@UEAAXPEAUBeamSeg_t@@@Z	public: virtual void __cdecl CBeamSegDrawArbitrary::NextSeg(struct BeamSeg_t * __ptr64) __ptr64
+?NotifyVConfigRegistrySettingChanged@@YAXXZ	void __cdecl NotifyVConfigRegistrySettingChanged(void)
+?Open@CUtlStreamBuffer@@QEAAXPEBD0H@Z	public: void __cdecl CUtlStreamBuffer::Open(char const * __ptr64,char const * __ptr64,int) __ptr64
+?OpenFile@CUtlStreamBuffer@@AEAAPEAXPEBD0@Z	private: void * __ptr64 __cdecl CUtlStreamBuffer::OpenFile(char const * __ptr64,char const * __ptr64) __ptr64
+?PositionGet@InFileRIFF@@QEAAHXZ	public: int __cdecl InFileRIFF::PositionGet(void) __ptr64
+?PositionGet@OutFileRIFF@@QEAAHXZ	public: int __cdecl OutFileRIFF::PositionGet(void) __ptr64
+?PositionSet@InFileRIFF@@QEAAXH@Z	public: void __cdecl InFileRIFF::PositionSet(int) __ptr64
+?PositionSet@OutFileRIFF@@QEAAXH@Z	public: void __cdecl OutFileRIFF::PositionSet(int) __ptr64
+?Purge@?$CUtlMemory@EH@@QEAAXXZ	public: void __cdecl CUtlMemory<unsigned char,int>::Purge(void) __ptr64
+?Purge@?$CUtlMemory@PEAVKeyValues@@H@@QEAAXXZ	public: void __cdecl CUtlMemory<class KeyValues * __ptr64,int>::Purge(void) __ptr64
+?Purge@?$CUtlMemory@VCUtlString@@H@@QEAAXXZ	public: void __cdecl CUtlMemory<class CUtlString,int>::Purge(void) __ptr64
+?ReadBytesFromFile@CUtlStreamBuffer@@AEAAHHH@Z	private: int __cdecl CUtlStreamBuffer::ReadBytesFromFile(int,int) __ptr64
+?ReadData@InFileRIFF@@QEAAHPEAXH@Z	public: int __cdecl InFileRIFF::ReadData(void * __ptr64,int) __ptr64
+?ReadFile@CBaseFile@@QEAAXAEAVCUtlBuffer@@@Z	public: void __cdecl CBaseFile::ReadFile(class CUtlBuffer & __ptr64) __ptr64
+?ReadInt@InFileRIFF@@QEAAHXZ	public: int __cdecl InFileRIFF::ReadInt(void) __ptr64
+?ReadLines@CBaseFile@@QEAAXAEAVCUtlStringList@@H@Z	public: void __cdecl CBaseFile::ReadLines(class CUtlStringList & __ptr64,int) __ptr64
+?RemoveAll@?$CUtlVector@PEAVKeyValues@@V?$CUtlMemory@PEAVKeyValues@@H@@@@QEAAXXZ	public: void __cdecl CUtlVector<class KeyValues * __ptr64,class CUtlMemory<class KeyValues * __ptr64,int> >::RemoveAll(void) __ptr64
+?RemoveAll@?$CUtlVector@VCUtlString@@V?$CUtlMemory@VCUtlString@@H@@@@QEAAXXZ	public: void __cdecl CUtlVector<class CUtlString,class CUtlMemory<class CUtlString,int> >::RemoveAll(void) __ptr64
+?RemoveObsoleteVConfigRegistrySetting@@YA_NPEBDPEADH@Z	bool __cdecl RemoveObsoleteVConfigRegistrySetting(char const * __ptr64,char * __ptr64,int)
+?RenderAxes@@YAXAEBUmatrix3x4_t@@M_N@Z	void __cdecl RenderAxes(struct matrix3x4_t const & __ptr64,float,bool)
+?RenderAxes@@YAXAEBVVector@@M_N@Z	void __cdecl RenderAxes(class Vector const & __ptr64,float,bool)
+?RenderBox@@YAXAEBVVector@@AEBVQAngle@@00VColor@@PEAVIMaterial@@_N@Z	void __cdecl RenderBox(class Vector const & __ptr64,class QAngle const & __ptr64,class Vector const & __ptr64,class Vector const & __ptr64,class Color,class IMaterial * __ptr64,bool)
+?RenderBox@@YAXAEBVVector@@AEBVQAngle@@00VColor@@_N3@Z	void __cdecl RenderBox(class Vector const & __ptr64,class QAngle const & __ptr64,class Vector const & __ptr64,class Vector const & __ptr64,class Color,bool,bool)
+?RenderLine@@YAXAEBVVector@@0VColor@@_N@Z	void __cdecl RenderLine(class Vector const & __ptr64,class Vector const & __ptr64,class Color,bool)
+?RenderQuad@@YAXPEAVIMaterial@@MMMMMMMMMAEBVColor@@@Z	void __cdecl RenderQuad(class IMaterial * __ptr64,float,float,float,float,float,float,float,float,float,class Color const & __ptr64)
+?RenderSphere@@YAXAEBVVector@@MHHVColor@@PEAVIMaterial@@@Z	void __cdecl RenderSphere(class Vector const & __ptr64,float,int,int,class Color,class IMaterial * __ptr64)
+?RenderSphere@@YAXAEBVVector@@MHHVColor@@_N@Z	void __cdecl RenderSphere(class Vector const & __ptr64,float,int,int,class Color,bool)
+?RenderTriangle@@YAXAEBVVector@@00VColor@@PEAVIMaterial@@@Z	void __cdecl RenderTriangle(class Vector const & __ptr64,class Vector const & __ptr64,class Vector const & __ptr64,class Color,class IMaterial * __ptr64)
+?RenderTriangle@@YAXAEBVVector@@00VColor@@_N@Z	void __cdecl RenderTriangle(class Vector const & __ptr64,class Vector const & __ptr64,class Vector const & __ptr64,class Color,bool)
+?RenderWireframeBox@@YAXAEBVVector@@AEBVQAngle@@00VColor@@_N@Z	void __cdecl RenderWireframeBox(class Vector const & __ptr64,class QAngle const & __ptr64,class Vector const & __ptr64,class Vector const & __ptr64,class Color,bool)
+?RenderWireframeSphere@@YAXAEBVVector@@MHHVColor@@_N@Z	void __cdecl RenderWireframeSphere(class Vector const & __ptr64,float,int,int,class Color,bool)
+?RenderWireframeSweptBox@@YAXAEBVVector@@0AEBVQAngle@@00VColor@@_N@Z	void __cdecl RenderWireframeSweptBox(class Vector const & __ptr64,class Vector const & __ptr64,class QAngle const & __ptr64,class Vector const & __ptr64,class Vector const & __ptr64,class Color,bool)
+?Reset@CMeshBuilder@@QEAAXXZ	public: void __cdecl CMeshBuilder::Reset(void) __ptr64
+?RestoreFilename@@YAPEADPEBDPEADH@Z	char * __ptr64 __cdecl RestoreFilename(char const * __ptr64,char * __ptr64,int)
+?Revert@CP4File@@UEAA_NXZ	public: virtual bool __cdecl CP4File::Revert(void) __ptr64
+?SetBinding@CKeyBindings@@QEAAXPEBD0@Z	public: void __cdecl CKeyBindings::SetBinding(char const * __ptr64,char const * __ptr64) __ptr64
+?SetBinding@CKeyBindings@@QEAAXW4ButtonCode_t@@PEBD@Z	public: void __cdecl CKeyBindings::SetBinding(enum ButtonCode_t,char const * __ptr64) __ptr64
+?SetDummyMode@CP4Factory@@QEAA_N_N@Z	public: bool __cdecl CP4Factory::SetDummyMode(bool) __ptr64
+?SetFileType@CP4File@@UEAA_NAEBVCUtlString@@@Z	public: virtual bool __cdecl CP4File::SetFileType(class CUtlString const & __ptr64) __ptr64
+?SetFileType@CP4File_Dummy@@UEAA_NAEBVCUtlString@@@Z	public: virtual bool __cdecl CP4File_Dummy::SetFileType(class CUtlString const & __ptr64) __ptr64
+?SetLISETData@IterateOutputRIFF@@QEAAXH@Z	public: void __cdecl IterateOutputRIFF::SetLISETData(int) __ptr64
+?SetNormal@CBeamSegDrawArbitrary@@QEAAXAEBVVector@@@Z	public: void __cdecl CBeamSegDrawArbitrary::SetNormal(class Vector const & __ptr64) __ptr64
+?SetOpenFileChangeList@CP4Factory@@QEAAXPEBD@Z	public: void __cdecl CP4Factory::SetOpenFileChangeList(char const * __ptr64) __ptr64
+?SetVConfigRegistrySetting@@YAXPEBD0_N@Z	void __cdecl SetVConfigRegistrySetting(char const * __ptr64,char const * __ptr64,bool)
+?SetupLightNormalFromProps@@YAXAEBVQAngle@@MMAEAVVector@@@Z	void __cdecl SetupLightNormalFromProps(class QAngle const & __ptr64,float,float,class Vector & __ptr64)
+?ShiftElementsRight@?$CUtlVector@PEADV?$CUtlMemory@PEADH@@@@IEAAXHH@Z	protected: void __cdecl CUtlVector<char * __ptr64,class CUtlMemory<char * __ptr64,int> >::ShiftElementsRight(int,int) __ptr64
+?ShiftElementsRight@?$CUtlVector@PEAVKeyValues@@V?$CUtlMemory@PEAVKeyValues@@H@@@@IEAAXHH@Z	protected: void __cdecl CUtlVector<class KeyValues * __ptr64,class CUtlMemory<class KeyValues * __ptr64,int> >::ShiftElementsRight(int,int) __ptr64
+?ShiftElementsRight@?$CUtlVector@VCUtlString@@V?$CUtlMemory@VCUtlString@@H@@@@IEAAXHH@Z	protected: void __cdecl CUtlVector<class CUtlString,class CUtlMemory<class CUtlString,int> >::ShiftElementsRight(int,int) __ptr64
+?Shutdown@CMaterialReference@@QEAAXXZ	public: void __cdecl CMaterialReference::Shutdown(void) __ptr64
+?Shutdown@CTextureReference@@QEAAX_N@Z	public: void __cdecl CTextureReference::Shutdown(bool) __ptr64
+?ShutdownDataModel@@YAXXZ	void __cdecl ShutdownDataModel(void)
+?ShutdownDefaultFileSystem@@YAXXZ	void __cdecl ShutdownDefaultFileSystem(void)
+?ShutdownStandardMaterials@@YAXXZ	void __cdecl ShutdownStandardMaterials(void)
+?SpecifySeg@CBeamSegDraw@@IEAAXAEBVVector@@0@Z	protected: void __cdecl CBeamSegDraw::SpecifySeg(class Vector const & __ptr64,class Vector const & __ptr64) __ptr64
+?SpecifySeg@CBeamSegDrawArbitrary@@IEAAXAEBVVector@@@Z	protected: void __cdecl CBeamSegDrawArbitrary::SpecifySeg(class Vector const & __ptr64) __ptr64
+?Start@CBeamSegDraw@@QEAAXPEAVIMatRenderContext@@HPEAVIMaterial@@PEAVCMeshBuilder@@H@Z	public: void __cdecl CBeamSegDraw::Start(class IMatRenderContext * __ptr64,int,class IMaterial * __ptr64,class CMeshBuilder * __ptr64,int) __ptr64
+?StreamGetOverflow@CUtlStreamBuffer@@AEAA_NH@Z	private: bool __cdecl CUtlStreamBuffer::StreamGetOverflow(int) __ptr64
+?StreamPutOverflow@CUtlStreamBuffer@@AEAA_NH@Z	private: bool __cdecl CUtlStreamBuffer::StreamPutOverflow(int) __ptr64
+?Unbind@CKeyBindings@@QEAAXPEBD@Z	public: void __cdecl CKeyBindings::Unbind(char const * __ptr64) __ptr64
+?Unbind@CKeyBindings@@QEAAXW4ButtonCode_t@@@Z	public: void __cdecl CKeyBindings::Unbind(enum ButtonCode_t) __ptr64
+?UnbindAll@CKeyBindings@@QEAAXXZ	public: void __cdecl CKeyBindings::UnbindAll(void) __ptr64
+?UpdateOrCreate@@YAHPEBDPEADH0P6A_N000PEAX@Z_N2@Z	int __cdecl UpdateOrCreate(char const * __ptr64,char * __ptr64,int,char const * __ptr64,bool (__cdecl*)(char const * __ptr64,char const * __ptr64,char const * __ptr64,void * __ptr64),bool,void * __ptr64)
+?WriteBindings@CKeyBindings@@QEAAXAEAVCUtlBuffer@@@Z	public: void __cdecl CKeyBindings::WriteBindings(class CUtlBuffer & __ptr64) __ptr64
+?WriteData@OutFileRIFF@@QEAA_NPEAXH@Z	public: bool __cdecl OutFileRIFF::WriteData(void * __ptr64,int) __ptr64
+?WriteInt@OutFileRIFF@@QEAA_NH@Z	public: bool __cdecl OutFileRIFF::WriteInt(int) __ptr64
+?_OptionsStorage@?1??__local_stdio_printf_options@@9@4_KA	unsigned __int64 `__local_stdio_printf_options'::`2'::_OptionsStorage
+?close@CFSIOReadBinary@@UEAAXPEAX@Z	public: virtual void __cdecl CFSIOReadBinary::close(void * __ptr64) __ptr64
+?close@CFSIOWriteBinary@@UEAAXPEAX@Z	public: virtual void __cdecl CFSIOWriteBinary::close(void * __ptr64) __ptr64
+?colorcorrection@@3PEAVIColorCorrectionSystem@@EA	class IColorCorrectionSystem * __ptr64 __ptr64 colorcorrection
+?create@CFSIOWriteBinary@@UEAAPEAXPEBD@Z	public: virtual void * __ptr64 __cdecl CFSIOWriteBinary::create(char const * __ptr64) __ptr64
+?g_VBAllocTracker@@3PEAVIVBAllocTracker@@EA	class IVBAllocTracker * __ptr64 __ptr64 g_VBAllocTracker
+?g_p4factory@@3PEAVCP4Factory@@EA	class CP4Factory * __ptr64 __ptr64 g_p4factory
+?g_pFSIOReadBinary@@3PEAVIFileReadBinary@@EA	class IFileReadBinary * __ptr64 __ptr64 g_pFSIOReadBinary
+?g_pFSIOWriteBinary@@3PEAVIFileWriteBinary@@EA	class IFileWriteBinary * __ptr64 __ptr64 g_pFSIOWriteBinary
+?g_pFullFileSystem@@3PEAVIFileSystem@@EA	class IFileSystem * __ptr64 __ptr64 g_pFullFileSystem
+?g_pInputSystem@@3PEAVIInputSystem@@EA	class IInputSystem * __ptr64 __ptr64 g_pInputSystem
+?g_pMaterialSystem@@3PEAVIMaterialSystem@@EA	class IMaterialSystem * __ptr64 __ptr64 g_pMaterialSystem
+?g_pMaterialSystemDebugTextureInfo@@3PEAVIDebugTextureInfo@@EA	class IDebugTextureInfo * __ptr64 __ptr64 g_pMaterialSystemDebugTextureInfo
+?g_pMaterialSystemHardwareConfig@@3PEAVIMaterialSystemHardwareConfig@@EA	class IMaterialSystemHardwareConfig * __ptr64 __ptr64 g_pMaterialSystemHardwareConfig
+?g_pNetworkSystem@@3PEAVINetworkSystem@@EA	class INetworkSystem * __ptr64 __ptr64 g_pNetworkSystem
+?g_pQueuedLoader@@3PEAVIQueuedLoader@@EA	class IQueuedLoader * __ptr64 __ptr64 g_pQueuedLoader
+?materials@@3PEAVIMaterialSystem@@EA	class IMaterialSystem * __ptr64 __ptr64 materials
+?mdllib@@3PEAVIMdlLib@@EA	class IMdlLib * __ptr64 __ptr64 mdllib
+?open@CFSIOReadBinary@@UEAAPEAXPEBD@Z	public: virtual void * __ptr64 __cdecl CFSIOReadBinary::open(char const * __ptr64) __ptr64
+?p4@@3PEAVIP4@@EA	class IP4 * __ptr64 __ptr64 p4
+?read@CFSIOReadBinary@@UEAAHPEAXH0@Z	public: virtual int __cdecl CFSIOReadBinary::read(void * __ptr64,int,void * __ptr64) __ptr64
+?seek@CFSIOReadBinary@@UEAAXPEAXH@Z	public: virtual void __cdecl CFSIOReadBinary::seek(void * __ptr64,int) __ptr64
+?seek@CFSIOWriteBinary@@UEAAXPEAXH@Z	public: virtual void __cdecl CFSIOWriteBinary::seek(void * __ptr64,int) __ptr64
+?size@CFSIOReadBinary@@UEAAIPEAX@Z	public: virtual unsigned int __cdecl CFSIOReadBinary::size(void * __ptr64) __ptr64
+?tell@CFSIOReadBinary@@UEAAIPEAX@Z	public: virtual unsigned int __cdecl CFSIOReadBinary::tell(void * __ptr64) __ptr64
+?tell@CFSIOWriteBinary@@UEAAIPEAX@Z	public: virtual unsigned int __cdecl CFSIOWriteBinary::tell(void * __ptr64) __ptr64
+?tier2_lib_is_a_release_build@@3HA	int tier2_lib_is_a_release_build
+?write@CFSIOWriteBinary@@UEAAHPEAXH0@Z	public: virtual int __cdecl CFSIOWriteBinary::write(void * __ptr64,int,void * __ptr64) __ptr64
+__local_stdio_printf_options	__local_stdio_printf_options
+__real@2edbe6ff	__real@2edbe6ff
+__real@3bb60b61	__real@3bb60b61
+__real@3e800000	__real@3e800000
+__real@3f000000	__real@3f000000
+__real@3f800000	__real@3f800000
+__real@3f81df46a2529d39	__real@3f81df46a2529d39
+__real@400921fb54442d18	__real@400921fb54442d18
+__real@40400000	__real@40400000
+__real@40490fdb	__real@40490fdb
+__real@40c90fdb	__real@40c90fdb
+__real@42b40000	__real@42b40000
+__real@437f0000	__real@437f0000
+__real@4b000000	__real@4b000000
+__real@bf000000	__real@bf000000
+__real@bf800000	__real@bf800000
+__real@c0000000	__real@c0000000
+__real@c2b40000	__real@c2b40000
+__xmm@3f800000000000000000000000000000	__xmm@3f800000000000000000000000000000
+__xmm@7fffffff7fffffff7fffffff7fffffff	__xmm@7fffffff7fffffff7fffffff7fffffff
+fabsf	fabsf
+printf	printf

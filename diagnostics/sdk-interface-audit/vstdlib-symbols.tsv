@@ -1,0 +1,128 @@
+decorated	demangled
+??0CDefaultUniformRandomStream@@QEAA@$$QEAV0@@Z	public: __cdecl CDefaultUniformRandomStream::CDefaultUniformRandomStream(class CDefaultUniformRandomStream && __ptr64) __ptr64
+??0CDefaultUniformRandomStream@@QEAA@AEBV0@@Z	public: __cdecl CDefaultUniformRandomStream::CDefaultUniformRandomStream(class CDefaultUniformRandomStream const & __ptr64) __ptr64
+??0CDefaultUniformRandomStream@@QEAA@XZ	public: __cdecl CDefaultUniformRandomStream::CDefaultUniformRandomStream(void) __ptr64
+??0CGaussianRandomStream@@QEAA@PEAVIUniformRandomStream@@@Z	public: __cdecl CGaussianRandomStream::CGaussianRandomStream(class IUniformRandomStream * __ptr64) __ptr64
+??0CUniformRandomStream@@QEAA@$$QEAV0@@Z	public: __cdecl CUniformRandomStream::CUniformRandomStream(class CUniformRandomStream && __ptr64) __ptr64
+??0CUniformRandomStream@@QEAA@AEBV0@@Z	public: __cdecl CUniformRandomStream::CUniformRandomStream(class CUniformRandomStream const & __ptr64) __ptr64
+??0CUniformRandomStream@@QEAA@XZ	public: __cdecl CUniformRandomStream::CUniformRandomStream(void) __ptr64
+??0IUniformRandomStream@@QEAA@$$QEAV0@@Z	public: __cdecl IUniformRandomStream::IUniformRandomStream(class IUniformRandomStream && __ptr64) __ptr64
+??0IUniformRandomStream@@QEAA@AEBV0@@Z	public: __cdecl IUniformRandomStream::IUniformRandomStream(class IUniformRandomStream const & __ptr64) __ptr64
+??0IUniformRandomStream@@QEAA@XZ	public: __cdecl IUniformRandomStream::IUniformRandomStream(void) __ptr64
+??4CDefaultUniformRandomStream@@QEAAAEAV0@$$QEAV0@@Z	public: class CDefaultUniformRandomStream & __ptr64 __cdecl CDefaultUniformRandomStream::operator=(class CDefaultUniformRandomStream && __ptr64) __ptr64
+??4CDefaultUniformRandomStream@@QEAAAEAV0@AEBV0@@Z	public: class CDefaultUniformRandomStream & __ptr64 __cdecl CDefaultUniformRandomStream::operator=(class CDefaultUniformRandomStream const & __ptr64) __ptr64
+??4CGaussianRandomStream@@QEAAAEAV0@$$QEAV0@@Z	public: class CGaussianRandomStream & __ptr64 __cdecl CGaussianRandomStream::operator=(class CGaussianRandomStream && __ptr64) __ptr64
+??4CGaussianRandomStream@@QEAAAEAV0@AEBV0@@Z	public: class CGaussianRandomStream & __ptr64 __cdecl CGaussianRandomStream::operator=(class CGaussianRandomStream const & __ptr64) __ptr64
+??4CUniformRandomStream@@QEAAAEAV0@$$QEAV0@@Z	public: class CUniformRandomStream & __ptr64 __cdecl CUniformRandomStream::operator=(class CUniformRandomStream && __ptr64) __ptr64
+??4CUniformRandomStream@@QEAAAEAV0@AEBV0@@Z	public: class CUniformRandomStream & __ptr64 __cdecl CUniformRandomStream::operator=(class CUniformRandomStream const & __ptr64) __ptr64
+??4IUniformRandomStream@@QEAAAEAV0@$$QEAV0@@Z	public: class IUniformRandomStream & __ptr64 __cdecl IUniformRandomStream::operator=(class IUniformRandomStream && __ptr64) __ptr64
+??4IUniformRandomStream@@QEAAAEAV0@AEBV0@@Z	public: class IUniformRandomStream & __ptr64 __cdecl IUniformRandomStream::operator=(class IUniformRandomStream const & __ptr64) __ptr64
+??_FCGaussianRandomStream@@QEAAXXZ	public: void __cdecl CGaussianRandomStream::`default constructor closure'(void) __ptr64
+?AttachToStream@CGaussianRandomStream@@QEAAXPEAVIUniformRandomStream@@@Z	public: void __cdecl CGaussianRandomStream::AttachToStream(class IUniformRandomStream * __ptr64) __ptr64
+?GenerateRandomNumber@CUniformRandomStream@@AEAAHXZ	private: int __cdecl CUniformRandomStream::GenerateRandomNumber(void) __ptr64
+?RandomFloat@CDefaultUniformRandomStream@@UEAAMMM@Z	public: virtual float __cdecl CDefaultUniformRandomStream::RandomFloat(float,float) __ptr64
+?RandomFloat@CGaussianRandomStream@@QEAAMMM@Z	public: float __cdecl CGaussianRandomStream::RandomFloat(float,float) __ptr64
+?RandomFloat@CUniformRandomStream@@UEAAMMM@Z	public: virtual float __cdecl CUniformRandomStream::RandomFloat(float,float) __ptr64
+?RandomFloatExp@CDefaultUniformRandomStream@@UEAAMMMM@Z	public: virtual float __cdecl CDefaultUniformRandomStream::RandomFloatExp(float,float,float) __ptr64
+?RandomFloatExp@CUniformRandomStream@@UEAAMMMM@Z	public: virtual float __cdecl CUniformRandomStream::RandomFloatExp(float,float,float) __ptr64
+?RandomInt@CDefaultUniformRandomStream@@UEAAHHH@Z	public: virtual int __cdecl CDefaultUniformRandomStream::RandomInt(int,int) __ptr64
+?RandomInt@CUniformRandomStream@@UEAAHHH@Z	public: virtual int __cdecl CUniformRandomStream::RandomInt(int,int) __ptr64
+?SetSeed@CDefaultUniformRandomStream@@UEAAXH@Z	public: virtual void __cdecl CDefaultUniformRandomStream::SetSeed(int) __ptr64
+?SetSeed@CUniformRandomStream@@UEAAXH@Z	public: virtual void __cdecl CUniformRandomStream::SetSeed(int) __ptr64
+Coroutine_Cancel	Coroutine_Cancel
+Coroutine_Continue	Coroutine_Continue
+Coroutine_Create	Coroutine_Create
+Coroutine_DebugAssert	Coroutine_DebugAssert
+Coroutine_DebugBreak	Coroutine_DebugBreak
+Coroutine_GetCurrentlyActive	Coroutine_GetCurrentlyActive
+Coroutine_GetStackDepth	Coroutine_GetStackDepth
+Coroutine_IsActive	Coroutine_IsActive
+Coroutine_ReleaseThreadMemory	Coroutine_ReleaseThreadMemory
+Coroutine_Test	Coroutine_Test
+Coroutine_ValidateGlobals	Coroutine_ValidateGlobals
+Coroutine_YieldToMain	Coroutine_YieldToMain
+CreateInterface	CreateInterface
+CreateThreadPool	CreateThreadPool
+DestroyThreadPool	DestroyThreadPool
+GetNameFromOSType	GetNameFromOSType
+GetOSDetailString	GetOSDetailString
+GetOSType	GetOSType
+GetPlatformName	GetPlatformName
+InstallUniformRandomStream	InstallUniformRandomStream
+KeyValuesSystem	KeyValuesSystem
+OSTypesAreCompatible	OSTypesAreCompatible
+RandomFloat	RandomFloat
+RandomFloatExp	RandomFloatExp
+RandomGaussianFloat	RandomGaussianFloat
+RandomInt	RandomInt
+RandomSeed	RandomSeed
+RunThreadPoolTests	RunThreadPoolTests
+VStdLib_GetICVarFactory	VStdLib_GetICVarFactory
+__IMPORT_DESCRIPTOR_vstdlib	__IMPORT_DESCRIPTOR_vstdlib
+__NULL_IMPORT_DESCRIPTOR	__NULL_IMPORT_DESCRIPTOR
+__imp_??0CDefaultUniformRandomStream@@QEAA@$$QEAV0@@Z	public: __cdecl CDefaultUniformRandomStream::CDefaultUniformRandomStream(class CDefaultUniformRandomStream && __ptr64) __ptr64
+__imp_??0CDefaultUniformRandomStream@@QEAA@AEBV0@@Z	public: __cdecl CDefaultUniformRandomStream::CDefaultUniformRandomStream(class CDefaultUniformRandomStream const & __ptr64) __ptr64
+__imp_??0CDefaultUniformRandomStream@@QEAA@XZ	public: __cdecl CDefaultUniformRandomStream::CDefaultUniformRandomStream(void) __ptr64
+__imp_??0CGaussianRandomStream@@QEAA@PEAVIUniformRandomStream@@@Z	public: __cdecl CGaussianRandomStream::CGaussianRandomStream(class IUniformRandomStream * __ptr64) __ptr64
+__imp_??0CUniformRandomStream@@QEAA@$$QEAV0@@Z	public: __cdecl CUniformRandomStream::CUniformRandomStream(class CUniformRandomStream && __ptr64) __ptr64
+__imp_??0CUniformRandomStream@@QEAA@AEBV0@@Z	public: __cdecl CUniformRandomStream::CUniformRandomStream(class CUniformRandomStream const & __ptr64) __ptr64
+__imp_??0CUniformRandomStream@@QEAA@XZ	public: __cdecl CUniformRandomStream::CUniformRandomStream(void) __ptr64
+__imp_??0IUniformRandomStream@@QEAA@$$QEAV0@@Z	public: __cdecl IUniformRandomStream::IUniformRandomStream(class IUniformRandomStream && __ptr64) __ptr64
+__imp_??0IUniformRandomStream@@QEAA@AEBV0@@Z	public: __cdecl IUniformRandomStream::IUniformRandomStream(class IUniformRandomStream const & __ptr64) __ptr64
+__imp_??0IUniformRandomStream@@QEAA@XZ	public: __cdecl IUniformRandomStream::IUniformRandomStream(void) __ptr64
+__imp_??4CDefaultUniformRandomStream@@QEAAAEAV0@$$QEAV0@@Z	public: class CDefaultUniformRandomStream & __ptr64 __cdecl CDefaultUniformRandomStream::operator=(class CDefaultUniformRandomStream && __ptr64) __ptr64
+__imp_??4CDefaultUniformRandomStream@@QEAAAEAV0@AEBV0@@Z	public: class CDefaultUniformRandomStream & __ptr64 __cdecl CDefaultUniformRandomStream::operator=(class CDefaultUniformRandomStream const & __ptr64) __ptr64
+__imp_??4CGaussianRandomStream@@QEAAAEAV0@$$QEAV0@@Z	public: class CGaussianRandomStream & __ptr64 __cdecl CGaussianRandomStream::operator=(class CGaussianRandomStream && __ptr64) __ptr64
+__imp_??4CGaussianRandomStream@@QEAAAEAV0@AEBV0@@Z	public: class CGaussianRandomStream & __ptr64 __cdecl CGaussianRandomStream::operator=(class CGaussianRandomStream const & __ptr64) __ptr64
+__imp_??4CUniformRandomStream@@QEAAAEAV0@$$QEAV0@@Z	public: class CUniformRandomStream & __ptr64 __cdecl CUniformRandomStream::operator=(class CUniformRandomStream && __ptr64) __ptr64
+__imp_??4CUniformRandomStream@@QEAAAEAV0@AEBV0@@Z	public: class CUniformRandomStream & __ptr64 __cdecl CUniformRandomStream::operator=(class CUniformRandomStream const & __ptr64) __ptr64
+__imp_??4IUniformRandomStream@@QEAAAEAV0@$$QEAV0@@Z	public: class IUniformRandomStream & __ptr64 __cdecl IUniformRandomStream::operator=(class IUniformRandomStream && __ptr64) __ptr64
+__imp_??4IUniformRandomStream@@QEAAAEAV0@AEBV0@@Z	public: class IUniformRandomStream & __ptr64 __cdecl IUniformRandomStream::operator=(class IUniformRandomStream const & __ptr64) __ptr64
+__imp_??_7CDefaultUniformRandomStream@@6B@	const CDefaultUniformRandomStream::`vftable'
+__imp_??_7CUniformRandomStream@@6B@	const CUniformRandomStream::`vftable'
+__imp_??_7IUniformRandomStream@@6B@	const IUniformRandomStream::`vftable'
+__imp_??_FCGaussianRandomStream@@QEAAXXZ	public: void __cdecl CGaussianRandomStream::`default constructor closure'(void) __ptr64
+__imp_?AttachToStream@CGaussianRandomStream@@QEAAXPEAVIUniformRandomStream@@@Z	public: void __cdecl CGaussianRandomStream::AttachToStream(class IUniformRandomStream * __ptr64) __ptr64
+__imp_?GenerateRandomNumber@CUniformRandomStream@@AEAAHXZ	private: int __cdecl CUniformRandomStream::GenerateRandomNumber(void) __ptr64
+__imp_?RandomFloat@CDefaultUniformRandomStream@@UEAAMMM@Z	public: virtual float __cdecl CDefaultUniformRandomStream::RandomFloat(float,float) __ptr64
+__imp_?RandomFloat@CGaussianRandomStream@@QEAAMMM@Z	public: float __cdecl CGaussianRandomStream::RandomFloat(float,float) __ptr64
+__imp_?RandomFloat@CUniformRandomStream@@UEAAMMM@Z	public: virtual float __cdecl CUniformRandomStream::RandomFloat(float,float) __ptr64
+__imp_?RandomFloatExp@CDefaultUniformRandomStream@@UEAAMMMM@Z	public: virtual float __cdecl CDefaultUniformRandomStream::RandomFloatExp(float,float,float) __ptr64
+__imp_?RandomFloatExp@CUniformRandomStream@@UEAAMMMM@Z	public: virtual float __cdecl CUniformRandomStream::RandomFloatExp(float,float,float) __ptr64
+__imp_?RandomInt@CDefaultUniformRandomStream@@UEAAHHH@Z	public: virtual int __cdecl CDefaultUniformRandomStream::RandomInt(int,int) __ptr64
+__imp_?RandomInt@CUniformRandomStream@@UEAAHHH@Z	public: virtual int __cdecl CUniformRandomStream::RandomInt(int,int) __ptr64
+__imp_?SetSeed@CDefaultUniformRandomStream@@UEAAXH@Z	public: virtual void __cdecl CDefaultUniformRandomStream::SetSeed(int) __ptr64
+__imp_?SetSeed@CUniformRandomStream@@UEAAXH@Z	public: virtual void __cdecl CUniformRandomStream::SetSeed(int) __ptr64
+__imp_Coroutine_Cancel	Coroutine_Cancel
+__imp_Coroutine_Continue	Coroutine_Continue
+__imp_Coroutine_Create	Coroutine_Create
+__imp_Coroutine_DebugAssert	Coroutine_DebugAssert
+__imp_Coroutine_DebugBreak	Coroutine_DebugBreak
+__imp_Coroutine_GetCurrentlyActive	Coroutine_GetCurrentlyActive
+__imp_Coroutine_GetStackDepth	Coroutine_GetStackDepth
+__imp_Coroutine_IsActive	Coroutine_IsActive
+__imp_Coroutine_ReleaseThreadMemory	Coroutine_ReleaseThreadMemory
+__imp_Coroutine_Test	Coroutine_Test
+__imp_Coroutine_ValidateGlobals	Coroutine_ValidateGlobals
+__imp_Coroutine_YieldToMain	Coroutine_YieldToMain
+__imp_CreateInterface	CreateInterface
+__imp_CreateThreadPool	CreateThreadPool
+__imp_DestroyThreadPool	DestroyThreadPool
+__imp_GetNameFromOSType	GetNameFromOSType
+__imp_GetOSDetailString	GetOSDetailString
+__imp_GetOSType	GetOSType
+__imp_GetPlatformName	GetPlatformName
+__imp_InstallUniformRandomStream	InstallUniformRandomStream
+__imp_KeyValuesSystem	KeyValuesSystem
+__imp_OSTypesAreCompatible	OSTypesAreCompatible
+__imp_RandomFloat	RandomFloat
+__imp_RandomFloatExp	RandomFloatExp
+__imp_RandomGaussianFloat	RandomGaussianFloat
+__imp_RandomInt	RandomInt
+__imp_RandomSeed	RandomSeed
+__imp_RunThreadPoolTests	RunThreadPoolTests
+__imp_VStdLib_GetICVarFactory	VStdLib_GetICVarFactory
+__imp_cvar	cvar
+__imp_g_VCoverage	g_VCoverage
+__imp_g_pThreadPool	g_pThreadPool
+vstdlib_NULL_THUNK_DATA	vstdlib_NULL_THUNK_DATA

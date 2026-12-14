@@ -1,0 +1,157 @@
+decorated	demangled
+??0?$CUtlLinkedList@UJiggleData@@G$0A@GV?$CUtlMemory@U?$UtlLinkedListElem_t@UJiggleData@@G@@G@@@@QEAA@HH@Z	public: __cdecl CUtlLinkedList<struct JiggleData,unsigned short,0,unsigned short,class CUtlMemory<struct UtlLinkedListElem_t<struct JiggleData,unsigned short>,unsigned short> >::CUtlLinkedList<struct JiggleData,unsigned short,0,unsigned short,class CUtlMemory<struct UtlLinkedListElem_t<struct JiggleData,unsigned short>,unsigned short> >(int,int) __ptr64
+??0?$CUtlMemory@U?$UtlLinkedListElem_t@UJiggleData@@G@@G@@QEAA@HH@Z	public: __cdecl CUtlMemory<struct UtlLinkedListElem_t<struct JiggleData,unsigned short>,unsigned short>::CUtlMemory<struct UtlLinkedListElem_t<struct JiggleData,unsigned short>,unsigned short>(int,int) __ptr64
+??0CMDL@@QEAA@XZ	public: __cdecl CMDL::CMDL(void) __ptr64
+??0CSceneTokenProcessor@@QEAA@XZ	public: __cdecl CSceneTokenProcessor::CSceneTokenProcessor(void) __ptr64
+??1?$CUtlHash@UHashValueType@CActivityToSequenceMapping@CStudioHdr@@VHashFuncs@123@V4123@@@QEAA@XZ	public: __cdecl CUtlHash<struct CStudioHdr::CActivityToSequenceMapping::HashValueType,class CStudioHdr::CActivityToSequenceMapping::HashValueType::HashFuncs,class CStudioHdr::CActivityToSequenceMapping::HashValueType::HashFuncs>::~CUtlHash<struct CStudioHdr::CActivityToSequenceMapping::HashValueType,class CStudioHdr::CActivityToSequenceMapping::HashValueType::HashFuncs,class CStudioHdr::CActivityToSequenceMapping::HashValueType::HashFuncs>(void) __ptr64
+??1?$CUtlLinkedList@UJiggleData@@G$0A@GV?$CUtlMemory@U?$UtlLinkedListElem_t@UJiggleData@@G@@G@@@@QEAA@XZ	public: __cdecl CUtlLinkedList<struct JiggleData,unsigned short,0,unsigned short,class CUtlMemory<struct UtlLinkedListElem_t<struct JiggleData,unsigned short>,unsigned short> >::~CUtlLinkedList<struct JiggleData,unsigned short,0,unsigned short,class CUtlMemory<struct UtlLinkedListElem_t<struct JiggleData,unsigned short>,unsigned short> >(void) __ptr64
+??1?$CUtlMemory@HH@@QEAA@XZ	public: __cdecl CUtlMemory<int,int>::~CUtlMemory<int,int>(void) __ptr64
+??1?$CUtlMemory@PEBUstudiohdr_t@@H@@QEAA@XZ	public: __cdecl CUtlMemory<struct studiohdr_t const * __ptr64,int>::~CUtlMemory<struct studiohdr_t const * __ptr64,int>(void) __ptr64
+??1?$CUtlMemory@U?$UtlLinkedListElem_t@UJiggleData@@G@@G@@QEAA@XZ	public: __cdecl CUtlMemory<struct UtlLinkedListElem_t<struct JiggleData,unsigned short>,unsigned short>::~CUtlMemory<struct UtlLinkedListElem_t<struct JiggleData,unsigned short>,unsigned short>(void) __ptr64
+??1?$CUtlMemory@UHashValueType@CActivityToSequenceMapping@CStudioHdr@@H@@QEAA@XZ	public: __cdecl CUtlMemory<struct CStudioHdr::CActivityToSequenceMapping::HashValueType,int>::~CUtlMemory<struct CStudioHdr::CActivityToSequenceMapping::HashValueType,int>(void) __ptr64
+??1?$CUtlMemory@V?$CUtlVector@UHashValueType@CActivityToSequenceMapping@CStudioHdr@@V?$CUtlMemory@UHashValueType@CActivityToSequenceMapping@CStudioHdr@@H@@@@H@@QEAA@XZ	public: __cdecl CUtlMemory<class CUtlVector<struct CStudioHdr::CActivityToSequenceMapping::HashValueType,class CUtlMemory<struct CStudioHdr::CActivityToSequenceMapping::HashValueType,int> >,int>::~CUtlMemory<class CUtlVector<struct CStudioHdr::CActivityToSequenceMapping::HashValueType,class CUtlMemory<struct CStudioHdr::CActivityToSequenceMapping::HashValueType,int> >,int>(void) __ptr64
+??1?$CUtlVector@HV?$CUtlMemory@HH@@@@QEAA@XZ	public: __cdecl CUtlVector<int,class CUtlMemory<int,int> >::~CUtlVector<int,class CUtlMemory<int,int> >(void) __ptr64
+??1?$CUtlVector@V?$CUtlVector@UHashValueType@CActivityToSequenceMapping@CStudioHdr@@V?$CUtlMemory@UHashValueType@CActivityToSequenceMapping@CStudioHdr@@H@@@@V?$CUtlMemory@V?$CUtlVector@UHashValueType@CActivityToSequenceMapping@CStudioHdr@@V?$CUtlMemory@UHashValueType@CActivityToSequenceMapping@CStudioHdr@@H@@@@H@@@@QEAA@XZ	public: __cdecl CUtlVector<class CUtlVector<struct CStudioHdr::CActivityToSequenceMapping::HashValueType,class CUtlMemory<struct CStudioHdr::CActivityToSequenceMapping::HashValueType,int> >,class CUtlMemory<class CUtlVector<struct CStudioHdr::CActivityToSequenceMapping::HashValueType,class CUtlMemory<struct CStudioHdr::CActivityToSequenceMapping::HashValueType,int> >,int> >::~CUtlVector<class CUtlVector<struct CStudioHdr::CActivityToSequenceMapping::HashValueType,class CUtlMemory<struct CStudioHdr::CActivityToSequenceMapping::HashValueType,int> >,class CUtlMemory<class CUtlVector<struct CStudioHdr::CActivityToSequenceMapping::HashValueType,class CUtlMemory<struct CStudioHdr::CActivityToSequenceMapping::HashValueType,int> >,int> >(void) __ptr64
+??1CMDL@@QEAA@XZ	public: __cdecl CMDL::~CMDL(void) __ptr64
+??1CStudioHdr@@QEAA@XZ	public: __cdecl CStudioHdr::~CStudioHdr(void) __ptr64
+??_7CSceneTokenProcessor@@6B@	const CSceneTokenProcessor::`vftable'
+??_7ISceneTokenProcessor@@6B@	const ISceneTokenProcessor::`vftable'
+??_C@_00CNPNBAHC@@	`string'
+??_C@_02DKCKIIND@?$CFs@	`string'
+??_C@_02PIBHCBOA@20@	`string'
+??_C@_04FPEKAMLG@apex@	`string'
+??_C@_04GKOOIABA@loop@	`string'
+??_C@_04IBLEHOMF@?4wav@	`string'
+??_C@_04PPJPCJBL@tags@	`string'
+??_C@_06PGALACC@?$HL?$HN?$CI?$CJ?8?3@	`string'
+??_C@_07BJAJHMEP@endloop@	`string'
+??_C@_07HJAMGDCE@exittag@	`string'
+??_C@_08KFFENOMO@VTEX_003@	`string'
+??_C@_08OHJICMMD@entrytag@	`string'
+??_C@_09DGKBECND@faceposer@	`string'
+??_C@_09IHCJNMJ@startloop@	`string'
+??_C@_0BA@MMPHHKBG@VGUI_Surface030@	`string'
+??_C@_0BB@DMHJOBFM@VSoundEmitter002@	`string'
+??_C@_0BB@NPIALBFD@VStudioRender025@	`string'
+??_C@_0BB@OHECPMME@VGUI_Localize005@	`string'
+??_C@_0BC@ILCOKDGK@IVideoServices002@	`string'
+??_C@_0BE@FPDPNNMN@MatSystemSurface008@	`string'
+??_C@_0BF@IHBOFOAB@VDmeMakeFileUtils001@	`string'
+??_C@_0BF@PLKAEACL@VPhysicsCollision007@	`string'
+??_C@_0CA@EPEAPPHG@cl_jiggle_bone_framerate_cutoff@	`string'
+??_C@_0DC@BJIDGDOE@CUtlLinkedList?5overflow?$CB?5?$CIexhau@	`string'
+??_C@_0DH@JFAOCJE@CUtlLinkedList?5overflow?$CB?5?$CIexhau@	`string'
+??_C@_0DI@GHPEKONK@UpdateSequenceLength?3?5?5called?5o@	`string'
+??_C@_0DP@NJJENFJO@CheckSequenceLength?3?5?5?$CFs?5is?5loo@	`string'
+??_C@_0EB@COLNJGKK@CheckSequenceLength?3?5?5?$CFs?5is?5fix@	`string'
+??_C@_0EC@NLCJLHAK@UpdateSequenceLength?3?5?5?$CFs?5is?5lo@	`string'
+??_C@_0EM@KEAGCHCM@CheckSequenceLength?3?5?5?$CFs?5has?5wr@	`string'
+??_C@_0FA@BAJHJBOA@Skip?5jiggle?5bone?5simulation?5if?5@	`string'
+??_C@_0FE@ELBCCIFM@CheckSequenceLength?3?5?5?$CFs?5has?5wr@	`string'
+??_C@_0M@FDOOFAJO@MDLCache004@	`string'
+??_C@_0O@BLBEAEJG@VGUI_Panel009@	`string'
+??_C@_0O@JLMOFHOC@VDataCache003@	`string'
+??_C@_0O@KEFJEFH@VGUI_Input005@	`string'
+??_C@_0O@KIENLDFE@VGUI_ivgui008@	`string'
+??_C@_0P@PACDEMCC@VGUI_Scheme010@	`string'
+??_C@_0P@PFJGPHGG@VGUI_System010@	`string'
+??_R0?AVCSceneTokenProcessor@@@8	class CSceneTokenProcessor `RTTI Type Descriptor'
+??_R0?AVISceneTokenProcessor@@@8	class ISceneTokenProcessor `RTTI Type Descriptor'
+??_R1A@?0A@EA@CSceneTokenProcessor@@8	CSceneTokenProcessor::`RTTI Base Class Descriptor at (0,-1,0,64)'
+??_R1A@?0A@EA@ISceneTokenProcessor@@8	ISceneTokenProcessor::`RTTI Base Class Descriptor at (0,-1,0,64)'
+??_R2CSceneTokenProcessor@@8	CSceneTokenProcessor::`RTTI Base Class Array'
+??_R2ISceneTokenProcessor@@8	ISceneTokenProcessor::`RTTI Base Class Array'
+??_R3CSceneTokenProcessor@@8	CSceneTokenProcessor::`RTTI Class Hierarchy Descriptor'
+??_R3ISceneTokenProcessor@@8	ISceneTokenProcessor::`RTTI Class Hierarchy Descriptor'
+??_R4CSceneTokenProcessor@@6B@	const CSceneTokenProcessor::`RTTI Complete Object Locator'
+??_R4ISceneTokenProcessor@@6B@	const ISceneTokenProcessor::`RTTI Complete Object Locator'
+?AllocInternal@?$CUtlLinkedList@UJiggleData@@G$0A@GV?$CUtlMemory@U?$UtlLinkedListElem_t@UJiggleData@@G@@G@@@@IEAAG_N@Z	protected: unsigned short __cdecl CUtlLinkedList<struct JiggleData,unsigned short,0,unsigned short,class CUtlMemory<struct UtlLinkedListElem_t<struct JiggleData,unsigned short>,unsigned short> >::AllocInternal(bool) __ptr64
+?AutoAddGestureKeys@@YA_NPEAVCChoreoEvent@@PEAVCStudioHdr@@PEAM_N@Z	bool __cdecl AutoAddGestureKeys(class CChoreoEvent * __ptr64,class CStudioHdr * __ptr64,float * __ptr64,bool)
+?BuildJiggleTransformations@CJiggleBones@@QEAAXHMPEBUmstudiojigglebone_t@@AEBUmatrix3x4_t@@AEAU3@_N@Z	public: void __cdecl CJiggleBones::BuildJiggleTransformations(int,float,struct mstudiojigglebone_t const * __ptr64,struct matrix3x4_t const & __ptr64,struct matrix3x4_t & __ptr64,bool) __ptr64
+?ConnectTier3Libraries@@YAXPEAP6APEAXPEBDPEAH@ZH@Z	void __cdecl ConnectTier3Libraries(void * __ptr64 (__cdecl** __ptr64)(char const * __ptr64,int * __ptr64),int)
+?ConstructList@?$CUtlLinkedList@UJiggleData@@G$0A@GV?$CUtlMemory@U?$UtlLinkedListElem_t@UJiggleData@@G@@G@@@@IEAAXXZ	protected: void __cdecl CUtlLinkedList<struct JiggleData,unsigned short,0,unsigned short,class CUtlMemory<struct UtlLinkedListElem_t<struct JiggleData,unsigned short>,unsigned short> >::ConstructList(void) __ptr64
+?CurrentToken@CSceneTokenProcessor@@UEAAPEBDXZ	public: virtual char const * __ptr64 __cdecl CSceneTokenProcessor::CurrentToken(void) __ptr64
+?DisconnectTier3Libraries@@YAXXZ	void __cdecl DisconnectTier3Libraries(void)
+?Draw@CMDL@@QEAAXAEBUmatrix3x4_t@@@Z	public: void __cdecl CMDL::Draw(struct matrix3x4_t const & __ptr64) __ptr64
+?Draw@CMDL@@QEAAXAEBUmatrix3x4_t@@PEBU2@@Z	public: void __cdecl CMDL::Draw(struct matrix3x4_t const & __ptr64,struct matrix3x4_t const * __ptr64) __ptr64
+?Error@CSceneTokenProcessor@@UEAAXPEBDZZ	public: virtual void __cdecl CSceneTokenProcessor::Error(char const * __ptr64,...) __ptr64
+?FindModel@studiohdr_t@@QEBAPEBU1@PEAPEAXPEBD@Z	public: struct studiohdr_t const * __ptr64 __cdecl studiohdr_t::FindModel(void * __ptr64 * __ptr64,char const * __ptr64)const __ptr64
+?GetAnimBlock@studiohdr_t@@QEBAPEAEH@Z	public: unsigned char * __ptr64 __cdecl studiohdr_t::GetAnimBlock(int)const __ptr64
+?GetAutoplayList@studiohdr_t@@QEBAHPEAPEAG@Z	public: int __cdecl studiohdr_t::GetAutoplayList(unsigned short * __ptr64 * __ptr64)const __ptr64
+?GetJiggleData@CJiggleBones@@QEAAPEAUJiggleData@@HMAEBVVector@@0@Z	public: struct JiggleData * __ptr64 __cdecl CJiggleBones::GetJiggleData(int,float,class Vector const & __ptr64,class Vector const & __ptr64) __ptr64
+?GetMDL@CMDL@@QEBAGXZ	public: unsigned short __cdecl CMDL::GetMDL(void)const __ptr64
+?GetMDLBoundingBox@@YAXPEAVVector@@0GH@Z	void __cdecl GetMDLBoundingBox(class Vector * __ptr64,class Vector * __ptr64,unsigned short,int)
+?GetMDLBoundingSphere@@YAXPEAVVector@@PEAMGH@Z	void __cdecl GetMDLBoundingSphere(class Vector * __ptr64,float * __ptr64,unsigned short,int)
+?GetMDLRadius@@YAMGH@Z	float __cdecl GetMDLRadius(unsigned short,int)
+?GetSoundForEvent@@YAPEBDPEAVCChoreoEvent@@PEAVCStudioHdr@@@Z	char const * __ptr64 __cdecl GetSoundForEvent(class CChoreoEvent * __ptr64,class CStudioHdr * __ptr64)
+?GetStudioHdr@CMDL@@QEAAPEAUstudiohdr_t@@XZ	public: struct studiohdr_t * __ptr64 __cdecl CMDL::GetStudioHdr(void) __ptr64
+?GetStudioHdr@virtualgroup_t@@QEBAPEBUstudiohdr_t@@XZ	public: struct studiohdr_t const * __ptr64 __cdecl virtualgroup_t::GetStudioHdr(void)const __ptr64
+?GetToken@CSceneTokenProcessor@@UEAA_N_N@Z	public: virtual bool __cdecl CSceneTokenProcessor::GetToken(bool) __ptr64
+?GetTokenProcessor@@YAPEAVISceneTokenProcessor@@XZ	class ISceneTokenProcessor * __ptr64 __cdecl GetTokenProcessor(void)
+?GetVirtualModel@studiohdr_t@@QEBAPEAUvirtualmodel_t@@XZ	public: struct virtualmodel_t * __ptr64 __cdecl studiohdr_t::GetVirtualModel(void)const __ptr64
+?Grow@?$CUtlMemory@U?$UtlLinkedListElem_t@UJiggleData@@G@@G@@QEAAXH@Z	public: void __cdecl CUtlMemory<struct UtlLinkedListElem_t<struct JiggleData,unsigned short>,unsigned short>::Grow(int) __ptr64
+?InsertAfter@?$CUtlLinkedList@UJiggleData@@G$0A@GV?$CUtlMemory@U?$UtlLinkedListElem_t@UJiggleData@@G@@G@@@@QEAAGGAEBUJiggleData@@@Z	public: unsigned short __cdecl CUtlLinkedList<struct JiggleData,unsigned short,0,unsigned short,class CUtlMemory<struct UtlLinkedListElem_t<struct JiggleData,unsigned short>,unsigned short> >::InsertAfter(unsigned short,struct JiggleData const & __ptr64) __ptr64
+?IsExternallyAllocated@?$CUtlMemory@HH@@QEBA_NXZ	public: bool __cdecl CUtlMemory<int,int>::IsExternallyAllocated(void)const __ptr64
+?IsExternallyAllocated@?$CUtlMemory@PEBUstudiohdr_t@@H@@QEBA_NXZ	public: bool __cdecl CUtlMemory<struct studiohdr_t const * __ptr64,int>::IsExternallyAllocated(void)const __ptr64
+?IsExternallyAllocated@?$CUtlMemory@U?$UtlLinkedListElem_t@UJiggleData@@G@@G@@QEBA_NXZ	public: bool __cdecl CUtlMemory<struct UtlLinkedListElem_t<struct JiggleData,unsigned short>,unsigned short>::IsExternallyAllocated(void)const __ptr64
+?IsExternallyAllocated@?$CUtlMemory@UHashValueType@CActivityToSequenceMapping@CStudioHdr@@H@@QEBA_NXZ	public: bool __cdecl CUtlMemory<struct CStudioHdr::CActivityToSequenceMapping::HashValueType,int>::IsExternallyAllocated(void)const __ptr64
+?IsExternallyAllocated@?$CUtlMemory@V?$CUtlVector@UHashValueType@CActivityToSequenceMapping@CStudioHdr@@V?$CUtlMemory@UHashValueType@CActivityToSequenceMapping@CStudioHdr@@H@@@@H@@QEBA_NXZ	public: bool __cdecl CUtlMemory<class CUtlVector<struct CStudioHdr::CActivityToSequenceMapping::HashValueType,class CUtlMemory<struct CStudioHdr::CActivityToSequenceMapping::HashValueType,int> >,int>::IsExternallyAllocated(void)const __ptr64
+?LinkAfter@?$CUtlLinkedList@UJiggleData@@G$0A@GV?$CUtlMemory@U?$UtlLinkedListElem_t@UJiggleData@@G@@G@@@@QEAAXGG@Z	public: void __cdecl CUtlLinkedList<struct JiggleData,unsigned short,0,unsigned short,class CUtlMemory<struct UtlLinkedListElem_t<struct JiggleData,unsigned short>,unsigned short> >::LinkAfter(unsigned short,unsigned short) __ptr64
+?ParseNextToken@CSceneTokenProcessor@@AEAAPEBDPEBD@Z	private: char const * __ptr64 __cdecl CSceneTokenProcessor::ParseNextToken(char const * __ptr64) __ptr64
+?Purge@?$CUtlMemory@HH@@QEAAXXZ	public: void __cdecl CUtlMemory<int,int>::Purge(void) __ptr64
+?Purge@?$CUtlMemory@PEBUstudiohdr_t@@H@@QEAAXXZ	public: void __cdecl CUtlMemory<struct studiohdr_t const * __ptr64,int>::Purge(void) __ptr64
+?Purge@?$CUtlMemory@U?$UtlLinkedListElem_t@UJiggleData@@G@@G@@QEAAXXZ	public: void __cdecl CUtlMemory<struct UtlLinkedListElem_t<struct JiggleData,unsigned short>,unsigned short>::Purge(void) __ptr64
+?Purge@?$CUtlMemory@UHashValueType@CActivityToSequenceMapping@CStudioHdr@@H@@QEAAXXZ	public: void __cdecl CUtlMemory<struct CStudioHdr::CActivityToSequenceMapping::HashValueType,int>::Purge(void) __ptr64
+?Purge@?$CUtlMemory@V?$CUtlVector@UHashValueType@CActivityToSequenceMapping@CStudioHdr@@V?$CUtlMemory@UHashValueType@CActivityToSequenceMapping@CStudioHdr@@H@@@@H@@QEAAXXZ	public: void __cdecl CUtlMemory<class CUtlVector<struct CStudioHdr::CActivityToSequenceMapping::HashValueType,class CUtlMemory<struct CStudioHdr::CActivityToSequenceMapping::HashValueType,int> >,int>::Purge(void) __ptr64
+?RemoveAll@?$CUtlLinkedList@UJiggleData@@G$0A@GV?$CUtlMemory@U?$UtlLinkedListElem_t@UJiggleData@@G@@G@@@@QEAAXXZ	public: void __cdecl CUtlLinkedList<struct JiggleData,unsigned short,0,unsigned short,class CUtlMemory<struct UtlLinkedListElem_t<struct JiggleData,unsigned short>,unsigned short> >::RemoveAll(void) __ptr64
+?RemoveAll@?$CUtlVector@HV?$CUtlMemory@HH@@@@QEAAXXZ	public: void __cdecl CUtlVector<int,class CUtlMemory<int,int> >::RemoveAll(void) __ptr64
+?RemoveAll@?$CUtlVector@PEBUstudiohdr_t@@V?$CUtlMemory@PEBUstudiohdr_t@@H@@@@QEAAXXZ	public: void __cdecl CUtlVector<struct studiohdr_t const * __ptr64,class CUtlMemory<struct studiohdr_t const * __ptr64,int> >::RemoveAll(void) __ptr64
+?RemoveAll@?$CUtlVector@UHashValueType@CActivityToSequenceMapping@CStudioHdr@@V?$CUtlMemory@UHashValueType@CActivityToSequenceMapping@CStudioHdr@@H@@@@QEAAXXZ	public: void __cdecl CUtlVector<struct CStudioHdr::CActivityToSequenceMapping::HashValueType,class CUtlMemory<struct CStudioHdr::CActivityToSequenceMapping::HashValueType,int> >::RemoveAll(void) __ptr64
+?RemoveAll@?$CUtlVector@V?$CUtlVector@UHashValueType@CActivityToSequenceMapping@CStudioHdr@@V?$CUtlMemory@UHashValueType@CActivityToSequenceMapping@CStudioHdr@@H@@@@V?$CUtlMemory@V?$CUtlVector@UHashValueType@CActivityToSequenceMapping@CStudioHdr@@V?$CUtlMemory@UHashValueType@CActivityToSequenceMapping@CStudioHdr@@H@@@@H@@@@QEAAXXZ	public: void __cdecl CUtlVector<class CUtlVector<struct CStudioHdr::CActivityToSequenceMapping::HashValueType,class CUtlMemory<struct CStudioHdr::CActivityToSequenceMapping::HashValueType,int> >,class CUtlMemory<class CUtlVector<struct CStudioHdr::CActivityToSequenceMapping::HashValueType,class CUtlMemory<struct CStudioHdr::CActivityToSequenceMapping::HashValueType,int> >,int> >::RemoveAll(void) __ptr64
+?SetBuffer@CSceneTokenProcessor@@QEAAXPEAD@Z	public: void __cdecl CSceneTokenProcessor::SetBuffer(char * __ptr64) __ptr64
+?SetMDL@CMDL@@QEAAXG@Z	public: void __cdecl CMDL::SetMDL(unsigned short) __ptr64
+?SetTokenProcessorBuffer@@YAXPEBD@Z	void __cdecl SetTokenProcessorBuffer(char const * __ptr64)
+?SetUpBones@CMDL@@QEAAXAEBUmatrix3x4_t@@HPEAU2@PEBMPEAUMDLSquenceLayer_t@@H@Z	public: void __cdecl CMDL::SetUpBones(struct matrix3x4_t const & __ptr64,int,struct matrix3x4_t * __ptr64,float const * __ptr64,struct MDLSquenceLayer_t * __ptr64,int) __ptr64
+?SetupBonesWithBoneMerge@CMDL@@QEAAXPEBVCStudioHdr@@PEAUmatrix3x4_t@@0PEBU3@AEBU3@@Z	public: void __cdecl CMDL::SetupBonesWithBoneMerge(class CStudioHdr const * __ptr64,struct matrix3x4_t * __ptr64,class CStudioHdr const * __ptr64,struct matrix3x4_t const * __ptr64,struct matrix3x4_t const & __ptr64) __ptr64
+?TokenAvailable@CSceneTokenProcessor@@UEAA_NXZ	public: virtual bool __cdecl CSceneTokenProcessor::TokenAvailable(void) __ptr64
+?Unlink@?$CUtlLinkedList@UJiggleData@@G$0A@GV?$CUtlMemory@U?$UtlLinkedListElem_t@UJiggleData@@G@@G@@@@QEAAXG@Z	public: void __cdecl CUtlLinkedList<struct JiggleData,unsigned short,0,unsigned short,class CUtlMemory<struct UtlLinkedListElem_t<struct JiggleData,unsigned short>,unsigned short> >::Unlink(unsigned short) __ptr64
+?UnreferenceMDL@CMDL@@AEAAXXZ	private: void __cdecl CMDL::UnreferenceMDL(void) __ptr64
+?UpdateGestureLength@@YA_NPEAVCChoreoEvent@@PEAVCStudioHdr@@PEAM_N@Z	bool __cdecl UpdateGestureLength(class CChoreoEvent * __ptr64,class CStudioHdr * __ptr64,float * __ptr64,bool)
+?UpdateSequenceLength@@YA_NPEAVCChoreoEvent@@PEAVCStudioHdr@@PEAM_N3@Z	bool __cdecl UpdateSequenceLength(class CChoreoEvent * __ptr64,class CStudioHdr * __ptr64,float * __ptr64,bool,bool)
+?cl_jiggle_bone_framerate_cutoff@@3VConVar@@A	class ConVar cl_jiggle_bone_framerate_cutoff
+?g_TokenProcessor@@3VCSceneTokenProcessor@@A	class CSceneTokenProcessor g_TokenProcessor
+?g_pDataCache@@3PEAVIDataCache@@EA	class IDataCache * __ptr64 __ptr64 g_pDataCache
+?g_pDmeMakefileUtils@@3PEAVIDmeMakefileUtils@@EA	class IDmeMakefileUtils * __ptr64 __ptr64 g_pDmeMakefileUtils
+?g_pMDLCache@@3PEAVIMDLCache@@EA	class IMDLCache * __ptr64 __ptr64 g_pMDLCache
+?g_pMatSystemSurface@@3PEAVIMatSystemSurface@@EA	class IMatSystemSurface * __ptr64 __ptr64 g_pMatSystemSurface
+?g_pPhysicsCollision@@3PEAVIPhysicsCollision@@EA	class IPhysicsCollision * __ptr64 __ptr64 g_pPhysicsCollision
+?g_pSoundEmitterSystem@@3PEAVISoundEmitterSystemBase@@EA	class ISoundEmitterSystemBase * __ptr64 __ptr64 g_pSoundEmitterSystem
+?g_pStudioRender@@3PEAVIStudioRender@@EA	class IStudioRender * __ptr64 __ptr64 g_pStudioRender
+?g_pVGui@@3PEAVIVGui@vgui@@EA	class vgui::IVGui * __ptr64 __ptr64 g_pVGui
+?g_pVGuiInput@@3PEAVIInput@vgui@@EA	class vgui::IInput * __ptr64 __ptr64 g_pVGuiInput
+?g_pVGuiLocalize@@3PEAVILocalize@vgui@@EA	class vgui::ILocalize * __ptr64 __ptr64 g_pVGuiLocalize
+?g_pVGuiPanel@@3PEAVIPanel@vgui@@EA	class vgui::IPanel * __ptr64 __ptr64 g_pVGuiPanel
+?g_pVGuiSchemeManager@@3PEAVISchemeManager@vgui@@EA	class vgui::ISchemeManager * __ptr64 __ptr64 g_pVGuiSchemeManager
+?g_pVGuiSurface@@3PEAVISurface@vgui@@EA	class vgui::ISurface * __ptr64 __ptr64 g_pVGuiSurface
+?g_pVGuiSystem@@3PEAVISystem@vgui@@EA	class vgui::ISystem * __ptr64 __ptr64 g_pVGuiSystem
+?g_pVTex@@3PEAVIVTex@@EA	class IVTex * __ptr64 __ptr64 g_pVTex
+?g_pVideo@@3PEAVIVideoServices@@EA	class IVideoServices * __ptr64 __ptr64 g_pVideo
+?mdlcache@@3PEAVIMDLCache@@EA	class IMDLCache * __ptr64 __ptr64 mdlcache
+?studiorender@@3PEAVIStudioRender@@EA	class IStudioRender * __ptr64 __ptr64 studiorender
+?tier3_lib_is_a_release_build@@3HA	int tier3_lib_is_a_release_build
+__real@00000000	__real@00000000
+__real@2edbe6ff	__real@2edbe6ff
+__real@3727c5ac	__real@3727c5ac
+__real@3a83126f	__real@3a83126f
+__real@3b808081	__real@3b808081
+__real@3c23d70a	__real@3c23d70a
+__real@3f000000	__real@3f000000
+__real@3f666666	__real@3f666666
+__real@3f800000	__real@3f800000
+__real@401921fb54442d18	__real@401921fb54442d18
+__real@40400000	__real@40400000
+__real@40a00000	__real@40a00000
+__real@bc23d70a	__real@bc23d70a
+__xmm@7fffffff7fffffff7fffffff7fffffff	__xmm@7fffffff7fffffff7fffffff7fffffff
+__xmm@80000000800000008000000080000000	__xmm@80000000800000008000000080000000
+fabsf	fabsf

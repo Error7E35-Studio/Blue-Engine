@@ -1,0 +1,571 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003" ToolsVersion="4.0">
+  <ItemGroup>
+    <Filter Include="源文件">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;c++;cppm;ixx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="资源文件">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="lib">
+      <UniqueIdentifier>{22cdc526-26d8-4ce9-9cf3-8b47058efc98}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="头文件">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;h++;hm;inl;inc;ipp;xsd</Extensions>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="BlueSourceBridge.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="BspBridge.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="ContentSystem.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="VpkReader.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="legacy\BlueCameraExchange.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="legacy\SourceBridgeCamera.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="SourceKeyValues.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="SourceVmtLoader.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="SourceVtfLoader.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="SourceMdlLoader.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="SourcePakReader.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="SourceAssetLoader.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="SourceTier0Exports.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="BridgeRuntime.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="SourceGameModules.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="SourceThreadExports.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="SourceWaitExports.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="SourceTlsExports.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="SourceUtilityExports.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="SourceAssertExports.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="SourceSyncExports.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="SourceThreadObjects.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="SourceCommandLineExports.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="SourceDiagnosticsExports.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="SourceTraceExports.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="SourceMemoryExports.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="SourceClockExports.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="SourceConsoleExports.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="SourceCpuExports.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="SourceVProfExports.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="SourceTelemetryExports.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="SourceBenchmarkExports.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="SourceVCRExports.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="SourceThreadCompatExports.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="SourceTSContainerTests.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="SourceInitTest.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="SourceCvarProvider.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="SourceRandomProvider.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="SourceProcessProvider.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="SourceServerCommandExecutor.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="SourceHostServerCommands.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="SourceVoiceProvider.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="SourceWorldBrushVolumes.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="SourceServerStringTables.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="SourceSpatialPartition.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="SourceEngineServerCompile.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="SourceGameEvents.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="SourceHostCvars.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="SourceKeyValuesBinding.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="SourceCommandTokenizer.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="SourceGameHostProvider.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="SourceSceneFileCache.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="SourceSceneCodec.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="SourceDataCache.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="SourceInputSystem.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="SourceQueuedLoader.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="SourceEngineServerProvider.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="SourceStaticProps.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="SourceEngineSoundProvider.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="SourceModelInfoProvider.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="SourceEngineTraceProvider.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="SourceFileSystemProvider.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="SourceGameStatsProvider.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="SourceServerPluginProvider.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="SourceSoundEmitterProvider.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="SourceSoundParameters.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="SourceMaterialSystemProvider.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="SourcePhysicsProvider.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="SourceServerToolsProvider.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="SourceSharedNew.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="SourceVGUIProvider.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="SourceModuleLoader.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="SourceVirtualModel.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="SourceWorldRender.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="BridgeCrashCapture.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="BlueSourceBridge.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="BspBridge.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="ContentSystem.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="VpkReader.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="legacy\BlueCameraExchange.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="legacy\ISourceBridgeCamera.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="legacy\SourceBridgeCamera.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="legacy\SourceBridgeCameraTypes.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="SourceAssetTypes.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="SourceKeyValues.h">
+      <Filter>源文件</Filter>
+    </ClInclude>
+    <ClInclude Include="SourceVmtLoader.h">
+      <Filter>源文件</Filter>
+    </ClInclude>
+    <ClInclude Include="SourceVtfLoader.h">
+      <Filter>源文件</Filter>
+    </ClInclude>
+    <ClInclude Include="SourceMdlLoader.h">
+      <Filter>源文件</Filter>
+    </ClInclude>
+    <ClInclude Include="SourcePakReader.h">
+      <Filter>源文件</Filter>
+    </ClInclude>
+    <ClInclude Include="SourceAssetLoader.h">
+      <Filter>源文件</Filter>
+    </ClInclude>
+    <ClInclude Include="BridgeExport.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="BlueTier0Binding.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="SourceThreadABI.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="SourceCrtSupport.h">
+      <Filter>源文件</Filter>
+    </ClInclude>
+    <ClInclude Include="BlueThreadCompatBinding.h">
+      <Filter>源文件</Filter>
+    </ClInclude>
+    <ClInclude Include="SourceEdictStore.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="SourceEngineServerBase.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="SourceServerMapState.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="SourceServerCommandQueue.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="SourceServerResourceCache.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="SourceServerCommandContext.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="BlueEntityBinding.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="BlueEntityTransformBinding.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="SourceEntityTransformSync.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="BlueSourceEntityPose.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="BlueSpatialQueryBinding.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="BlueEntitySpatialBoundsBinding.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="BluePhysicsTraceBinding.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="SourceWorldTrace.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="SourceWorldTraceAdapter.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="SourceWorldBrushInfo.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="SourceEngineTraceBase.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="SourceEntityBoxTrace.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="SourceServerVisibility.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="BlueWorldServiceBinding.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="SourceVisibilityImport.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="SourceSentenceCatalog.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="SourceModelPrecache.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="SourceSceneImage.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="SourceSceneCodec.h">
+      <Filter>源文件</Filter>
+    </ClInclude>
+    <ClInclude Include="SourceScreenNotice.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="SourceServerLifecycle.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="SourceSimulationClock.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="SourceTitles.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="SourceServerMessages.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="SourceServerTransmission.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="SourceInputCodes.h">
+      <Filter>源文件</Filter>
+    </ClInclude>
+    <ClInclude Include="SourceSoundFile.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="SourceAudio.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="SourceStaticPropLoader.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="SourceVoxLoader.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="SourceModelDetails.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="BlueBridgeServiceAPI.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="SourceSoundScriptSupport.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="SourceClientConfig.inl">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="SourceModuleLoader.h">
+      <Filter>源文件</Filter>
+    </ClInclude>
+    <ClInclude Include="SourceClientWorldQuery.inl">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="BridgeCrashCapture.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="SourceLocalClient.inl">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="SourceRigidShadow.inl">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="SourceRigidPlayer.inl">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="SourceWorldRender.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <Library Include="..\..\source-sdk-2013-master\src\lib\public\x64\tier1.lib">
+      <Filter>lib</Filter>
+    </Library>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="SourceVGUISurface.inl">
+      <Filter>头文件</Filter>
+    </None>
+    <None Include="SourcePhysicsCollision.inl">
+      <Filter>头文件</Filter>
+    </None>
+    <None Include="SourceRigidEnvironment.inl">
+      <Filter>头文件</Filter>
+    </None>
+    <None Include="SourceRigidPhysics.inl">
+      <Filter>头文件</Filter>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="SourceClientCollisionProvider.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="SourceClientDebugProvider.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="SourceClientEffectsProvider.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="SourceClientSceneProvider.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="SourceClientShadowProvider.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="SourceClientStringTables.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="SourceClientToolsProvider.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="SourceEngineClientProvider.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="SourceMaterialRenderContext.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="SourceVGUIInput.inl">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="SourceVGUIPlatform.inl">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="SourceVGUIResources.inl">
+      <Filter>头文件</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="SourceGameUIHost.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="SourceGameUIProviders.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="SourceVGUIAudio.inl">
+      <Filter>头文件</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="SourceGameConsole.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClInclude Include="SourceGameConsole.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="SourceVideoSettings.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClInclude Include="SourceVideoSettings.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="SourceGraphicsPreferences.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClInclude Include="SourceGraphicsPreferences.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="SourceGraphicsBackendUI.inl">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="SourceGraphicsRestartNotice.inl">
+      <Filter>头文件</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="ContentSteamRoots.inl">
+      <Filter>头文件</Filter>
+    </None>
+    <None Include="SourceVehicleParameters.inl">
+      <Filter>头文件</Filter>
+    </None>
+    <None Include="SourceRigidVehicle.inl">
+      <Filter>头文件</Filter>
+    </None>
+    <None Include="SourceRigidContacts.inl">
+      <Filter>头文件</Filter>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="BlueSourceModelPacket.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+  </ItemGroup>
+</Project>

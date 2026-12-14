@@ -1,0 +1,174 @@
+{
+  "review_date": "2026-12-14",
+  "scope": "selected embedded SDK notices and bgfx asset groups; not exhaustive",
+  "source_notices": [
+    {
+      "component": "SDK Snappy",
+      "license_summary": "BSD-3-Clause",
+      "path": "source-sdk-2013-master/src/tier1/snappy.cpp",
+      "sha256": "049820ed9d85ff677e4bdf87411b560c4837e52c567b227f5eff0603d13123fe",
+      "tracked": true,
+      "declared_in_projects": []
+    },
+    {
+      "component": "SDK ToGL representative header",
+      "license_summary": "MIT-like TOGL CODE LICENSE; per-file scope",
+      "path": "source-sdk-2013-master/src/public/togl/rendermechanism.h",
+      "sha256": "4ec464c57e0c8ec22fac33d377bfe3ce02f819cbd0695eac0e13654f6217e94a",
+      "tracked": true,
+      "declared_in_projects": []
+    },
+    {
+      "component": "SDK zlib public header",
+      "license_summary": "Zlib; 1.2.5 header",
+      "path": "source-sdk-2013-master/src/public/zlib/zlib.h",
+      "sha256": "8d9049f1317cbb45e7da3a19752dd01e8c03561637b70afc0b2da9aabc5f12d5",
+      "tracked": true,
+      "declared_in_projects": []
+    },
+    {
+      "component": "SDK VMPI zlib header",
+      "license_summary": "Zlib; separate older copy",
+      "path": "source-sdk-2013-master/src/utils/vmpi/ZLib/zlib.h",
+      "sha256": "56ff7663df8470fddf2e64a4a57da1d4e17d041f0b895a53ae5fab0d492d7e0b",
+      "tracked": true,
+      "declared_in_projects": []
+    },
+    {
+      "component": "SDK XZip implementation",
+      "license_summary": "Info-ZIP and modification notices",
+      "path": "source-sdk-2013-master/src/public/XZip.cpp",
+      "sha256": "47183143a4a8178cd65f5955f9589b7912c149c099690a00c9e6e425047716c1",
+      "tracked": true,
+      "declared_in_projects": []
+    },
+    {
+      "component": "SDK SHA-1 implementation",
+      "license_summary": "public-domain origin; Valve wrapper notice retained",
+      "path": "source-sdk-2013-master/src/tier1/checksum_sha1.cpp",
+      "sha256": "eee65bbb562041bfbe1c4e02af998ac31ac5aea62771a01867d0ffe0854f1e44",
+      "tracked": true,
+      "declared_in_projects": []
+    },
+    {
+      "component": "SDK ICE implementation",
+      "license_summary": "public-domain origin per source header",
+      "path": "source-sdk-2013-master/src/mathlib/IceKey.cpp",
+      "sha256": "22870272504b2a7db72f4138401f68717c2b273d1b514a7e81e97d4581cf8e00",
+      "tracked": true,
+      "declared_in_projects": []
+    },
+    {
+      "component": "SDK qsort implementation",
+      "license_summary": "public-domain origin per source header",
+      "path": "source-sdk-2013-master/src/tier1/qsort_s.cpp",
+      "sha256": "e41cff5b2543adc722638933eb790091f609864628a4bf1690fde94389a9075b",
+      "tracked": true,
+      "declared_in_projects": []
+    },
+    {
+      "component": "SDK LZMA decoder wrapper",
+      "license_summary": "public-domain origin; Valve wrapper notice retained",
+      "path": "source-sdk-2013-master/src/tier1/lzmaDecoder.cpp",
+      "sha256": "b6069575a3033e530094c0837d046ae6d04b548f968cf64205a5a77cc530958a",
+      "tracked": true,
+      "declared_in_projects": []
+    },
+    {
+      "component": "SDK strptime portion",
+      "license_summary": "Apache-2.0 for the identified Google portion; other code separate",
+      "path": "source-sdk-2013-master/src/gcsdk/steamextra/rtime.cpp",
+      "sha256": "af2f0ad88950bc5076f1eac265fdc18d5ca0ae7cdf95bfd20ad236ffb7521a21",
+      "tracked": true,
+      "declared_in_projects": []
+    },
+    {
+      "component": "SDK NvTriStrip README",
+      "license_summary": "no complete grant located in this local component; not assumed unrestricted",
+      "path": "source-sdk-2013-master/src/utils/nvtristriplib/readme.txt",
+      "sha256": "a6a874819badebb6f3f70174afbf48935f7c0e454e15295adae298d2e0542b4f",
+      "tracked": true,
+      "declared_in_projects": []
+    },
+    {
+      "component": "bgfx progressive mesh example",
+      "license_summary": "MIT",
+      "path": "Blue Engine Core/bgfx/bgfx-master/examples/42-bunnylod/progmesh.c",
+      "sha256": "f8a30a0578b56c4fb29a67e0140294bb25c76596bfc9654c277410396a9dfc5f",
+      "tracked": true,
+      "declared_in_projects": []
+    }
+  ],
+  "assets": [
+    {
+      "group": "Stanford bunny derivatives",
+      "path": "Blue Engine Core/bgfx/bgfx-master/examples/runtime/meshes/bunny.bin",
+      "tracked": true,
+      "sha256": "ec10818480f585cedb5446ffe1a1bf3ef25830d614bd6a30d07e80ecb6c34729",
+      "bytes": 2588410
+    },
+    {
+      "group": "Stanford bunny derivatives",
+      "path": "Blue Engine Core/bgfx/bgfx-master/examples/runtime/meshes/bunny_decimated.bin",
+      "tracked": true,
+      "sha256": "60e99c39d1d05e417f2effff5270b7c57225e097f241043e769bcbee8816fd03",
+      "bytes": 99974
+    },
+    {
+      "group": "Stanford bunny derivatives",
+      "path": "Blue Engine Core/bgfx/bgfx-master/examples/runtime/meshes/bunny_patched.bin",
+      "tracked": true,
+      "sha256": "76fb58969bfeb3381d3f3133be252d776bc18553ef3e67bd1b1ae42967b64220",
+      "bytes": 975611
+    },
+    {
+      "group": "Light Transport Orb derivative",
+      "path": "Blue Engine Core/bgfx/bgfx-master/examples/runtime/meshes/orb.bin",
+      "tracked": true,
+      "sha256": "32dadfc6fcacf91cda40d80509b2d9dd4a108c0ac4ea0c9fedc5bf3bde9fafa9",
+      "bytes": 2818102
+    },
+    {
+      "group": "Normal map derivative",
+      "path": "Blue Engine Core/bgfx/bgfx-master/examples/assets/textures/normalmap.png",
+      "tracked": true,
+      "sha256": "e4a16cce21dbe3fec8a028f05b002521f39d5956e198a6c76bd945be2195dad0",
+      "bytes": 230773
+    },
+    {
+      "group": "Poly Haven aerial rocks derivatives",
+      "path": "Blue Engine Core/bgfx/bgfx-master/examples/assets/textures/aerial_rocks_04_diff_2k.jpg",
+      "tracked": true,
+      "sha256": "774f50923f9c05c5011654bffc0f85240082c4b566393961c326ccbcb87e26c0",
+      "bytes": 3001368
+    },
+    {
+      "group": "Poly Haven aerial rocks derivatives",
+      "path": "Blue Engine Core/bgfx/bgfx-master/examples/runtime/textures/aerial_rocks_04_diff_2k.ktx",
+      "tracked": true,
+      "sha256": "badfe8bb3446ae9d2aaedf0b31d9a8ac4d304c2454d9f27aebcb7cfae518d776",
+      "bytes": 5592544
+    },
+    {
+      "group": "Uffizi light probe derivatives",
+      "path": "Blue Engine Core/bgfx/bgfx-master/examples/assets/textures/uffizi-large.exr",
+      "tracked": true,
+      "sha256": "700f2c5d9897d53339eb0e9fccb8518930e6749edd4bdc0c7d80a800bb0a6aeb",
+      "bytes": 8085615
+    },
+    {
+      "group": "Uffizi light probe derivatives",
+      "path": "Blue Engine Core/bgfx/bgfx-master/examples/runtime/textures/uffizi.ktx",
+      "tracked": true,
+      "sha256": "f0a7e3a636632c199f1000165e5a316727c7f1958f0732bfc9d7b28f35f5e615",
+      "bytes": 12582980
+    },
+    {
+      "group": "Gutenberg excerpt",
+      "path": "Blue Engine Core/bgfx/bgfx-master/examples/runtime/text/sherlock_holmes_a_scandal_in_bohemia_arthur_conan_doyle.txt",
+      "tracked": true,
+      "sha256": "dd4ed700b353ec0c392b8e5274fa2785bb3f233024f9bd042ceeefb450716ef2",
+      "bytes": 46841
+    }
+  ]
+}

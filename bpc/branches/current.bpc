@@ -1,0 +1,7 @@
+{
+  "format": 1,
+  "id": "current",
+  "label": "Blue Engine 当前源码分支（不切换 Git）",
+  "workspace": "bpc/projects/workspace.bpc",
+  "targets": ["windows-nt6-amd64-vs2022"]
+}

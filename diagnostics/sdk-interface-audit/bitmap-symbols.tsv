@@ -1,0 +1,382 @@
+decorated	demangled
+??$CompressSTB@UBGRA8888_t@@@ImageLoader@@YAXPEAEW4ImageFormat@@PEBEHH@Z	void __cdecl ImageLoader::CompressSTB<struct BGRA8888_t>(unsigned char * __ptr64,enum ImageFormat,unsigned char const * __ptr64,int,int)
+??$CompressSTB@UBGRX8888_t@@@ImageLoader@@YAXPEAEW4ImageFormat@@PEBEHH@Z	void __cdecl ImageLoader::CompressSTB<struct BGRX8888_t>(unsigned char * __ptr64,enum ImageFormat,unsigned char const * __ptr64,int,int)
+??$CompressSTB@URGB888_t@@@ImageLoader@@YAXPEAEW4ImageFormat@@PEBEHH@Z	void __cdecl ImageLoader::CompressSTB<struct RGB888_t>(unsigned char * __ptr64,enum ImageFormat,unsigned char const * __ptr64,int,int)
+??$CompressSTB@URGBA8888_t@@@ImageLoader@@YAXPEAEW4ImageFormat@@PEBEHH@Z	void __cdecl ImageLoader::CompressSTB<struct RGBA8888_t>(unsigned char * __ptr64,enum ImageFormat,unsigned char const * __ptr64,int,int)
+??$GetType@D@CUtlBuffer@@IEAAXAEADPEBD@Z	protected: void __cdecl CUtlBuffer::GetType<char>(char & __ptr64,char const * __ptr64) __ptr64
+??$GetType@E@CUtlBuffer@@IEAAXAEAEPEBD@Z	protected: void __cdecl CUtlBuffer::GetType<unsigned char>(unsigned char & __ptr64,char const * __ptr64) __ptr64
+??$GetType@F@CUtlBuffer@@IEAAXAEAFPEBD@Z	protected: void __cdecl CUtlBuffer::GetType<short>(short & __ptr64,char const * __ptr64) __ptr64
+??$GetType@I@CUtlBuffer@@IEAAXAEAIPEBD@Z	protected: void __cdecl CUtlBuffer::GetType<unsigned int>(unsigned int & __ptr64,char const * __ptr64) __ptr64
+??$GetTypeBin@D@CUtlBuffer@@IEAAXAEAD@Z	protected: void __cdecl CUtlBuffer::GetTypeBin<char>(char & __ptr64) __ptr64
+??$GetTypeBin@E@CUtlBuffer@@IEAAXAEAE@Z	protected: void __cdecl CUtlBuffer::GetTypeBin<unsigned char>(unsigned char & __ptr64) __ptr64
+??$GetTypeBin@F@CUtlBuffer@@IEAAXAEAF@Z	protected: void __cdecl CUtlBuffer::GetTypeBin<short>(short & __ptr64) __ptr64
+??$GetTypeBin@I@CUtlBuffer@@IEAAXAEAI@Z	protected: void __cdecl CUtlBuffer::GetTypeBin<unsigned int>(unsigned int & __ptr64) __ptr64
+??$Max@H@@YAHAEBH0@Z	int __cdecl Max<int>(int const & __ptr64,int const & __ptr64)
+??$Min@I@@YAIAEBI0@Z	unsigned int __cdecl Min<unsigned int>(unsigned int const & __ptr64,unsigned int const & __ptr64)
+??$PutTypeBin@D@CUtlBuffer@@IEAAXD@Z	protected: void __cdecl CUtlBuffer::PutTypeBin<char>(char) __ptr64
+??$max@H@@YAAEBHAEBH0@Z	int const & __ptr64 __cdecl max<int>(int const & __ptr64,int const & __ptr64)
+??$max@M@@YAAEBMAEBM0@Z	float const & __ptr64 __cdecl max<float>(float const & __ptr64,float const & __ptr64)
+??$min@H@@YAAEBHAEBH0@Z	int const & __ptr64 __cdecl min<int>(int const & __ptr64,int const & __ptr64)
+??$min@M@@YAAEBMAEBM0@Z	float const & __ptr64 __cdecl min<float>(float const & __ptr64,float const & __ptr64)
+??0?$CUtlBlockMemory@UCacheOptimizedTriangle@@H@@QEAA@HH@Z	public: __cdecl CUtlBlockMemory<struct CacheOptimizedTriangle,int>::CUtlBlockMemory<struct CacheOptimizedTriangle,int>(int,int) __ptr64
+??0?$CUtlMemory@EH@@QEAA@HH@Z	public: __cdecl CUtlMemory<unsigned char,int>::CUtlMemory<unsigned char,int>(int,int) __ptr64
+??0?$CUtlMemory@HH@@QEAA@HH@Z	public: __cdecl CUtlMemory<int,int>::CUtlMemory<int,int>(int,int) __ptr64
+??0?$CUtlMemory@UCacheOptimizedKDNode@@H@@QEAA@HH@Z	public: __cdecl CUtlMemory<struct CacheOptimizedKDNode,int>::CUtlMemory<struct CacheOptimizedKDNode,int>(int,int) __ptr64
+??0?$CUtlMemory@ULightDesc_t@@H@@QEAA@HH@Z	public: __cdecl CUtlMemory<struct LightDesc_t,int>::CUtlMemory<struct LightDesc_t,int>(int,int) __ptr64
+??0?$CUtlMemory@VVector@@H@@QEAA@HH@Z	public: __cdecl CUtlMemory<class Vector,int>::CUtlMemory<class Vector,int>(int,int) __ptr64
+??0FloatBitMap_t@@QEAA@HH@Z	public: __cdecl FloatBitMap_t::FloatBitMap_t(int,int) __ptr64
+??0FloatBitMap_t@@QEAA@PEBD@Z	public: __cdecl FloatBitMap_t::FloatBitMap_t(char const * __ptr64) __ptr64
+??0FloatBitMap_t@@QEAA@PEBV0@@Z	public: __cdecl FloatBitMap_t::FloatBitMap_t(class FloatBitMap_t const * __ptr64) __ptr64
+??0FloatBitMap_t@@QEAA@XZ	public: __cdecl FloatBitMap_t::FloatBitMap_t(void) __ptr64
+??0FloatCubeMap_t@@QEAA@PEBD@Z	public: __cdecl FloatCubeMap_t::FloatCubeMap_t(char const * __ptr64) __ptr64
+??0FloatImagePyramid_t@@QEAA@AEBVFloatBitMap_t@@W4ImagePyramidMode_t@@@Z	public: __cdecl FloatImagePyramid_t::FloatImagePyramid_t(class FloatBitMap_t const & __ptr64,enum ImagePyramidMode_t) __ptr64
+??1?$CUtlBlockMemory@UCacheOptimizedTriangle@@H@@QEAA@XZ	public: __cdecl CUtlBlockMemory<struct CacheOptimizedTriangle,int>::~CUtlBlockMemory<struct CacheOptimizedTriangle,int>(void) __ptr64
+??1?$CUtlMemory@EH@@QEAA@XZ	public: __cdecl CUtlMemory<unsigned char,int>::~CUtlMemory<unsigned char,int>(void) __ptr64
+??1?$CUtlMemory@HH@@QEAA@XZ	public: __cdecl CUtlMemory<int,int>::~CUtlMemory<int,int>(void) __ptr64
+??1?$CUtlMemory@UCacheOptimizedKDNode@@H@@QEAA@XZ	public: __cdecl CUtlMemory<struct CacheOptimizedKDNode,int>::~CUtlMemory<struct CacheOptimizedKDNode,int>(void) __ptr64
+??1?$CUtlMemory@ULightDesc_t@@H@@QEAA@XZ	public: __cdecl CUtlMemory<struct LightDesc_t,int>::~CUtlMemory<struct LightDesc_t,int>(void) __ptr64
+??1?$CUtlMemory@VVector@@H@@QEAA@XZ	public: __cdecl CUtlMemory<class Vector,int>::~CUtlMemory<class Vector,int>(void) __ptr64
+??1?$CUtlVector@HV?$CUtlMemory@HH@@@@QEAA@XZ	public: __cdecl CUtlVector<int,class CUtlMemory<int,int> >::~CUtlVector<int,class CUtlMemory<int,int> >(void) __ptr64
+??1?$CUtlVector@UCacheOptimizedKDNode@@V?$CUtlMemory@UCacheOptimizedKDNode@@H@@@@QEAA@XZ	public: __cdecl CUtlVector<struct CacheOptimizedKDNode,class CUtlMemory<struct CacheOptimizedKDNode,int> >::~CUtlVector<struct CacheOptimizedKDNode,class CUtlMemory<struct CacheOptimizedKDNode,int> >(void) __ptr64
+??1?$CUtlVector@ULightDesc_t@@V?$CUtlMemory@ULightDesc_t@@H@@@@QEAA@XZ	public: __cdecl CUtlVector<struct LightDesc_t,class CUtlMemory<struct LightDesc_t,int> >::~CUtlVector<struct LightDesc_t,class CUtlMemory<struct LightDesc_t,int> >(void) __ptr64
+??1?$CUtlVector@VVector@@V?$CUtlMemory@VVector@@H@@@@QEAA@XZ	public: __cdecl CUtlVector<class Vector,class CUtlMemory<class Vector,int> >::~CUtlVector<class Vector,class CUtlMemory<class Vector,int> >(void) __ptr64
+??1FloatBitMap_t@@QEAA@XZ	public: __cdecl FloatBitMap_t::~FloatBitMap_t(void) __ptr64
+??1FloatImagePyramid_t@@QEAA@XZ	public: __cdecl FloatImagePyramid_t::~FloatImagePyramid_t(void) __ptr64
+??_C@_02DPKJAMEF@?$CFd@	`string'
+??_C@_02GGHJHNOB@A8@	`string'
+??_C@_02GIGKCMFJ@I8@	`string'
+??_C@_02GMHACPFF@?$CFu@	`string'
+??_C@_02GMLFBBN@wb@	`string'
+??_C@_02HAOIJKIC@?$CFc@	`string'
+??_C@_02HLJNLEKG@P8@	`string'
+??_C@_02JDPG@rb@	`string'
+??_C@_03HMFOOINA@r?$CLb@	`string'
+??_C@_04BKKPBAPE@UV88@	`string'
+??_C@_04DHPPFAPI@DXT1@	`string'
+??_C@_04FDJDJFPM@DXT5@	`string'
+??_C@_04FMJDCHK@DXT3@	`string'
+??_C@_04HCHBAFFB@IA88@	`string'
+??_C@_04LABKJLGD@?4pfm@	`string'
+??_C@_05OIKDKKFM@ATI2N@	`string'
+??_C@_05OKOFBEAF@ATI1N@	`string'
+??_C@_06KDJFLKOF@RGB565@	`string'
+??_C@_06KEKLLBKJ@BGR565@	`string'
+??_C@_06OJPBDKDD@BGR888@	`string'
+??_C@_06OOMPDBHP@RGB888@	`string'
+??_C@_07BONOLAGC@NV_INTZ@	`string'
+??_C@_07CFELPLPD@NV_NULL@	`string'
+??_C@_07FDMLLIPO@NV_RAWZ@	`string'
+??_C@_07NFANNNEC@UNKNOWN@	`string'
+??_C@_08CDKNABKJ@BGRA8888@	`string'
+??_C@_08CFNBPEH@?$CFsft?4pfm@	`string'
+??_C@_08DHIPCPJD@?$CFsdn?4pfm@	`string'
+??_C@_08EJCILBK@?$CFsbk?4pfm@	`string'
+??_C@_08EKNCCLJN@NV_DST16@	`string'
+??_C@_08HHEFCPK@BGRX8888@	`string'
+??_C@_08HKKCPHEG@NV_DST24@	`string'
+??_C@_08JBMMKHJK@?$CFsrt?4pfm@	`string'
+??_C@_08JCEOFHI@BGRA4444@	`string'
+??_C@_08JNAJMDOE@ARGB8888@	`string'
+??_C@_08KPDDCJI@UVWQ8888@	`string'
+??_C@_08MPPKNLAC@?$CFsup?4pfm@	`string'
+??_C@_08NEJEGGIM@BGRX5551@	`string'
+??_C@_08OCGEPAFE@ABGR8888@	`string'
+??_C@_08OIDDODJJ@?$CFslf?4pfm@	`string'
+??_C@_08OILDNPBG@RGBA8888@	`string'
+??_C@_08PAENDFNP@BGRA5551@	`string'
+??_C@_09JCCMAMGI@ATI_DST24@	`string'
+??_C@_09KCFMNALD@ATI_DST16@	`string'
+??_C@_0BA@DHLPFCJB@submrg?$CFdx?$CFd?4tga@	`string'
+??_C@_0BB@BFEFPFPF@DXT1_ONEBITALPHA@	`string'
+??_C@_0BB@CGHJGJNI@Computing?5output@	`string'
+??_C@_0BB@KOAHCJKC@Creating?5kd?9tree@	`string'
+??_C@_0BC@EJLIBMHN@IMAGE_FORMAT_R32F@	`string'
+??_C@_0BC@GLHJGMNI@RGB888_BLUESCREEN@	`string'
+??_C@_0BC@KDPNAOFO@BGR888_BLUESCREEN@	`string'
+??_C@_0BC@PHCFOKHI@error?5loading?5?$CFs?6@	`string'
+??_C@_0BE@BDBHOMFJ@PF?6?$CFd?5?$CFd?6?91?4000000?6@	`string'
+??_C@_0BG@EPLNNPIA@IMAGE_FORMAT_UVLX8888@	`string'
+??_C@_0BI@DLPOBHB@Unable?5to?5read?5file?5?$CFs?6@	`string'
+??_C@_0BI@FLDBGJMJ@IMAGE_FORMAT_RGB323232F@	`string'
+??_C@_0BL@CFPPEOD@CUtlBlockMemory?5overflow?$CB?6@	`string'
+??_C@_0BL@OLOJPJLN@IMAGE_FORMAT_RGBA32323232F@	`string'
+??_C@_0BM@BHDKPFCF@Performing?5bilateral?5filter@	`string'
+??_C@_0BN@DPFAAAIA@Unsupported?5PSD?5color?5mode?$CB?6@	`string'
+??_C@_0CA@PJDPFAAP@TGA?5doesn?8t?5match?5source?5data?4?6@	`string'
+??_C@_0M@GBIHDAAE@?$CFs_?$CF02d?4tga@	`string'
+??_C@_0N@DBJIJIKJ@sub?$CFdx?$CFd?4tga@	`string'
+??_C@_0N@GBJBEFCM@RGBA16161616@	`string'
+??_C@_0N@NBOBIFBH@DXT5_RUNTIME@	`string'
+??_C@_0N@NIAKCFGN@DXT1_RUNTIME@	`string'
+??_C@_0O@JEJKBFCF@RGBA16161616F@	`string'
+??_H@YAXPEAX_K1P6APEAX0@Z@Z	void __cdecl `vector constructor iterator'(void * __ptr64,unsigned __int64,unsigned __int64,void * __ptr64 (__cdecl*)(void * __ptr64))
+??_I@YAXPEAX_K1P6AX0@Z@Z	void __cdecl `vector destructor iterator'(void * __ptr64,unsigned __int64,unsigned __int64,void (__cdecl*)(void * __ptr64))
+?AdjustAlphaChannel@?$CKernelWrapper@$01$00@ImageLoader@@SAXAEBUKernelInfo_t@2@AEBUResampleInfo_t@2@HHHPEAM@Z	public: static void __cdecl ImageLoader::CKernelWrapper<2,1>::AdjustAlphaChannel(struct ImageLoader::KernelInfo_t const & __ptr64,struct ImageLoader::ResampleInfo_t const & __ptr64,int,int,int,float * __ptr64)
+?AdjustAlphaChannel@?$CKernelWrapper@$01$0A@@ImageLoader@@SAXAEBUKernelInfo_t@2@AEBUResampleInfo_t@2@HHHPEAM@Z	public: static void __cdecl ImageLoader::CKernelWrapper<2,0>::AdjustAlphaChannel(struct ImageLoader::KernelInfo_t const & __ptr64,struct ImageLoader::ResampleInfo_t const & __ptr64,int,int,int,float * __ptr64)
+?AllocateRGB@FloatBitMap_t@@QEAAXHH@Z	public: void __cdecl FloatBitMap_t::AllocateRGB(int,int) __ptr64
+?ApplyKernel@?$CKernelWrapper@$00$00@ImageLoader@@SAXAEBUKernelInfo_t@2@AEBUResampleInfo_t@2@HHHPEAM2@Z	public: static void __cdecl ImageLoader::CKernelWrapper<1,1>::ApplyKernel(struct ImageLoader::KernelInfo_t const & __ptr64,struct ImageLoader::ResampleInfo_t const & __ptr64,int,int,int,float * __ptr64,float * __ptr64)
+?ApplyKernel@?$CKernelWrapper@$00$0A@@ImageLoader@@SAXAEBUKernelInfo_t@2@AEBUResampleInfo_t@2@HHHPEAM2@Z	public: static void __cdecl ImageLoader::CKernelWrapper<1,0>::ApplyKernel(struct ImageLoader::KernelInfo_t const & __ptr64,struct ImageLoader::ResampleInfo_t const & __ptr64,int,int,int,float * __ptr64,float * __ptr64)
+?ApplyKernel@?$CKernelWrapper@$01$00@ImageLoader@@SAXAEBUKernelInfo_t@2@AEBUResampleInfo_t@2@HHHPEAM2@Z	public: static void __cdecl ImageLoader::CKernelWrapper<2,1>::ApplyKernel(struct ImageLoader::KernelInfo_t const & __ptr64,struct ImageLoader::ResampleInfo_t const & __ptr64,int,int,int,float * __ptr64,float * __ptr64)
+?ApplyKernel@?$CKernelWrapper@$01$0A@@ImageLoader@@SAXAEBUKernelInfo_t@2@AEBUResampleInfo_t@2@HHHPEAM2@Z	public: static void __cdecl ImageLoader::CKernelWrapper<2,0>::ApplyKernel(struct ImageLoader::KernelInfo_t const & __ptr64,struct ImageLoader::ResampleInfo_t const & __ptr64,int,int,int,float * __ptr64,float * __ptr64)
+?ApplyKernel@?$CKernelWrapper@$0A@$00@ImageLoader@@SAXAEBUKernelInfo_t@2@AEBUResampleInfo_t@2@HHHPEAM2@Z	public: static void __cdecl ImageLoader::CKernelWrapper<0,1>::ApplyKernel(struct ImageLoader::KernelInfo_t const & __ptr64,struct ImageLoader::ResampleInfo_t const & __ptr64,int,int,int,float * __ptr64,float * __ptr64)
+?ApplyKernel@?$CKernelWrapper@$0A@$0A@@ImageLoader@@SAXAEBUKernelInfo_t@2@AEBUResampleInfo_t@2@HHHPEAM2@Z	public: static void __cdecl ImageLoader::CKernelWrapper<0,0>::ApplyKernel(struct ImageLoader::KernelInfo_t const & __ptr64,struct ImageLoader::ResampleInfo_t const & __ptr64,int,int,int,float * __ptr64,float * __ptr64)
+?AverageColor@FloatBitMap_t@@QEAA?AVVector@@XZ	public: class Vector __cdecl FloatBitMap_t::AverageColor(void) __ptr64
+?BrightestColor@FloatBitMap_t@@QEAAMXZ	public: float __cdecl FloatBitMap_t::BrightestColor(void) __ptr64
+?ByteSwapImageData@ImageLoader@@YAXPEAEHW4ImageFormat@@HH@Z	void __cdecl ImageLoader::ByteSwapImageData(unsigned char * __ptr64,int,enum ImageFormat,int,int)
+?ChangeSize@?$CUtlBlockMemory@UCacheOptimizedTriangle@@H@@IEAAXH@Z	protected: void __cdecl CUtlBlockMemory<struct CacheOptimizedTriangle,int>::ChangeSize(int) __ptr64
+?Clear@Bitmap_t@@QEAAXXZ	public: void __cdecl Bitmap_t::Clear(void) __ptr64
+?Clear@FloatBitMap_t@@QEAAXMMMM@Z	public: void __cdecl FloatBitMap_t::Clear(float,float,float,float) __ptr64
+?CompressTo8Bits@FloatBitMap_t@@QEAAXM@Z	public: void __cdecl FloatBitMap_t::CompressTo8Bits(float) __ptr64
+?ComputeBumpmapFromHeightInAlphaChannel@FloatBitMap_t@@QEBAPEAV1@M@Z	public: class FloatBitMap_t * __ptr64 __cdecl FloatBitMap_t::ComputeBumpmapFromHeightInAlphaChannel(float)const __ptr64
+?ComputeSelfShadowedBumpmapFromHeightInAlphaChannel@FloatBitMap_t@@QEBAPEAV1@MHI@Z	public: class FloatBitMap_t * __ptr64 __cdecl FloatBitMap_t::ComputeSelfShadowedBumpmapFromHeightInAlphaChannel(float,int,unsigned int)const __ptr64
+?ComputeVertexPositionsAndNormals@FloatBitMap_t@@QEBAXMPEAPEAVVector@@0@Z	public: void __cdecl FloatBitMap_t::ComputeVertexPositionsAndNormals(float,class Vector * __ptr64 * __ptr64,class Vector * __ptr64 * __ptr64)const __ptr64
+?ConstructGammaTable@ImageLoader@@YAXPEAEMM@Z	void __cdecl ImageLoader::ConstructGammaTable(unsigned char * __ptr64,float,float)
+?ConvertIA88ImageToNormalMapRGBA8888@ImageLoader@@YAXPEBEHHPEAEM@Z	void __cdecl ImageLoader::ConvertIA88ImageToNormalMapRGBA8888(unsigned char const * __ptr64,int,int,unsigned char * __ptr64,float)
+?ConvertImageFormat@ImageLoader@@YA_NPEBEW4ImageFormat@@PEAE1HHHH@Z	bool __cdecl ImageLoader::ConvertImageFormat(unsigned char const * __ptr64,enum ImageFormat,unsigned char * __ptr64,enum ImageFormat,int,int,int,int)
+?ConvertImageFormat_RGB323232F_To_BGRA8888@ImageLoader@@YAXPEAMPEAEHH@Z	void __cdecl ImageLoader::ConvertImageFormat_RGB323232F_To_BGRA8888(float * __ptr64,unsigned char * __ptr64,int,int)
+?ConvertImageFormat_RGB323232F_To_RGBA16161616@ImageLoader@@YAXPEAMPEAGHH@Z	void __cdecl ImageLoader::ConvertImageFormat_RGB323232F_To_RGBA16161616(float * __ptr64,unsigned short * __ptr64,int,int)
+?ConvertImageFormat_RGB323232F_To_RGBA16161616F@ImageLoader@@YAXPEAMPEAVfloat16@@HH@Z	void __cdecl ImageLoader::ConvertImageFormat_RGB323232F_To_RGBA16161616F(float * __ptr64,class float16 * __ptr64,int,int)
+?ConvertImageFormat_RGB323232F_To_RGBA8888@ImageLoader@@YAXPEAMPEAEHH@Z	void __cdecl ImageLoader::ConvertImageFormat_RGB323232F_To_RGBA8888(float * __ptr64,unsigned char * __ptr64,int,int)
+?ConvertImageFormat_RGBA16161616F_To_RGB323232F@ImageLoader@@YAXPEAVfloat16@@PEAMHH@Z	void __cdecl ImageLoader::ConvertImageFormat_RGBA16161616F_To_RGB323232F(class float16 * __ptr64,float * __ptr64,int,int)
+?ConvertImageFormat_RGBA16161616F_To_RGBA16161616@ImageLoader@@YAXPEAVfloat16@@PEAGHH@Z	void __cdecl ImageLoader::ConvertImageFormat_RGBA16161616F_To_RGBA16161616(class float16 * __ptr64,unsigned short * __ptr64,int,int)
+?ConvertImageFormat_RGBA16161616F_To_RGBA323232F@ImageLoader@@YAXPEAVfloat16@@PEAMHH_K@Z	void __cdecl ImageLoader::ConvertImageFormat_RGBA16161616F_To_RGBA323232F(class float16 * __ptr64,float * __ptr64,int,int,unsigned __int64)
+?ConvertImageFormat_RGBA16161616_To_RGB323232F@ImageLoader@@YAXPEAGPEAMHH@Z	void __cdecl ImageLoader::ConvertImageFormat_RGBA16161616_To_RGB323232F(unsigned short * __ptr64,float * __ptr64,int,int)
+?ConvertImageFormat_RGBA16161616_To_RGBA16161616F@ImageLoader@@YAXPEAGPEAMHH@Z	void __cdecl ImageLoader::ConvertImageFormat_RGBA16161616_To_RGBA16161616F(unsigned short * __ptr64,float * __ptr64,int,int)
+?ConvertNormalMapRGBA8888ToDUDVMapUV88@ImageLoader@@YAXPEBEHHPEAE@Z	void __cdecl ImageLoader::ConvertNormalMapRGBA8888ToDUDVMapUV88(unsigned char const * __ptr64,int,int,unsigned char * __ptr64)
+?ConvertNormalMapRGBA8888ToDUDVMapUVLX8888@ImageLoader@@YAXPEBEHHPEAE@Z	void __cdecl ImageLoader::ConvertNormalMapRGBA8888ToDUDVMapUVLX8888(unsigned char const * __ptr64,int,int,unsigned char * __ptr64)
+?ConvertNormalMapRGBA8888ToDUDVMapUVWQ8888@ImageLoader@@YAXPEBEHHPEAE@Z	void __cdecl ImageLoader::ConvertNormalMapRGBA8888ToDUDVMapUVWQ8888(unsigned char const * __ptr64,int,int,unsigned char * __ptr64)
+?ConvertToATIxN@ImageLoader@@YA_NPEBEW4ImageFormat@@PEAE1HHHH@Z	bool __cdecl ImageLoader::ConvertToATIxN(unsigned char const * __ptr64,enum ImageFormat,unsigned char * __ptr64,enum ImageFormat,int,int,int,int)
+?ConvertToDXT@ImageLoader@@YA_NPEBEW4ImageFormat@@PEAE1HHHH@Z	bool __cdecl ImageLoader::ConvertToDXT(unsigned char const * __ptr64,enum ImageFormat,unsigned char * __ptr64,enum ImageFormat,int,int,int,int)
+?ConvertToDXTLegacy@ImageLoader@@YA_NPEBEW4ImageFormat@@PEAE1HHHH@Z	bool __cdecl ImageLoader::ConvertToDXTLegacy(unsigned char const * __ptr64,enum ImageFormat,unsigned char * __ptr64,enum ImageFormat,int,int,int,int)
+?ConvertToDXTRuntime@ImageLoader@@YA_NPEBEW4ImageFormat@@PEAE1HHHH@Z	bool __cdecl ImageLoader::ConvertToDXTRuntime(unsigned char const * __ptr64,enum ImageFormat,unsigned char * __ptr64,enum ImageFormat,int,int,int,int)
+?Crop@Bitmap_t@@QEAAXHHHHPEBU1@@Z	public: void __cdecl Bitmap_t::Crop(int,int,int,int,struct Bitmap_t const * __ptr64) __ptr64
+?D3DFormatToImageFormat@ImageLoader@@YA?AW4ImageFormat@@W4_D3DFORMAT@@@Z	enum ImageFormat __cdecl ImageLoader::D3DFormatToImageFormat(enum _D3DFORMAT)
+?DecodeBlockAlpha2@@YAXPEAUS3TCBlockAlpha2@@QEAUCOLOR@@@Z	void __cdecl DecodeBlockAlpha2(struct S3TCBlockAlpha2 * __ptr64,struct COLOR * __ptr64 const)
+?DecodeBlockAlpha3@@YAXPEAUS3TCBlockAlpha3@@QEAUCOLOR@@@Z	void __cdecl DecodeBlockAlpha3(struct S3TCBlockAlpha3 * __ptr64,struct COLOR * __ptr64 const)
+?DecodeBlockAlpha4@@YAXPEAUS3TCBlockAlpha4@@QEAUCOLOR@@@Z	void __cdecl DecodeBlockAlpha4(struct S3TCBlockAlpha4 * __ptr64,struct COLOR * __ptr64 const)
+?DecodeBlockRGB@@YAXPEAUS3TCBlockRGB@@QEAUCOLOR@@@Z	void __cdecl DecodeBlockRGB(struct S3TCBlockRGB * __ptr64,struct COLOR * __ptr64 const)
+?EncodeBlockAlpha2@@YAXQEAUCOLOR@@PEAUS3TCBlockAlpha2@@@Z	void __cdecl EncodeBlockAlpha2(struct COLOR * __ptr64 const,struct S3TCBlockAlpha2 * __ptr64)
+?EncodeBlockAlpha3@@YAXQEAUCOLOR@@PEAUS3TCBlockAlpha3@@@Z	void __cdecl EncodeBlockAlpha3(struct COLOR * __ptr64 const,struct S3TCBlockAlpha3 * __ptr64)
+?EncodeBlockAlpha4@@YAXQEAUCOLOR@@PEAUS3TCBlockAlpha4@@@Z	void __cdecl EncodeBlockAlpha4(struct COLOR * __ptr64 const,struct S3TCBlockAlpha4 * __ptr64)
+?EncodeBlockRGB@@YAXQEAUCOLOR@@PEAUS3TCBlockRGB@@@Z	void __cdecl EncodeBlockRGB(struct COLOR * __ptr64 const,struct S3TCBlockRGB * __ptr64)
+?EncodeBlockRGBColorKey@@YAXQEAUCOLOR@@PEAUS3TCBlockRGB@@U1@2@Z	void __cdecl EncodeBlockRGBColorKey(struct COLOR * __ptr64 const,struct S3TCBlockRGB * __ptr64,struct COLOR,struct COLOR)
+?FaceNormal@FloatCubeMap_t@@QEAA?AVVector@@H@Z	public: class Vector __cdecl FloatCubeMap_t::FaceNormal(int) __ptr64
+?FindElement@PSDImageResources@@QEBA?AUResElement@1@W4Resource@1@@Z	public: struct PSDImageResources::ResElement __cdecl PSDImageResources::FindElement(enum PSDImageResources::Resource)const __ptr64
+?FindElement@PSDResFileInfo@@QEBA?AUResFileInfoElement@1@W4ResFileInfo@1@@Z	public: struct PSDResFileInfo::ResFileInfoElement __cdecl PSDResFileInfo::FindElement(enum PSDResFileInfo::ResFileInfo)const __ptr64
+?FlipImageHorizontally@ImageLoader@@YA_NPEAX0HHW4ImageFormat@@H@Z	bool __cdecl ImageLoader::FlipImageHorizontally(void * __ptr64,void * __ptr64,int,int,enum ImageFormat,int)
+?FlipImageVertically@ImageLoader@@YA_NPEAX0HHW4ImageFormat@@H@Z	bool __cdecl ImageLoader::FlipImageVertically(void * __ptr64,void * __ptr64,int,int,enum ImageFormat,int)
+?GammaCorrectRGBA8888@ImageLoader@@YAXPEAE0HHH0@Z	void __cdecl ImageLoader::GammaCorrectRGBA8888(unsigned char * __ptr64,unsigned char * __ptr64,int,int,int,unsigned char * __ptr64)
+?GammaCorrectRGBA8888@ImageLoader@@YAXPEAE0HHHMM@Z	void __cdecl ImageLoader::GammaCorrectRGBA8888(unsigned char * __ptr64,unsigned char * __ptr64,int,int,int,float,float)
+?GenerateMipmapLevels@ImageLoader@@YAXPEAE0HHHW4ImageFormat@@MMH@Z	void __cdecl ImageLoader::GenerateMipmapLevels(unsigned char * __ptr64,unsigned char * __ptr64,int,int,int,enum ImageFormat,float,float,int)
+?GenerateMipmapLevelsLQ@ImageLoader@@YAXPEAE0HHW4ImageFormat@@H@Z	void __cdecl ImageLoader::GenerateMipmapLevelsLQ(unsigned char * __ptr64,unsigned char * __ptr64,int,int,enum ImageFormat,int)
+?GetAlphaBounds@FloatBitMap_t@@QEAAXAEAH000@Z	public: void __cdecl FloatBitMap_t::GetAlphaBounds(int & __ptr64,int & __ptr64,int & __ptr64,int & __ptr64) __ptr64
+?GetColor@Bitmap_t@@QEBA?AVColor@@HH@Z	public: class Color __cdecl Bitmap_t::GetColor(int,int)const __ptr64
+?GetInfo@TGALoader@@YA_NAEAVCUtlBuffer@@PEAH1PEAW4ImageFormat@@PEAM@Z	bool __cdecl TGALoader::GetInfo(class CUtlBuffer & __ptr64,int * __ptr64,int * __ptr64,enum ImageFormat * __ptr64,float * __ptr64)
+?GetInfo@TGALoader@@YA_NPEBDPEAH1PEAW4ImageFormat@@PEAM@Z	bool __cdecl TGALoader::GetInfo(char const * __ptr64,int * __ptr64,int * __ptr64,enum ImageFormat * __ptr64,float * __ptr64)
+?GetMemRequired@ImageLoader@@YAHHHHW4ImageFormat@@_N@Z	int __cdecl ImageLoader::GetMemRequired(int,int,int,enum ImageFormat,bool)
+?GetMipMapLevelByteOffset@ImageLoader@@YAHHHW4ImageFormat@@H@Z	int __cdecl ImageLoader::GetMipMapLevelByteOffset(int,int,enum ImageFormat,int)
+?GetMipMapLevelDimensions@ImageLoader@@YAXPEAH0H@Z	void __cdecl ImageLoader::GetMipMapLevelDimensions(int * __ptr64,int * __ptr64,int)
+?GetNumMipMapLevels@ImageLoader@@YAHHHH@Z	int __cdecl ImageLoader::GetNumMipMapLevels(int,int,int)
+?GetUnsignedChar@CUtlBuffer@@QEAAEXZ	public: unsigned char __cdecl CUtlBuffer::GetUnsignedChar(void) __ptr64
+?GetUnsignedInt@CUtlBuffer@@QEAAIXZ	public: unsigned int __cdecl CUtlBuffer::GetUnsignedInt(void) __ptr64
+?Grow@?$CUtlBlockMemory@UCacheOptimizedTriangle@@H@@QEAAXH@Z	public: void __cdecl CUtlBlockMemory<struct CacheOptimizedTriangle,int>::Grow(int) __ptr64
+?ImageFormatInfo@ImageLoader@@YAAEBUImageFormatInfo_t@@W4ImageFormat@@@Z	struct ImageFormatInfo_t const & __ptr64 __cdecl ImageLoader::ImageFormatInfo(enum ImageFormat)
+?ImageFormatToD3DFormat@ImageLoader@@YA?AW4_D3DFORMAT@@W4ImageFormat@@@Z	enum _D3DFORMAT __cdecl ImageLoader::ImageFormatToD3DFormat(enum ImageFormat)
+?Init@?$CUtlBlockMemory@UCacheOptimizedTriangle@@H@@QEAAXHH@Z	public: void __cdecl CUtlBlockMemory<struct CacheOptimizedTriangle,int>::Init(int,int) __ptr64
+?Init@Bitmap_t@@QEAAXHHW4ImageFormat@@H@Z	public: void __cdecl Bitmap_t::Init(int,int,enum ImageFormat,int) __ptr64
+?InitializeWithRandomPixelsFromAnotherFloatBM@FloatBitMap_t@@QEAAXAEBV1@@Z	public: void __cdecl FloatBitMap_t::InitializeWithRandomPixelsFromAnotherFloatBM(class FloatBitMap_t const & __ptr64) __ptr64
+?InterpolatedPixel@FloatBitMap_t@@QEBAMMMH@Z	public: float __cdecl FloatBitMap_t::InterpolatedPixel(float,float,int)const __ptr64
+?IsExternallyAllocated@?$CUtlMemory@EH@@QEBA_NXZ	public: bool __cdecl CUtlMemory<unsigned char,int>::IsExternallyAllocated(void)const __ptr64
+?IsExternallyAllocated@?$CUtlMemory@HH@@QEBA_NXZ	public: bool __cdecl CUtlMemory<int,int>::IsExternallyAllocated(void)const __ptr64
+?IsExternallyAllocated@?$CUtlMemory@UCacheOptimizedKDNode@@H@@QEBA_NXZ	public: bool __cdecl CUtlMemory<struct CacheOptimizedKDNode,int>::IsExternallyAllocated(void)const __ptr64
+?IsExternallyAllocated@?$CUtlMemory@ULightDesc_t@@H@@QEBA_NXZ	public: bool __cdecl CUtlMemory<struct LightDesc_t,int>::IsExternallyAllocated(void)const __ptr64
+?IsExternallyAllocated@?$CUtlMemory@VVector@@H@@QEBA_NXZ	public: bool __cdecl CUtlMemory<class Vector,int>::IsExternallyAllocated(void)const __ptr64
+?IsFormatValidForConversion@ImageLoader@@YA_NW4ImageFormat@@@Z	bool __cdecl ImageLoader::IsFormatValidForConversion(enum ImageFormat)
+?IsPSDFile@@YA_NAEAVCUtlBuffer@@@Z	bool __cdecl IsPSDFile(class CUtlBuffer & __ptr64)
+?IsPSDFile@@YA_NPEBD0@Z	bool __cdecl IsPSDFile(char const * __ptr64,char const * __ptr64)
+?IsValid@Bitmap_t@@QEBA_NXZ	public: bool __cdecl Bitmap_t::IsValid(void)const __ptr64
+?Load@TGALoader@@YA_NPEAEAEAVCUtlBuffer@@HHW4ImageFormat@@M_N@Z	bool __cdecl TGALoader::Load(unsigned char * __ptr64,class CUtlBuffer & __ptr64,int,int,enum ImageFormat,float,bool)
+?Load@TGALoader@@YA_NPEAEPEBDHHW4ImageFormat@@M_N@Z	bool __cdecl TGALoader::Load(unsigned char * __ptr64,char const * __ptr64,int,int,enum ImageFormat,float,bool)
+?LoadFromPFM@FloatBitMap_t@@QEAA_NPEBD@Z	public: bool __cdecl FloatBitMap_t::LoadFromPFM(char const * __ptr64) __ptr64
+?LoadRGBA8888@TGALoader@@YA_NAEAVCUtlBuffer@@AEAV?$CUtlMemory@EH@@AEAH2@Z	bool __cdecl TGALoader::LoadRGBA8888(class CUtlBuffer & __ptr64,class CUtlMemory<unsigned char,int> & __ptr64,int & __ptr64,int & __ptr64)
+?LoadRGBA8888@TGALoader@@YA_NPEBDAEAV?$CUtlMemory@EH@@AEAH2@Z	bool __cdecl TGALoader::LoadRGBA8888(char const * __ptr64,class CUtlMemory<unsigned char,int> & __ptr64,int & __ptr64,int & __ptr64)
+?Logize@FloatBitMap_t@@QEAAXXZ	public: void __cdecl FloatBitMap_t::Logize(void) __ptr64
+?MYallocimage@@YAXPEAUimgdes@@KKK@Z	void __cdecl MYallocimage(struct imgdes * __ptr64,unsigned long,unsigned long,unsigned long)
+?MakeLogicalCopyOf@Bitmap_t@@QEAAXAEAU1@_N@Z	public: void __cdecl Bitmap_t::MakeLogicalCopyOf(struct Bitmap_t & __ptr64,bool) __ptr64
+?MakeTileable@FloatBitMap_t@@QEAAXXZ	public: void __cdecl FloatBitMap_t::MakeTileable(void) __ptr64
+?MaybeSetScaleVaue@@YAXAEBVFloatBitMap_t@@AEAV1@HHMM@Z	void __cdecl MaybeSetScaleVaue(class FloatBitMap_t const & __ptr64,class FloatBitMap_t & __ptr64,int,int,float,float)
+?NoMipMap@@3HA	int NoMipMap
+?NormalizeNormalMapRGBA8888@ImageLoader@@YAXPEAEH@Z	void __cdecl ImageLoader::NormalizeNormalMapRGBA8888(unsigned char * __ptr64,int)
+?OutputRowA8@TGALoader@@YAXAEAVCUtlBuffer@@AEBUTGAHeader_t@1@PEAE@Z	void __cdecl TGALoader::OutputRowA8(class CUtlBuffer & __ptr64,struct TGALoader::TGAHeader_t const & __ptr64,unsigned char * __ptr64)
+?OutputRowABGR8888@TGALoader@@YAXAEAVCUtlBuffer@@AEBUTGAHeader_t@1@PEAE@Z	void __cdecl TGALoader::OutputRowABGR8888(class CUtlBuffer & __ptr64,struct TGALoader::TGAHeader_t const & __ptr64,unsigned char * __ptr64)
+?OutputRowARGB8888@TGALoader@@YAXAEAVCUtlBuffer@@AEBUTGAHeader_t@1@PEAE@Z	void __cdecl TGALoader::OutputRowARGB8888(class CUtlBuffer & __ptr64,struct TGALoader::TGAHeader_t const & __ptr64,unsigned char * __ptr64)
+?OutputRowBGR565@TGALoader@@YAXAEAVCUtlBuffer@@AEBUTGAHeader_t@1@PEAE@Z	void __cdecl TGALoader::OutputRowBGR565(class CUtlBuffer & __ptr64,struct TGALoader::TGAHeader_t const & __ptr64,unsigned char * __ptr64)
+?OutputRowBGR888@TGALoader@@YAXAEAVCUtlBuffer@@AEBUTGAHeader_t@1@PEAE@Z	void __cdecl TGALoader::OutputRowBGR888(class CUtlBuffer & __ptr64,struct TGALoader::TGAHeader_t const & __ptr64,unsigned char * __ptr64)
+?OutputRowBGR888BlueScreen@TGALoader@@YAXAEAVCUtlBuffer@@AEBUTGAHeader_t@1@PEAE@Z	void __cdecl TGALoader::OutputRowBGR888BlueScreen(class CUtlBuffer & __ptr64,struct TGALoader::TGAHeader_t const & __ptr64,unsigned char * __ptr64)
+?OutputRowBGRA8888@TGALoader@@YAXAEAVCUtlBuffer@@AEBUTGAHeader_t@1@PEAE@Z	void __cdecl TGALoader::OutputRowBGRA8888(class CUtlBuffer & __ptr64,struct TGALoader::TGAHeader_t const & __ptr64,unsigned char * __ptr64)
+?OutputRowBGRX5551@TGALoader@@YAXAEAVCUtlBuffer@@AEBUTGAHeader_t@1@PEAE@Z	void __cdecl TGALoader::OutputRowBGRX5551(class CUtlBuffer & __ptr64,struct TGALoader::TGAHeader_t const & __ptr64,unsigned char * __ptr64)
+?OutputRowBGRX8888@TGALoader@@YAXAEAVCUtlBuffer@@AEBUTGAHeader_t@1@PEAE@Z	void __cdecl TGALoader::OutputRowBGRX8888(class CUtlBuffer & __ptr64,struct TGALoader::TGAHeader_t const & __ptr64,unsigned char * __ptr64)
+?OutputRowI8@TGALoader@@YAXAEAVCUtlBuffer@@AEBUTGAHeader_t@1@PEAE@Z	void __cdecl TGALoader::OutputRowI8(class CUtlBuffer & __ptr64,struct TGALoader::TGAHeader_t const & __ptr64,unsigned char * __ptr64)
+?OutputRowIA88@TGALoader@@YAXAEAVCUtlBuffer@@AEBUTGAHeader_t@1@PEAE@Z	void __cdecl TGALoader::OutputRowIA88(class CUtlBuffer & __ptr64,struct TGALoader::TGAHeader_t const & __ptr64,unsigned char * __ptr64)
+?OutputRowRGB565@TGALoader@@YAXAEAVCUtlBuffer@@AEBUTGAHeader_t@1@PEAE@Z	void __cdecl TGALoader::OutputRowRGB565(class CUtlBuffer & __ptr64,struct TGALoader::TGAHeader_t const & __ptr64,unsigned char * __ptr64)
+?OutputRowRGB888@TGALoader@@YAXAEAVCUtlBuffer@@AEBUTGAHeader_t@1@PEAE@Z	void __cdecl TGALoader::OutputRowRGB888(class CUtlBuffer & __ptr64,struct TGALoader::TGAHeader_t const & __ptr64,unsigned char * __ptr64)
+?OutputRowRGB888BlueScreen@TGALoader@@YAXAEAVCUtlBuffer@@AEBUTGAHeader_t@1@PEAE@Z	void __cdecl TGALoader::OutputRowRGB888BlueScreen(class CUtlBuffer & __ptr64,struct TGALoader::TGAHeader_t const & __ptr64,unsigned char * __ptr64)
+?OutputRowRGBA8888@TGALoader@@YAXAEAVCUtlBuffer@@AEBUTGAHeader_t@1@PEAE@Z	void __cdecl TGALoader::OutputRowRGBA8888(class CUtlBuffer & __ptr64,struct TGALoader::TGAHeader_t const & __ptr64,unsigned char * __ptr64)
+?PSDGetImageResources@@YA?AVPSDImageResources@@AEAVCUtlBuffer@@@Z	class PSDImageResources __cdecl PSDGetImageResources(class CUtlBuffer & __ptr64)
+?PSDGetInfo@@YA_NAEAVCUtlBuffer@@PEAH1PEAW4ImageFormat@@PEAM@Z	bool __cdecl PSDGetInfo(class CUtlBuffer & __ptr64,int * __ptr64,int * __ptr64,enum ImageFormat * __ptr64,float * __ptr64)
+?PSDGetInfo@@YA_NPEBD0PEAH1PEAW4ImageFormat@@PEAM@Z	bool __cdecl PSDGetInfo(char const * __ptr64,char const * __ptr64,int * __ptr64,int * __ptr64,enum ImageFormat * __ptr64,float * __ptr64)
+?PSDReadFileRGBA8888@@YA_NAEAVCUtlBuffer@@AEAUBitmap_t@@@Z	bool __cdecl PSDReadFileRGBA8888(class CUtlBuffer & __ptr64,struct Bitmap_t & __ptr64)
+?PSDReadFileRGBA8888@@YA_NPEBD0AEAUBitmap_t@@@Z	bool __cdecl PSDReadFileRGBA8888(char const * __ptr64,char const * __ptr64,struct Bitmap_t & __ptr64)
+?Pixel@FloatImagePyramid_t@@QEBAAEAMHHHH@Z	public: float & __ptr64 __cdecl FloatImagePyramid_t::Pixel(int,int,int,int)const __ptr64
+?PixelDirection@FloatCubeMap_t@@QEAA?AVVector@@HHH@Z	public: class Vector __cdecl FloatCubeMap_t::PixelDirection(int,int,int) __ptr64
+?Poisson@FloatBitMap_t@@QEAAXQEAPEAV1@HI@Z	public: void __cdecl FloatBitMap_t::Poisson(class FloatBitMap_t * __ptr64 * __ptr64 const,int,unsigned int) __ptr64
+?PostConvertSwapImageData@ImageLoader@@YAXPEAEHW4ImageFormat@@HH@Z	void __cdecl ImageLoader::PostConvertSwapImageData(unsigned char * __ptr64,int,enum ImageFormat,int,int)
+?PreConvertSwapImageData@ImageLoader@@YAXPEAEHW4ImageFormat@@HH@Z	void __cdecl ImageLoader::PreConvertSwapImageData(unsigned char * __ptr64,int,enum ImageFormat,int,int)
+?Purge@?$CUtlBlockMemory@UCacheOptimizedTriangle@@H@@QEAAXXZ	public: void __cdecl CUtlBlockMemory<struct CacheOptimizedTriangle,int>::Purge(void) __ptr64
+?Purge@?$CUtlMemory@EH@@QEAAXXZ	public: void __cdecl CUtlMemory<unsigned char,int>::Purge(void) __ptr64
+?Purge@?$CUtlMemory@HH@@QEAAXXZ	public: void __cdecl CUtlMemory<int,int>::Purge(void) __ptr64
+?Purge@?$CUtlMemory@UCacheOptimizedKDNode@@H@@QEAAXXZ	public: void __cdecl CUtlMemory<struct CacheOptimizedKDNode,int>::Purge(void) __ptr64
+?Purge@?$CUtlMemory@ULightDesc_t@@H@@QEAAXXZ	public: void __cdecl CUtlMemory<struct LightDesc_t,int>::Purge(void) __ptr64
+?Purge@?$CUtlMemory@VVector@@H@@QEAAXXZ	public: void __cdecl CUtlMemory<class Vector,int>::Purge(void) __ptr64
+?PutChar@CUtlBuffer@@QEAAXD@Z	public: void __cdecl CUtlBuffer::PutChar(char) __ptr64
+?QuarterSize@FloatBitMap_t@@QEBAPEAV1@XZ	public: class FloatBitMap_t * __ptr64 __cdecl FloatBitMap_t::QuarterSize(void)const __ptr64
+?QuarterSizeBlocky@FloatBitMap_t@@QEBAPEAV1@XZ	public: class FloatBitMap_t * __ptr64 __cdecl FloatBitMap_t::QuarterSizeBlocky(void)const __ptr64
+?QuarterSizeWithGaussian@FloatBitMap_t@@QEBAPEAV1@XZ	public: class FloatBitMap_t * __ptr64 __cdecl FloatBitMap_t::QuarterSizeWithGaussian(void)const __ptr64
+?RaiseToPower@FloatBitMap_t@@QEAAXM@Z	public: void __cdecl FloatBitMap_t::RaiseToPower(float) __ptr64
+?ReSize@FloatBitMap_t@@QEAAXHH@Z	public: void __cdecl FloatBitMap_t::ReSize(int,int) __ptr64
+?ReadRow24BitCompressedWithoutColormap@TGALoader@@YAXAEAVCUtlBuffer@@AEBUTGAHeader_t@1@PEAE@Z	void __cdecl TGALoader::ReadRow24BitCompressedWithoutColormap(class CUtlBuffer & __ptr64,struct TGALoader::TGAHeader_t const & __ptr64,unsigned char * __ptr64)
+?ReadRow24BitUncompressedWithoutColormap@TGALoader@@YAXAEAVCUtlBuffer@@AEBUTGAHeader_t@1@PEAE@Z	void __cdecl TGALoader::ReadRow24BitUncompressedWithoutColormap(class CUtlBuffer & __ptr64,struct TGALoader::TGAHeader_t const & __ptr64,unsigned char * __ptr64)
+?ReadRow32BitCompressedWithoutColormap@TGALoader@@YAXAEAVCUtlBuffer@@AEBUTGAHeader_t@1@PEAE@Z	void __cdecl TGALoader::ReadRow32BitCompressedWithoutColormap(class CUtlBuffer & __ptr64,struct TGALoader::TGAHeader_t const & __ptr64,unsigned char * __ptr64)
+?ReadRow32BitUncompressedWithoutColormap@TGALoader@@YAXAEAVCUtlBuffer@@AEBUTGAHeader_t@1@PEAE@Z	void __cdecl TGALoader::ReadRow32BitUncompressedWithoutColormap(class CUtlBuffer & __ptr64,struct TGALoader::TGAHeader_t const & __ptr64,unsigned char * __ptr64)
+?ReadRow8BitCompressedWithColormap@TGALoader@@YAXAEAVCUtlBuffer@@AEBUTGAHeader_t@1@PEAE@Z	void __cdecl TGALoader::ReadRow8BitCompressedWithColormap(class CUtlBuffer & __ptr64,struct TGALoader::TGAHeader_t const & __ptr64,unsigned char * __ptr64)
+?ReadRow8BitCompressedWithoutColormap@TGALoader@@YAXAEAVCUtlBuffer@@AEBUTGAHeader_t@1@PEAE@Z	void __cdecl TGALoader::ReadRow8BitCompressedWithoutColormap(class CUtlBuffer & __ptr64,struct TGALoader::TGAHeader_t const & __ptr64,unsigned char * __ptr64)
+?ReadRow8BitUncompressedWithColormap@TGALoader@@YAXAEAVCUtlBuffer@@AEBUTGAHeader_t@1@PEAE@Z	void __cdecl TGALoader::ReadRow8BitUncompressedWithColormap(class CUtlBuffer & __ptr64,struct TGALoader::TGAHeader_t const & __ptr64,unsigned char * __ptr64)
+?ReadRow8BitUncompressedWithoutColormap@TGALoader@@YAXAEAVCUtlBuffer@@AEBUTGAHeader_t@1@PEAE@Z	void __cdecl TGALoader::ReadRow8BitUncompressedWithoutColormap(class CUtlBuffer & __ptr64,struct TGALoader::TGAHeader_t const & __ptr64,unsigned char * __ptr64)
+?ReconstructLowerResolutionLevels@FloatImagePyramid_t@@QEAAXH@Z	public: void __cdecl FloatImagePyramid_t::ReconstructLowerResolutionLevels(int) __ptr64
+?RemoveAll@?$CUtlVector@HV?$CUtlMemory@HH@@@@QEAAXXZ	public: void __cdecl CUtlVector<int,class CUtlMemory<int,int> >::RemoveAll(void) __ptr64
+?RemoveAll@?$CUtlVector@UCacheOptimizedKDNode@@V?$CUtlMemory@UCacheOptimizedKDNode@@H@@@@QEAAXXZ	public: void __cdecl CUtlVector<struct CacheOptimizedKDNode,class CUtlMemory<struct CacheOptimizedKDNode,int> >::RemoveAll(void) __ptr64
+?RemoveAll@?$CUtlVector@UCacheOptimizedTriangle@@V?$CUtlBlockMemory@UCacheOptimizedTriangle@@H@@@@QEAAXXZ	public: void __cdecl CUtlVector<struct CacheOptimizedTriangle,class CUtlBlockMemory<struct CacheOptimizedTriangle,int> >::RemoveAll(void) __ptr64
+?RemoveAll@?$CUtlVector@ULightDesc_t@@V?$CUtlMemory@ULightDesc_t@@H@@@@QEAAXXZ	public: void __cdecl CUtlVector<struct LightDesc_t,class CUtlMemory<struct LightDesc_t,int> >::RemoveAll(void) __ptr64
+?RemoveAll@?$CUtlVector@VVector@@V?$CUtlMemory@VVector@@H@@@@QEAAXXZ	public: void __cdecl CUtlVector<class Vector,class CUtlMemory<class Vector,int> >::RemoveAll(void) __ptr64
+?Resample@FloatCubeMap_t@@QEAAXAEAV1@M@Z	public: void __cdecl FloatCubeMap_t::Resample(class FloatCubeMap_t & __ptr64,float) __ptr64
+?ResampleRGB323232F@ImageLoader@@YA_NAEBUResampleInfo_t@1@@Z	bool __cdecl ImageLoader::ResampleRGB323232F(struct ImageLoader::ResampleInfo_t const & __ptr64)
+?ResampleRGBA16161616@ImageLoader@@YA_NAEBUResampleInfo_t@1@@Z	bool __cdecl ImageLoader::ResampleRGBA16161616(struct ImageLoader::ResampleInfo_t const & __ptr64)
+?ResampleRGBA8888@ImageLoader@@YA_NAEBUResampleInfo_t@1@@Z	bool __cdecl ImageLoader::ResampleRGBA8888(struct ImageLoader::ResampleInfo_t const & __ptr64)
+?RotateImage180@ImageLoader@@YA_NPEBEPEAEHW4ImageFormat@@@Z	bool __cdecl ImageLoader::RotateImage180(unsigned char const * __ptr64,unsigned char * __ptr64,int,enum ImageFormat)
+?RotateImageLeft@ImageLoader@@YA_NPEBEPEAEHW4ImageFormat@@@Z	bool __cdecl ImageLoader::RotateImageLeft(unsigned char const * __ptr64,unsigned char * __ptr64,int,enum ImageFormat)
+?S3TC_BLOCK_WIDTH@@3HA	int S3TC_BLOCK_WIDTH
+?S3TCdecode@@YAXPEAU_DDSURFACEDESC@@0PEAX@Z	void __cdecl S3TCdecode(struct _DDSURFACEDESC * __ptr64,struct _DDSURFACEDESC * __ptr64,void * __ptr64)
+?S3TCencode@@YAXPEAU_DDSURFACEDESC@@PEAUtagPALETTEENTRY@@0PEAXIPEAM@Z	void __cdecl S3TCencode(struct _DDSURFACEDESC * __ptr64,struct tagPALETTEENTRY * __ptr64,struct _DDSURFACEDESC * __ptr64,void * __ptr64,unsigned int,float * __ptr64)
+?S3TCencodeEx@@YAHPEAU_DDSURFACEDESC@@PEAUtagPALETTEENTRY@@0PEAXIPEAMP6AHM22@Z22@Z	int __cdecl S3TCencodeEx(struct _DDSURFACEDESC * __ptr64,struct tagPALETTEENTRY * __ptr64,struct _DDSURFACEDESC * __ptr64,void * __ptr64,unsigned int,float * __ptr64,int (__cdecl*)(float,void * __ptr64,void * __ptr64),void * __ptr64,void * __ptr64)
+?S3TCgetDecodeSize@@YAIPEAU_DDSURFACEDESC@@@Z	unsigned int __cdecl S3TCgetDecodeSize(struct _DDSURFACEDESC * __ptr64)
+?S3TCgetEncodeSize@@YAIPEAUDDS_HEADER@@I@Z	unsigned int __cdecl S3TCgetEncodeSize(struct DDS_HEADER * __ptr64,unsigned int)
+?S3TCgetEncodeSize@@YAIPEAU_DDSURFACEDESC@@I@Z	unsigned int __cdecl S3TCgetEncodeSize(struct _DDSURFACEDESC * __ptr64,unsigned int)
+?S3TCsetAlphaReference@@YAXH@Z	void __cdecl S3TCsetAlphaReference(int)
+?ScaleGradients@FloatBitMap_t@@QEAAXXZ	public: void __cdecl FloatBitMap_t::ScaleGradients(void) __ptr64
+?ScaleRGB@FloatBitMap_t@@QEAAXM@Z	public: void __cdecl FloatBitMap_t::ScaleRGB(float) __ptr64
+?SetBuffer@Bitmap_t@@QEAAXHHW4ImageFormat@@PEAE_NH@Z	public: void __cdecl Bitmap_t::SetBuffer(int,int,enum ImageFormat,unsigned char * __ptr64,bool,int) __ptr64
+?SetColor@Bitmap_t@@QEAAXHHVColor@@@Z	public: void __cdecl Bitmap_t::SetColor(int,int,class Color) __ptr64
+?SetPixelData@Bitmap_t@@QEAAXAEBU1@HH@Z	public: void __cdecl Bitmap_t::SetPixelData(struct Bitmap_t const & __ptr64,int,int) __ptr64
+?SetPixelData@Bitmap_t@@QEAAXAEBU1@HHHHHH@Z	public: void __cdecl Bitmap_t::SetPixelData(struct Bitmap_t const & __ptr64,int,int,int,int,int,int) __ptr64
+?SmartPaste@FloatBitMap_t@@QEAAXAEBV1@HHI@Z	public: void __cdecl FloatBitMap_t::SmartPaste(class FloatBitMap_t const & __ptr64,int,int,unsigned int) __ptr64
+?SwapAxes@ImageLoader@@YA_NPEAEHW4ImageFormat@@@Z	bool __cdecl ImageLoader::SwapAxes(unsigned char * __ptr64,int,enum ImageFormat)
+?TGAHeaderSize@TGALoader@@YAHXZ	int __cdecl TGALoader::TGAHeaderSize(void)
+?TileableBilateralFilter@FloatBitMap_t@@QEAAXHM@Z	public: void __cdecl FloatBitMap_t::TileableBilateralFilter(int,float) __ptr64
+?UnLogize@FloatBitMap_t@@QEAAXXZ	public: void __cdecl FloatBitMap_t::UnLogize(void) __ptr64
+?Uncompress@FloatBitMap_t@@QEAAXM@Z	public: void __cdecl FloatBitMap_t::Uncompress(float) __ptr64
+?With_Alpha@@3HA	int With_Alpha
+?WriteDummyFileNoAlloc@TGAWriter@@YA_NPEBDHHW4ImageFormat@@@Z	bool __cdecl TGAWriter::WriteDummyFileNoAlloc(char const * __ptr64,int,int,enum ImageFormat)
+?WritePFM@FloatBitMap_t@@QEAA_NPEBD@Z	public: bool __cdecl FloatBitMap_t::WritePFM(char const * __ptr64) __ptr64
+?WritePFMs@FloatCubeMap_t@@QEAAXPEBD@Z	public: void __cdecl FloatCubeMap_t::WritePFMs(char const * __ptr64) __ptr64
+?WriteRectNoAlloc@TGAWriter@@YA_NPEAEPEBDHHHHHW4ImageFormat@@@Z	bool __cdecl TGAWriter::WriteRectNoAlloc(unsigned char * __ptr64,char const * __ptr64,int,int,int,int,int,enum ImageFormat)
+?WriteTGAFile@FloatBitMap_t@@QEBA_NPEBD@Z	public: bool __cdecl FloatBitMap_t::WriteTGAFile(char const * __ptr64)const __ptr64
+?WriteTGAFile@TGAWriter@@YA_NPEBDHHW4ImageFormat@@PEBEH@Z	bool __cdecl TGAWriter::WriteTGAFile(char const * __ptr64,int,int,enum ImageFormat,unsigned char const * __ptr64,int)
+?WriteTGAs@FloatImagePyramid_t@@QEBAXPEBD@Z	public: void __cdecl FloatImagePyramid_t::WriteTGAs(char const * __ptr64)const __ptr64
+?WriteToBuffer@TGAWriter@@YA_NPEAEAEAVCUtlBuffer@@HHW4ImageFormat@@2@Z	bool __cdecl TGAWriter::WriteToBuffer(unsigned char * __ptr64,class CUtlBuffer & __ptr64,int,int,enum ImageFormat,enum ImageFormat)
+?_OptionsStorage@?1??__local_stdio_printf_options@@9@4_KA	unsigned __int64 `__local_stdio_printf_options'::`2'::_OptionsStorage
+?bS3TCForce4@@3_NA	bool bS3TCForce4
+?bitmap_lib_is_a_release_build@@3HA	int bitmap_lib_is_a_release_build
+?calcMaxMipmap@@YAHHH@Z	int __cdecl calcMaxMipmap(int,int)
+?filterDown@@YA?ATtPixel@@AEAT1@000@Z	union tPixel __cdecl filterDown(union tPixel & __ptr64,union tPixel & __ptr64,union tPixel & __ptr64,union tPixel & __ptr64)
+?floor@@YAMM@Z	float __cdecl floor(float)
+?getNrOfShifts@@YAII@Z	unsigned int __cdecl getNrOfShifts(unsigned int)
+?imInput@@3PEAUTCImage@@EA	struct TCImage * __ptr64 __ptr64 imInput
+?sqrt@@YAMM@Z	float __cdecl sqrt(float)
+?stb_compress_dxt_block@@YAXPEAEPEBEHH@Z	void __cdecl stb_compress_dxt_block(unsigned char * __ptr64,unsigned char const * __ptr64,int,int)
+?weight@@3PAMA	float * weight
+?writeS3TC@@YAHPEAUGlobals@@@Z	int __cdecl writeS3TC(struct Globals * __ptr64)
+CodeAlphaBlock	CodeAlphaBlock
+CodeRGBBlock	CodeRGBBlock
+__local_stdio_printf_options	__local_stdio_printf_options
+__mask@@AbsDouble@	__mask@@AbsDouble@
+__real@0000000000000000	__real@0000000000000000
+__real@2edbe6ff	__real@2edbe6ff
+__real@33800000	__real@33800000
+__real@37800000	__real@37800000
+__real@37810183	__real@37810183
+__real@38820610	__real@38820610
+__real@39800000	__real@39800000
+__real@3b808081	__real@3b808081
+__real@3de978d5	__real@3de978d5
+__real@3e800000	__real@3e800000
+__real@3e991687	__real@3e991687
+__real@3eaaaaab	__real@3eaaaaab
+__real@3ebababb	__real@3ebababb
+__real@3f000000	__real@3f000000
+__real@3f1645a2	__real@3f1645a2
+__real@3f40000000000000	__real@3f40000000000000
+__real@3f70101010101010	__real@3f70101010101010
+__real@3f800000	__real@3f800000
+__real@3fe0000000000000	__real@3fe0000000000000
+__real@3fe199999999999a	__real@3fe199999999999a
+__real@3fe279a74a7f3654	__real@3fe279a74a7f3654
+__real@3ff0000000000000	__real@3ff0000000000000
+__real@3ff199999999999a	__real@3ff199999999999a
+__real@40000000	__real@40000000
+__real@4000000000000000	__real@4000000000000000
+__real@40021084	__real@40021084
+__real@4008000000000000	__real@4008000000000000
+__real@400c000000000000	__real@400c000000000000
+__real@400ccccd	__real@400ccccd
+__real@4010000000000000	__real@4010000000000000
+__real@4014000000000000	__real@4014000000000000
+__real@40400000	__real@40400000
+__real@4048000000000000	__real@4048000000000000
+__real@40490fdb	__real@40490fdb
+__real@406fe00000000000	__real@406fe00000000000
+__real@40800000	__real@40800000
+__real@4080000000000000	__real@4080000000000000
+__real@40818619	__real@40818619
+__real@40c90fdb	__real@40c90fdb
+__real@40e00000	__real@40e00000
+__real@41000000	__real@41000000
+__real@41039ce7	__real@41039ce7
+__real@41700000	__real@41700000
+__real@42cc0000	__real@42cc0000
+__real@42fe0000	__real@42fe0000
+__real@43000000	__real@43000000
+__real@437f0000	__real@437f0000
+__real@45800000	__real@45800000
+__real@477fe000	__real@477fe000
+__real@477fff00	__real@477fff00
+__real@47c34f80	__real@47c34f80
+__real@80000000	__real@80000000
+__real@8000000000000000	__real@8000000000000000
+__real@b3800000	__real@b3800000
+__real@bf000000	__real@bf000000
+__real@bfeccccccccccccd	__real@bfeccccccccccccd
+__real@bff0000000000000	__real@bff0000000000000
+__real@c02e4d9364d9364d	__real@c02e4d9364d9364d
+__real@c77fe000	__real@c77fe000
+__real@c7c34f80	__real@c7c34f80
+__xmm@00000003000000020000000100000000	__xmm@00000003000000020000000100000000
+__xmm@00000006000000040000000200000000	__xmm@00000006000000040000000200000000
+__xmm@3b8080813b8080813b8080813b808081	__xmm@3b8080813b8080813b8080813b808081
+__xmm@3f8000003f8000003f8000003f800000	__xmm@3f8000003f8000003f8000003f800000
+__xmm@406fe00000000000406fe00000000000	__xmm@406fe00000000000406fe00000000000
+__xmm@7fffffff7fffffff7fffffff7fffffff	__xmm@7fffffff7fffffff7fffffff7fffffff
+__xmm@7fffffffffffffff7fffffffffffffff	__xmm@7fffffffffffffff7fffffffffffffff
+__xmm@80000000800000008000000080000000	__xmm@80000000800000008000000080000000
+fabsf	fabsf
+printf	printf
+sprintf	sprintf

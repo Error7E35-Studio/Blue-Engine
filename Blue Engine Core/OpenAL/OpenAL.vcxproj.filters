@@ -1,0 +1,1741 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003" ToolsVersion="4.0">
+  <ItemGroup>
+    <Filter Include="CMake 脚本">
+      <UniqueIdentifier>{9C8AF8BC-EEE8-5F5C-AB03-7C647FC9BCC0}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="CMake 脚本\cmake">
+      <UniqueIdentifier>{F6A26C90-1BDA-56C3-BE00-2D4991C835A3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="CMake 脚本\fmt-11.2.0">
+      <UniqueIdentifier>{01D5F5D4-545E-50A0-95AD-3D750F727C20}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="CMake 脚本\fmt-11.2.0\support">
+      <UniqueIdentifier>{9C452E79-643D-5A22-89C0-D55E472E6B8A}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="CMake 脚本\fmt-11.2.0\support\cmake">
+      <UniqueIdentifier>{2379EC61-6450-58DF-9A1F-B7DD98CCA65D}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="CMake 脚本\gsl">
+      <UniqueIdentifier>{117C93E5-F2C9-554B-B0A7-A6F8D1F2C3EA}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="CMake 脚本\gsl\include">
+      <UniqueIdentifier>{456E6374-BE6D-576F-B3A8-F7B7BA53F0A9}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="CMake 脚本\tests">
+      <UniqueIdentifier>{6A60BB78-E618-554E-8604-FF4B67ECF06B}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="CMake 脚本\utils">
+      <UniqueIdentifier>{691664E2-B194-5462-A0CB-A7793E2AF9E6}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="CMake 脚本\utils\alsoft-config">
+      <UniqueIdentifier>{4E8A4B97-43BE-5C6E-A955-2EF3BD8A1915}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Python 脚本">
+      <UniqueIdentifier>{33A6B9FD-3BF0-5E3C-B1DA-84E065731690}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Python 脚本\fmt-11.2.0">
+      <UniqueIdentifier>{36A619EC-3BEB-53DA-ACFA-8434AC0531DA}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Python 脚本\fmt-11.2.0\support">
+      <UniqueIdentifier>{68762831-FA06-543E-B525-857AB73595B0}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Python 脚本\fmt-11.2.0\support\python">
+      <UniqueIdentifier>{624B7A1B-7F30-55F7-AF9F-CF5C1FC478B1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Python 脚本\fmt-11.2.0\support\python\mkdocstrings_handlers">
+      <UniqueIdentifier>{5B5DB5A5-95B5-5899-A59D-496E7A88B842}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Python 脚本\fmt-11.2.0\support\python\mkdocstrings_handlers\cxx">
+      <UniqueIdentifier>{620BD5E9-9A10-5F0E-9AA9-A2FDD35DA0D4}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Python 脚本\registry">
+      <UniqueIdentifier>{6445D0B4-C455-5C9C-9055-E51422297835}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Python 脚本\registry\scripts">
+      <UniqueIdentifier>{BFE580FF-1B32-5F63-84FC-54254E1E0682}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="C 源文件">
+      <UniqueIdentifier>{D6F866E1-3BFD-5124-88A8-B6C4FFC4DBDD}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="C 源文件\examples">
+      <UniqueIdentifier>{E5F18621-60CC-5AB1-AA5E-D9F90FE5E5EF}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="C 源文件\examples\common">
+      <UniqueIdentifier>{B821E6E0-404E-5896-A20A-AA0D3DE62A75}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="C 源文件\utils">
+      <UniqueIdentifier>{0C6B4FC8-651F-50C2-8925-791C8408575F}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="C++ 源文件">
+      <UniqueIdentifier>{75CD7785-B0D6-583D-B2A8-03ECD17B87EF}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="C++ 源文件\al">
+      <UniqueIdentifier>{C2498D5B-4E80-523E-A518-A93A5A238939}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="C++ 源文件\al\eax">
+      <UniqueIdentifier>{9FC7AD7A-3E34-5150-B586-7DCF922919B8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="C++ 源文件\al\effects">
+      <UniqueIdentifier>{4B7D198D-A400-50B1-B3FB-F73B7D8733FF}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="C++ 源文件\alc">
+      <UniqueIdentifier>{0A85767E-9BD4-5B8F-AFFE-380D13FC169D}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="C++ 源文件\alc\backends">
+      <UniqueIdentifier>{566B59CF-B0FA-543A-B941-44DECE259795}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="C++ 源文件\alc\effects">
+      <UniqueIdentifier>{80A76F26-508B-57F5-A470-848AE6209A92}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="C++ 源文件\alsoft-modules">
+      <UniqueIdentifier>{94A8B276-1A46-5781-8F1E-F6CED5F39011}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="C++ 源文件\common">
+      <UniqueIdentifier>{B5B860AD-4BEF-52FB-9E93-2308F58DD7A0}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="C++ 源文件\core">
+      <UniqueIdentifier>{325D0D89-86F0-5DAE-A946-2E79812D5FA3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="C++ 源文件\core\filters">
+      <UniqueIdentifier>{A151F2DC-CBDD-503D-AD74-1872D65D7D2A}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="C++ 源文件\core\mixer">
+      <UniqueIdentifier>{C83DAEA7-3A43-50F6-8F5C-2A400F4B68E8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="C++ 源文件\examples">
+      <UniqueIdentifier>{3080ECDD-E4AF-5BFA-B61C-66D308D8BB94}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="C++ 源文件\fmt-11.2.0">
+      <UniqueIdentifier>{D6B8DC03-4E73-5829-AC50-18BD41953E28}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="C++ 源文件\fmt-11.2.0\src">
+      <UniqueIdentifier>{E1EAD160-618F-5EDA-89F1-F81D9CB36945}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="C++ 源文件\modules">
+      <UniqueIdentifier>{3B0B7341-1943-5BF3-94AD-E65F923BCC52}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="C++ 源文件\router">
+      <UniqueIdentifier>{167D17DA-A01B-5880-AE58-C70C8F89D5A2}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="C++ 源文件\tests">
+      <UniqueIdentifier>{9A2E557D-88FA-5071-9B9F-178DCB4FE371}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="C++ 源文件\utils">
+      <UniqueIdentifier>{65B384E5-7772-56F6-AE65-69DD53A741B6}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="C++ 源文件\utils\alsoft-config">
+      <UniqueIdentifier>{EEBD2C34-6780-5790-A448-42000CE1B384}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="C++ 源文件\utils\makemhr">
+      <UniqueIdentifier>{A02F6056-BF72-511C-937A-39753F55F03E}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="头文件">
+      <UniqueIdentifier>{7C46F477-3C02-5CF3-B9BB-63BDF69FCAAE}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="头文件\al">
+      <UniqueIdentifier>{F4C1DF2C-63DC-5C17-89E8-3DF2ECA68C9E}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="头文件\al\eax">
+      <UniqueIdentifier>{BF156E11-600F-578D-ADFE-D081D8C8963D}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="头文件\al\effects">
+      <UniqueIdentifier>{A442713B-7A00-5CD4-B66A-E7DB8BF03C68}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="头文件\alc">
+      <UniqueIdentifier>{868E805D-CE39-51EF-A43B-80D2A1072FE9}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="头文件\alc\backends">
+      <UniqueIdentifier>{096B4A2B-BB5A-5802-94DB-9DA3030E22F2}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="头文件\alc\effects">
+      <UniqueIdentifier>{F7580106-81E9-5A93-9B95-A52A76DBA320}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="头文件\common">
+      <UniqueIdentifier>{5486EB1A-3AC4-5601-AF68-C356018819B4}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="头文件\core">
+      <UniqueIdentifier>{6E1B82AD-5312-525D-8BC2-3A6E93F78D7A}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="头文件\core\effects">
+      <UniqueIdentifier>{EDA00D2B-1E89-51AC-9460-C2634E71FC93}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="头文件\core\filters">
+      <UniqueIdentifier>{C07AB5FB-6852-5AD9-A64A-61A8A50CE988}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="头文件\core\mixer">
+      <UniqueIdentifier>{D2EDA8DA-4BE5-5858-A77A-00D39719EC38}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="头文件\examples">
+      <UniqueIdentifier>{CC759CCB-4F5A-56CB-B39D-9F3C57033522}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="头文件\examples\common">
+      <UniqueIdentifier>{5C32F708-85D8-5DA7-906C-EE647AF5DE6E}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="头文件\fmt-11.2.0">
+      <UniqueIdentifier>{22D4C4CB-7F0C-5BD6-B751-BFFA4A5423EE}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="头文件\fmt-11.2.0\include">
+      <UniqueIdentifier>{BCEAFB26-BB02-5214-9CE6-542C691A2E26}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="头文件\fmt-11.2.0\include\fmt">
+      <UniqueIdentifier>{1E62D0C5-88A5-5A06-95A3-71758A103E2D}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="头文件\include">
+      <UniqueIdentifier>{4844509A-83BF-54C4-A9DD-BED1FD1BBF7D}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="头文件\include\AL">
+      <UniqueIdentifier>{CED34036-55F5-5CCB-BF1A-99A5822E5F6A}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="头文件\resources">
+      <UniqueIdentifier>{7A57211C-90CA-55F7-A237-842F871B7839}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="头文件\router">
+      <UniqueIdentifier>{A54F0DD1-74B8-530E-A2C5-4B7F1666C8F0}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="头文件\utils">
+      <UniqueIdentifier>{33108CCC-24B5-543E-BF33-B5BA8B056B19}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="头文件\utils\alsoft-config">
+      <UniqueIdentifier>{FFFDF985-EB97-56BA-8615-FA2888EC2215}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="头文件\utils\makemhr">
+      <UniqueIdentifier>{9744A44B-3C81-529C-9A0A-52610AF1BD5E}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="构建与配置">
+      <UniqueIdentifier>{4B116444-2D2F-521E-BEF8-B1E578B352E2}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="构建与配置\.github">
+      <UniqueIdentifier>{79004601-BC09-5791-8D57-72FF902129CA}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="构建与配置\.github\workflows">
+      <UniqueIdentifier>{B3AF667F-A035-541D-AF1E-676DF8DE6975}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="构建与配置\fmt-11.2.0">
+      <UniqueIdentifier>{654734A2-80EC-5853-922C-1946941F2DC2}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="构建与配置\fmt-11.2.0\.github">
+      <UniqueIdentifier>{E2066FE1-11DC-5C0D-9144-6962FA5385CD}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="构建与配置\fmt-11.2.0\.github\workflows">
+      <UniqueIdentifier>{559CB49C-FB7A-57D9-8C5B-FC33B99FF58D}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="构建与配置\fmt-11.2.0\support">
+      <UniqueIdentifier>{437413FC-90D7-5453-8A47-203D083D2DFB}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="构建与配置\gsl">
+      <UniqueIdentifier>{25827E44-D935-5D13-9908-ECA56F46AB5B}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="构建与配置\logging">
+      <UniqueIdentifier>{BE59A8C1-F0C4-5342-9664-1A8598974CD3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="构建与配置\resources">
+      <UniqueIdentifier>{CDEAB2F7-D347-5F51-8BE4-F665C52EB564}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="构建与配置\utils">
+      <UniqueIdentifier>{C54183B7-67F6-5B8E-A36E-551406E097AB}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="文档与许可">
+      <UniqueIdentifier>{48858D09-DD96-52F0-8448-8CBC19DC9B13}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="文档与许可\fmt-11.2.0">
+      <UniqueIdentifier>{5ABACB13-096F-58D0-B00A-B5FACEF89189}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="文档与许可\fmt-11.2.0\.github">
+      <UniqueIdentifier>{98C986E4-177A-518A-A2D9-F99473F1AA2B}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="文档与许可\fmt-11.2.0\doc">
+      <UniqueIdentifier>{000AA1A0-EDE6-5C00-A62F-C3F7B1490ABB}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="文档与许可\fmt-11.2.0\support">
+      <UniqueIdentifier>{1046B163-0510-537A-990E-605F13CA00AE}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="文档与许可\fmt-11.2.0\support\bazel">
+      <UniqueIdentifier>{6C93AB8F-2F2E-5C8E-8E47-73624C7F0A48}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="文档与许可\fmt-11.2.0\support\python">
+      <UniqueIdentifier>{6F257134-A1F5-589E-BAAB-9EADA490E2FC}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="文档与许可\fmt-11.2.0\support\python\mkdocstrings_handlers">
+      <UniqueIdentifier>{EF97CC0B-55FF-52D1-B31E-F0A88AB5CDF8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="文档与许可\fmt-11.2.0\support\python\mkdocstrings_handlers\cxx">
+      <UniqueIdentifier>{3382B4D9-A2AF-545C-B6A2-906C934F1F52}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="文档与许可\fmt-11.2.0\support\python\mkdocstrings_handlers\cxx\templates">
+      <UniqueIdentifier>{8DC04B76-EF4B-5211-B265-7E38D4D158FB}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="文档与许可\gsl">
+      <UniqueIdentifier>{83C7AEBD-18A1-5F49-9FE1-2D0A82D5FAFF}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="文档与许可\gsl\docs">
+      <UniqueIdentifier>{F094151D-5F29-536B-BE55-25E0D739A14D}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="文档与许可\registry">
+      <UniqueIdentifier>{6CCA7965-A09A-5CB3-8E14-7E0ADDEA4C51}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="资源与模板">
+      <UniqueIdentifier>{BE4FF0A5-D476-5DEF-AF02-808A9145FF60}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="资源与模板\build">
+      <UniqueIdentifier>{87C15086-F805-5DB1-AF9E-F4E4BE190E39}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="资源与模板\configs">
+      <UniqueIdentifier>{71D719FF-A1D5-545D-84B7-846561668E41}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="资源与模板\configs\HRTF">
+      <UniqueIdentifier>{3F54A2FE-2BAC-5EF8-A1F3-E2186FC8149B}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="资源与模板\configs\HRTF+WASAPI Exclusive">
+      <UniqueIdentifier>{A1EBC554-372E-558B-8E5F-D982E67548B8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="资源与模板\configs\WASAPI Exclusive">
+      <UniqueIdentifier>{646DCC83-62BC-52B3-9A5C-61437F9D25A2}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="资源与模板\docs">
+      <UniqueIdentifier>{59605A49-B2B9-5994-AF8B-2867ED294AE8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="资源与模板\fmt-11.2.0">
+      <UniqueIdentifier>{0B249C3C-1F4F-5684-B255-749D27BC997E}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="资源与模板\fmt-11.2.0\doc">
+      <UniqueIdentifier>{44C5CAEB-B10E-579F-8994-FA1F39891735}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="资源与模板\fmt-11.2.0\support">
+      <UniqueIdentifier>{04F29868-B972-5079-9FC1-02090DA310E8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="资源与模板\fmt-11.2.0\support\bazel">
+      <UniqueIdentifier>{5EF3E0EA-E100-5837-821F-1A94F400F2D0}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="资源与模板\fmt-11.2.0\support\cmake">
+      <UniqueIdentifier>{0615253F-8BAB-59E0-AF80-501CF2DFCC9C}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="资源与模板\gsl">
+      <UniqueIdentifier>{30C1D3DD-D5C7-5E5E-A0AD-05D3F404889D}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="资源与模板\gsl\include">
+      <UniqueIdentifier>{BC187023-AB82-56B4-99D0-CF5634396AAB}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="资源与模板\gsl\include\gsl">
+      <UniqueIdentifier>{C2973038-1B37-5496-A1BB-C9711F0CE4E5}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="资源与模板\hrtf">
+      <UniqueIdentifier>{E197B06A-2AA5-5A32-B2A4-C347E9938160}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="资源与模板\presets">
+      <UniqueIdentifier>{9CDAD228-EB91-5DC4-BA79-F5A396A44358}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="资源与模板\registry">
+      <UniqueIdentifier>{C7FD65D7-8C2F-553B-B733-8CF2219DD8AD}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="资源与模板\registry\xml">
+      <UniqueIdentifier>{59538E1D-6090-5ECA-AFBE-E06DEB22438D}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="资源与模板\utils">
+      <UniqueIdentifier>{8F28C4D5-FFBF-5DCA-A69F-7F8958FD9468}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="资源与模板\utils\alsoft-config">
+      <UniqueIdentifier>{601025FE-16FB-5021-81CD-3F6CAA5EA19C}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Link">
+      <UniqueIdentifier>{1bba7c8d-ba5d-494e-89aa-8bfe80d0b742}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="openal-soft-1.25.2\CMakeLists.txt">
+      <Filter>CMake 脚本</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\OpenALConfig.cmake.in">
+      <Filter>CMake 脚本</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\version.cmake">
+      <Filter>CMake 脚本</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\cmake\bin2h.script.cmake">
+      <Filter>CMake 脚本\cmake</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\cmake\FindALSA.cmake">
+      <Filter>CMake 脚本\cmake</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\cmake\FindAudioIO.cmake">
+      <Filter>CMake 脚本\cmake</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\cmake\FindFFmpeg.cmake">
+      <Filter>CMake 脚本\cmake</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\cmake\FindJACK.cmake">
+      <Filter>CMake 脚本\cmake</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\cmake\FindMySOFA.cmake">
+      <Filter>CMake 脚本\cmake</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\cmake\FindOboe.cmake">
+      <Filter>CMake 脚本\cmake</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\cmake\FindOpenSL.cmake">
+      <Filter>CMake 脚本\cmake</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\cmake\FindOSS.cmake">
+      <Filter>CMake 脚本\cmake</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\cmake\FindPortAudio.cmake">
+      <Filter>CMake 脚本\cmake</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\cmake\FindPulseAudio.cmake">
+      <Filter>CMake 脚本\cmake</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\cmake\FindSndFile.cmake">
+      <Filter>CMake 脚本\cmake</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\cmake\FindSndIO.cmake">
+      <Filter>CMake 脚本\cmake</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\fmt-11.2.0\CMakeLists.txt">
+      <Filter>CMake 脚本\fmt-11.2.0</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\fmt-11.2.0\support\cmake\FindSetEnv.cmake">
+      <Filter>CMake 脚本\fmt-11.2.0\support\cmake</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\fmt-11.2.0\support\cmake\fmt-config.cmake.in">
+      <Filter>CMake 脚本\fmt-11.2.0\support\cmake</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\fmt-11.2.0\support\cmake\JoinPaths.cmake">
+      <Filter>CMake 脚本\fmt-11.2.0\support\cmake</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\gsl\CMakeLists.txt">
+      <Filter>CMake 脚本\gsl</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\gsl\include\CMakeLists.txt">
+      <Filter>CMake 脚本\gsl\include</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\tests\CMakeLists.txt">
+      <Filter>CMake 脚本\tests</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\utils\alsoft-config\CMakeLists.txt">
+      <Filter>CMake 脚本\utils\alsoft-config</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\fmt-11.2.0\support\docopt.py">
+      <Filter>Python 脚本\fmt-11.2.0\support</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\fmt-11.2.0\support\printable.py">
+      <Filter>Python 脚本\fmt-11.2.0\support</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\fmt-11.2.0\support\release.py">
+      <Filter>Python 脚本\fmt-11.2.0\support</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\fmt-11.2.0\support\python\mkdocstrings_handlers\cxx\__init__.py">
+      <Filter>Python 脚本\fmt-11.2.0\support\python\mkdocstrings_handlers\cxx</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\registry\scripts\genheaders.py">
+      <Filter>Python 脚本\registry\scripts</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\registry\scripts\reg.py">
+      <Filter>Python 脚本\registry\scripts</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\examples\alconvolve.c">
+      <Filter>C 源文件\examples</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\examples\alhrtf.c">
+      <Filter>C 源文件\examples</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\examples\allatency.c">
+      <Filter>C 源文件\examples</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\examples\alloopback.c">
+      <Filter>C 源文件\examples</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\examples\almultireverb.c">
+      <Filter>C 源文件\examples</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\examples\alplay.c">
+      <Filter>C 源文件\examples</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\examples\alrecord.c">
+      <Filter>C 源文件\examples</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\examples\alreverb.c">
+      <Filter>C 源文件\examples</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\examples\alstream.c">
+      <Filter>C 源文件\examples</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\examples\altonegen.c">
+      <Filter>C 源文件\examples</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\examples\common\alhelpers.c">
+      <Filter>C 源文件\examples\common</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\utils\openal-info.c">
+      <Filter>C 源文件\utils</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\al\auxeffectslot.cpp">
+      <Filter>C++ 源文件\al</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\al\buffer.cpp">
+      <Filter>C++ 源文件\al</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\al\debug.cpp">
+      <Filter>C++ 源文件\al</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\al\eax.cpp">
+      <Filter>C++ 源文件\al</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\al\effect.cpp">
+      <Filter>C++ 源文件\al</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\al\error.cpp">
+      <Filter>C++ 源文件\al</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\al\event.cpp">
+      <Filter>C++ 源文件\al</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\al\extension.cpp">
+      <Filter>C++ 源文件\al</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\al\filter.cpp">
+      <Filter>C++ 源文件\al</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\al\listener.cpp">
+      <Filter>C++ 源文件\al</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\al\source.cpp">
+      <Filter>C++ 源文件\al</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\al\state.cpp">
+      <Filter>C++ 源文件\al</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\al\eax\api.cpp">
+      <Filter>C++ 源文件\al\eax</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\al\eax\call.cpp">
+      <Filter>C++ 源文件\al\eax</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\al\eax\exception.cpp">
+      <Filter>C++ 源文件\al\eax</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\al\eax\fx_slot_index.cpp">
+      <Filter>C++ 源文件\al\eax</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\al\eax\fx_slots.cpp">
+      <Filter>C++ 源文件\al\eax</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\al\eax\utils.cpp">
+      <Filter>C++ 源文件\al\eax</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\al\effects\autowah.cpp">
+      <Filter>C++ 源文件\al\effects</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\al\effects\chorus.cpp">
+      <Filter>C++ 源文件\al\effects</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\al\effects\compressor.cpp">
+      <Filter>C++ 源文件\al\effects</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\al\effects\convolution.cpp">
+      <Filter>C++ 源文件\al\effects</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\al\effects\dedicated.cpp">
+      <Filter>C++ 源文件\al\effects</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\al\effects\distortion.cpp">
+      <Filter>C++ 源文件\al\effects</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\al\effects\echo.cpp">
+      <Filter>C++ 源文件\al\effects</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\al\effects\effects.cpp">
+      <Filter>C++ 源文件\al\effects</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\al\effects\equalizer.cpp">
+      <Filter>C++ 源文件\al\effects</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\al\effects\fshifter.cpp">
+      <Filter>C++ 源文件\al\effects</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\al\effects\modulator.cpp">
+      <Filter>C++ 源文件\al\effects</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\al\effects\null.cpp">
+      <Filter>C++ 源文件\al\effects</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\al\effects\pshifter.cpp">
+      <Filter>C++ 源文件\al\effects</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\al\effects\reverb.cpp">
+      <Filter>C++ 源文件\al\effects</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\al\effects\vmorpher.cpp">
+      <Filter>C++ 源文件\al\effects</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\alc\alc.cpp">
+      <Filter>C++ 源文件\alc</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\alc\alconfig.cpp">
+      <Filter>C++ 源文件\alc</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\alc\alu.cpp">
+      <Filter>C++ 源文件\alc</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\alc\context.cpp">
+      <Filter>C++ 源文件\alc</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\alc\context.cppm">
+      <Filter>C++ 源文件\alc</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\alc\device.cpp">
+      <Filter>C++ 源文件\alc</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\alc\events.cpp">
+      <Filter>C++ 源文件\alc</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\alc\panning.cpp">
+      <Filter>C++ 源文件\alc</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\alc\backends\alsa.cpp">
+      <Filter>C++ 源文件\alc\backends</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\alc\backends\base.cpp">
+      <Filter>C++ 源文件\alc\backends</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\alc\backends\coreaudio.cpp">
+      <Filter>C++ 源文件\alc\backends</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\alc\backends\dsound.cpp">
+      <Filter>C++ 源文件\alc\backends</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\alc\backends\jack.cpp">
+      <Filter>C++ 源文件\alc\backends</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\alc\backends\loopback.cpp">
+      <Filter>C++ 源文件\alc\backends</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\alc\backends\null.cpp">
+      <Filter>C++ 源文件\alc\backends</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\alc\backends\oboe.cpp">
+      <Filter>C++ 源文件\alc\backends</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\alc\backends\opensl.cpp">
+      <Filter>C++ 源文件\alc\backends</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\alc\backends\oss.cpp">
+      <Filter>C++ 源文件\alc\backends</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\alc\backends\pipewire.cpp">
+      <Filter>C++ 源文件\alc\backends</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\alc\backends\portaudio.cpp">
+      <Filter>C++ 源文件\alc\backends</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\alc\backends\pulseaudio.cpp">
+      <Filter>C++ 源文件\alc\backends</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\alc\backends\sdl2.cpp">
+      <Filter>C++ 源文件\alc\backends</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\alc\backends\sdl3.cpp">
+      <Filter>C++ 源文件\alc\backends</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\alc\backends\sndio.cpp">
+      <Filter>C++ 源文件\alc\backends</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\alc\backends\solaris.cpp">
+      <Filter>C++ 源文件\alc\backends</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\alc\backends\wasapi.cpp">
+      <Filter>C++ 源文件\alc\backends</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\alc\backends\wave.cpp">
+      <Filter>C++ 源文件\alc\backends</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\alc\backends\winmm.cpp">
+      <Filter>C++ 源文件\alc\backends</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\alc\effects\autowah.cpp">
+      <Filter>C++ 源文件\alc\effects</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\alc\effects\chorus.cpp">
+      <Filter>C++ 源文件\alc\effects</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\alc\effects\compressor.cpp">
+      <Filter>C++ 源文件\alc\effects</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\alc\effects\convolution.cpp">
+      <Filter>C++ 源文件\alc\effects</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\alc\effects\dedicated.cpp">
+      <Filter>C++ 源文件\alc\effects</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\alc\effects\distortion.cpp">
+      <Filter>C++ 源文件\alc\effects</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\alc\effects\echo.cpp">
+      <Filter>C++ 源文件\alc\effects</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\alc\effects\equalizer.cpp">
+      <Filter>C++ 源文件\alc\effects</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\alc\effects\fshifter.cpp">
+      <Filter>C++ 源文件\alc\effects</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\alc\effects\modulator.cpp">
+      <Filter>C++ 源文件\alc\effects</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\alc\effects\null.cpp">
+      <Filter>C++ 源文件\alc\effects</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\alc\effects\pshifter.cpp">
+      <Filter>C++ 源文件\alc\effects</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\alc\effects\reverb.cpp">
+      <Filter>C++ 源文件\alc\effects</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\alc\effects\vmorpher.cpp">
+      <Filter>C++ 源文件\alc\effects</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\alsoft-modules\gsl.cppm">
+      <Filter>C++ 源文件\alsoft-modules</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\alsoft-modules\hann_window.cppm">
+      <Filter>C++ 源文件\alsoft-modules</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\alsoft-modules\phase_shifter.cppm">
+      <Filter>C++ 源文件\alsoft-modules</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\common\alcomplex.cpp">
+      <Filter>C++ 源文件\common</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\common\alformattypes.cppm">
+      <Filter>C++ 源文件\common</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\common\almalloc.cpp">
+      <Filter>C++ 源文件\common</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\common\alstring.cpp">
+      <Filter>C++ 源文件\common</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\common\althrd_setname.cpp">
+      <Filter>C++ 源文件\common</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\common\altypes.cpp">
+      <Filter>C++ 源文件\common</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\common\dynload.cpp">
+      <Filter>C++ 源文件\common</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\common\filesystem.cpp">
+      <Filter>C++ 源文件\common</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\common\pffft.cpp">
+      <Filter>C++ 源文件\common</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\common\polyphase_resampler.cpp">
+      <Filter>C++ 源文件\common</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\common\strutils.cpp">
+      <Filter>C++ 源文件\common</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\core\ambdec.cpp">
+      <Filter>C++ 源文件\core</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\core\ambidefs.cpp">
+      <Filter>C++ 源文件\core</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\core\bformatdec.cpp">
+      <Filter>C++ 源文件\core</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\core\bs2b.cpp">
+      <Filter>C++ 源文件\core</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\core\bsinc_tables.cpp">
+      <Filter>C++ 源文件\core</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\core\context.cpp">
+      <Filter>C++ 源文件\core</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\core\converter.cpp">
+      <Filter>C++ 源文件\core</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\core\cpu_caps.cpp">
+      <Filter>C++ 源文件\core</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\core\cubic_tables.cpp">
+      <Filter>C++ 源文件\core</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\core\devformat.cpp">
+      <Filter>C++ 源文件\core</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\core\device.cpp">
+      <Filter>C++ 源文件\core</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\core\effectslot.cpp">
+      <Filter>C++ 源文件\core</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\core\except.cpp">
+      <Filter>C++ 源文件\core</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\core\fpu_ctrl.cpp">
+      <Filter>C++ 源文件\core</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\core\helpers.cpp">
+      <Filter>C++ 源文件\core</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\core\hrtf.cpp">
+      <Filter>C++ 源文件\core</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\core\hrtf_loader.cpp">
+      <Filter>C++ 源文件\core</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\core\hrtf_resource.cpp">
+      <Filter>C++ 源文件\core</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\core\logging.cpp">
+      <Filter>C++ 源文件\core</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\core\logging.cppm">
+      <Filter>C++ 源文件\core</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\core\mastering.cpp">
+      <Filter>C++ 源文件\core</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\core\mixer.cpp">
+      <Filter>C++ 源文件\core</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\core\rtkit.cpp">
+      <Filter>C++ 源文件\core</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\core\storage_formats.cpp">
+      <Filter>C++ 源文件\core</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\core\tsmefilter.cpp">
+      <Filter>C++ 源文件\core</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\core\uhjfilter.cpp">
+      <Filter>C++ 源文件\core</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\core\uiddefs.cpp">
+      <Filter>C++ 源文件\core</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\core\voice.cpp">
+      <Filter>C++ 源文件\core</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\core\filters\biquad.cpp">
+      <Filter>C++ 源文件\core\filters</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\core\filters\nfc.cpp">
+      <Filter>C++ 源文件\core\filters</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\core\filters\splitter.cpp">
+      <Filter>C++ 源文件\core\filters</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\core\mixer\mixer_c.cpp">
+      <Filter>C++ 源文件\core\mixer</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\core\mixer\mixer_neon.cpp">
+      <Filter>C++ 源文件\core\mixer</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\core\mixer\mixer_sse.cpp">
+      <Filter>C++ 源文件\core\mixer</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\core\mixer\mixer_sse2.cpp">
+      <Filter>C++ 源文件\core\mixer</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\core\mixer\mixer_sse3.cpp">
+      <Filter>C++ 源文件\core\mixer</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\core\mixer\mixer_sse41.cpp">
+      <Filter>C++ 源文件\core\mixer</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\examples\aldebug.cpp">
+      <Filter>C++ 源文件\examples</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\examples\aldirect.cpp">
+      <Filter>C++ 源文件\examples</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\examples\alffplay.cpp">
+      <Filter>C++ 源文件\examples</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\examples\allafplay.cpp">
+      <Filter>C++ 源文件\examples</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\examples\alstreamcb.cpp">
+      <Filter>C++ 源文件\examples</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\fmt-11.2.0\src\fmt.cc">
+      <Filter>C++ 源文件\fmt-11.2.0\src</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\fmt-11.2.0\src\format.cc">
+      <Filter>C++ 源文件\fmt-11.2.0\src</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\fmt-11.2.0\src\os.cc">
+      <Filter>C++ 源文件\fmt-11.2.0\src</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\modules\al.cppm">
+      <Filter>C++ 源文件\modules</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\modules\alc.cppm">
+      <Filter>C++ 源文件\modules</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\modules\alext.cppm">
+      <Filter>C++ 源文件\modules</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\modules\alstd.cppm">
+      <Filter>C++ 源文件\modules</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\modules\efx.cppm">
+      <Filter>C++ 源文件\modules</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\modules\openal.cppm">
+      <Filter>C++ 源文件\modules</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\router\al.cpp">
+      <Filter>C++ 源文件\router</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\router\alc.cpp">
+      <Filter>C++ 源文件\router</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\router\router.cpp">
+      <Filter>C++ 源文件\router</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\router\router.cppm">
+      <Filter>C++ 源文件\router</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\tests\example.t.cpp">
+      <Filter>C++ 源文件\tests</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\utils\sofa-info.cpp">
+      <Filter>C++ 源文件\utils</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\utils\sofa-support.cpp">
+      <Filter>C++ 源文件\utils</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\utils\uhjdecoder.cpp">
+      <Filter>C++ 源文件\utils</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\utils\uhjencoder.cpp">
+      <Filter>C++ 源文件\utils</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\utils\alsoft-config\main.cpp">
+      <Filter>C++ 源文件\utils\alsoft-config</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\utils\alsoft-config\mainwindow.cpp">
+      <Filter>C++ 源文件\utils\alsoft-config</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\utils\alsoft-config\verstr.cpp">
+      <Filter>C++ 源文件\utils\alsoft-config</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\utils\makemhr\loaddef.cpp">
+      <Filter>C++ 源文件\utils\makemhr</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\utils\makemhr\loadsofa.cpp">
+      <Filter>C++ 源文件\utils\makemhr</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\utils\makemhr\makemhr.cpp">
+      <Filter>C++ 源文件\utils\makemhr</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\al\auxeffectslot.h">
+      <Filter>头文件\al</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\al\buffer.h">
+      <Filter>头文件\al</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\al\debug.h">
+      <Filter>头文件\al</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\al\direct_defs.h">
+      <Filter>头文件\al</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\al\effect.h">
+      <Filter>头文件\al</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\al\event.h">
+      <Filter>头文件\al</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\al\filter.h">
+      <Filter>头文件\al</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\al\listener.h">
+      <Filter>头文件\al</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\al\source.h">
+      <Filter>头文件\al</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\al\eax\api.h">
+      <Filter>头文件\al\eax</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\al\eax\call.h">
+      <Filter>头文件\al\eax</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\al\eax\effect.h">
+      <Filter>头文件\al\eax</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\al\eax\exception.h">
+      <Filter>头文件\al\eax</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\al\eax\fx_slot_index.h">
+      <Filter>头文件\al\eax</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\al\eax\fx_slots.h">
+      <Filter>头文件\al\eax</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\al\eax\globals.h">
+      <Filter>头文件\al\eax</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\al\eax\utils.h">
+      <Filter>头文件\al\eax</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\al\eax\x_ram.h">
+      <Filter>头文件\al\eax</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\al\effects\effects.h">
+      <Filter>头文件\al\effects</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\alc\alconfig.h">
+      <Filter>头文件\alc</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\alc\alu.h">
+      <Filter>头文件\alc</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\alc\context.hpp">
+      <Filter>头文件\alc</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\alc\device.h">
+      <Filter>头文件\alc</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\alc\events.h">
+      <Filter>头文件\alc</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\alc\export_list.h">
+      <Filter>头文件\alc</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\alc\inprogext.h">
+      <Filter>头文件\alc</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\alc\backends\alsa.h">
+      <Filter>头文件\alc\backends</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\alc\backends\base.h">
+      <Filter>头文件\alc\backends</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\alc\backends\coreaudio.h">
+      <Filter>头文件\alc\backends</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\alc\backends\dsound.h">
+      <Filter>头文件\alc\backends</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\alc\backends\jack.h">
+      <Filter>头文件\alc\backends</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\alc\backends\loopback.h">
+      <Filter>头文件\alc\backends</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\alc\backends\null.h">
+      <Filter>头文件\alc\backends</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\alc\backends\oboe.h">
+      <Filter>头文件\alc\backends</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\alc\backends\opensl.h">
+      <Filter>头文件\alc\backends</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\alc\backends\oss.h">
+      <Filter>头文件\alc\backends</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\alc\backends\pipewire.h">
+      <Filter>头文件\alc\backends</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\alc\backends\portaudio.hpp">
+      <Filter>头文件\alc\backends</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\alc\backends\pulseaudio.h">
+      <Filter>头文件\alc\backends</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\alc\backends\sdl2.h">
+      <Filter>头文件\alc\backends</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\alc\backends\sdl3.h">
+      <Filter>头文件\alc\backends</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\alc\backends\sndio.hpp">
+      <Filter>头文件\alc\backends</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\alc\backends\solaris.h">
+      <Filter>头文件\alc\backends</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\alc\backends\wasapi.h">
+      <Filter>头文件\alc\backends</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\alc\backends\wave.h">
+      <Filter>头文件\alc\backends</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\alc\backends\winmm.h">
+      <Filter>头文件\alc\backends</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\alc\effects\base.h">
+      <Filter>头文件\alc\effects</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\common\albit.h">
+      <Filter>头文件\common</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\common\alcomplex.h">
+      <Filter>头文件\common</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\common\alformat.hpp">
+      <Filter>头文件\common</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\common\alformattypes.hpp">
+      <Filter>头文件\common</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\common\almalloc.h">
+      <Filter>头文件\common</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\common\alnumeric.h">
+      <Filter>头文件\common</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\common\alstring.h">
+      <Filter>头文件\common</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\common\althrd_setname.h">
+      <Filter>头文件\common</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\common\althreads.h">
+      <Filter>头文件\common</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\common\altypes.hpp">
+      <Filter>头文件\common</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\common\atomic.h">
+      <Filter>头文件\common</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\common\bitset.hpp">
+      <Filter>头文件\common</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\common\comptr.h">
+      <Filter>头文件\common</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\common\dlopennote.h">
+      <Filter>头文件\common</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\common\dynload.h">
+      <Filter>头文件\common</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\common\expected.hpp">
+      <Filter>头文件\common</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\common\filesystem.h">
+      <Filter>头文件\common</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\common\flexarray.h">
+      <Filter>头文件\common</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\common\ghc_filesystem.h">
+      <Filter>头文件\common</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\common\hann_window.hpp">
+      <Filter>头文件\common</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\common\intrusive_ptr.h">
+      <Filter>头文件\common</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\common\opthelpers.h">
+      <Filter>头文件\common</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\common\pffft.h">
+      <Filter>头文件\common</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\common\phase_shifter.hpp">
+      <Filter>头文件\common</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\common\polyphase_resampler.h">
+      <Filter>头文件\common</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\common\pragmadefs.h">
+      <Filter>头文件\common</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\common\ringbuffer.h">
+      <Filter>头文件\common</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\common\strutils.hpp">
+      <Filter>头文件\common</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\common\vecmat.h">
+      <Filter>头文件\common</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\common\vector.h">
+      <Filter>头文件\common</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\common\win_main_utf8.h">
+      <Filter>头文件\common</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\core\allpass_conv.hpp">
+      <Filter>头文件\core</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\core\allpass_iir.hpp">
+      <Filter>头文件\core</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\core\ambdec.h">
+      <Filter>头文件\core</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\core\ambidefs.h">
+      <Filter>头文件\core</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\core\async_event.h">
+      <Filter>头文件\core</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\core\bformatdec.h">
+      <Filter>头文件\core</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\core\bs2b.h">
+      <Filter>头文件\core</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\core\bsinc_defs.h">
+      <Filter>头文件\core</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\core\bsinc_tables.h">
+      <Filter>头文件\core</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\core\buffer_storage.h">
+      <Filter>头文件\core</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\core\bufferline.h">
+      <Filter>头文件\core</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\core\context.h">
+      <Filter>头文件\core</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\core\converter.h">
+      <Filter>头文件\core</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\core\cpu_caps.h">
+      <Filter>头文件\core</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\core\cubic_defs.h">
+      <Filter>头文件\core</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\core\cubic_tables.h">
+      <Filter>头文件\core</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\core\decoderbase.hpp">
+      <Filter>头文件\core</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\core\devformat.h">
+      <Filter>头文件\core</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\core\device.h">
+      <Filter>头文件\core</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\core\effectslot.h">
+      <Filter>头文件\core</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\core\encoderbase.hpp">
+      <Filter>头文件\core</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\core\except.h">
+      <Filter>头文件\core</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\core\fmt_traits.h">
+      <Filter>头文件\core</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\core\fpu_ctrl.h">
+      <Filter>头文件\core</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\core\front_stablizer.h">
+      <Filter>头文件\core</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\core\helpers.h">
+      <Filter>头文件\core</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\core\hrtf.h">
+      <Filter>头文件\core</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\core\hrtf_loader.hpp">
+      <Filter>头文件\core</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\core\hrtf_resource.hpp">
+      <Filter>头文件\core</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\core\logging.h">
+      <Filter>头文件\core</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\core\mastering.h">
+      <Filter>头文件\core</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\core\mixer.h">
+      <Filter>头文件\core</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\core\resampler_limits.h">
+      <Filter>头文件\core</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\core\rtkit.h">
+      <Filter>头文件\core</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\core\storage_formats.h">
+      <Filter>头文件\core</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\core\tsmefilter.hpp">
+      <Filter>头文件\core</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\core\uhjfilter.h">
+      <Filter>头文件\core</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\core\voice.h">
+      <Filter>头文件\core</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\core\voice_change.h">
+      <Filter>头文件\core</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\core\effects\base.h">
+      <Filter>头文件\core\effects</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\core\filters\biquad.h">
+      <Filter>头文件\core\filters</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\core\filters\nfc.h">
+      <Filter>头文件\core\filters</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\core\filters\splitter.h">
+      <Filter>头文件\core\filters</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\core\mixer\defs.h">
+      <Filter>头文件\core\mixer</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\core\mixer\hrtfbase.h">
+      <Filter>头文件\core\mixer</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\core\mixer\hrtfdefs.h">
+      <Filter>头文件\core\mixer</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\examples\common\alhelpers.h">
+      <Filter>头文件\examples\common</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\examples\common\alhelpers.hpp">
+      <Filter>头文件\examples\common</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\fmt-11.2.0\include\fmt\args.h">
+      <Filter>头文件\fmt-11.2.0\include\fmt</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\fmt-11.2.0\include\fmt\base.h">
+      <Filter>头文件\fmt-11.2.0\include\fmt</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\fmt-11.2.0\include\fmt\chrono.h">
+      <Filter>头文件\fmt-11.2.0\include\fmt</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\fmt-11.2.0\include\fmt\color.h">
+      <Filter>头文件\fmt-11.2.0\include\fmt</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\fmt-11.2.0\include\fmt\compile.h">
+      <Filter>头文件\fmt-11.2.0\include\fmt</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\fmt-11.2.0\include\fmt\core.h">
+      <Filter>头文件\fmt-11.2.0\include\fmt</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\fmt-11.2.0\include\fmt\format-inl.h">
+      <Filter>头文件\fmt-11.2.0\include\fmt</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\fmt-11.2.0\include\fmt\format.h">
+      <Filter>头文件\fmt-11.2.0\include\fmt</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\fmt-11.2.0\include\fmt\os.h">
+      <Filter>头文件\fmt-11.2.0\include\fmt</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\fmt-11.2.0\include\fmt\ostream.h">
+      <Filter>头文件\fmt-11.2.0\include\fmt</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\fmt-11.2.0\include\fmt\printf.h">
+      <Filter>头文件\fmt-11.2.0\include\fmt</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\fmt-11.2.0\include\fmt\ranges.h">
+      <Filter>头文件\fmt-11.2.0\include\fmt</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\fmt-11.2.0\include\fmt\std.h">
+      <Filter>头文件\fmt-11.2.0\include\fmt</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\fmt-11.2.0\include\fmt\xchar.h">
+      <Filter>头文件\fmt-11.2.0\include\fmt</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\include\AL\al.h">
+      <Filter>头文件\include\AL</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\include\AL\alc.h">
+      <Filter>头文件\include\AL</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\include\AL\alext.h">
+      <Filter>头文件\include\AL</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\include\AL\efx-creative.h">
+      <Filter>头文件\include\AL</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\include\AL\efx-presets.h">
+      <Filter>头文件\include\AL</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\include\AL\efx.h">
+      <Filter>头文件\include\AL</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\resources\resource.h">
+      <Filter>头文件\resources</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\router\router.h">
+      <Filter>头文件\router</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\utils\sofa-support.h">
+      <Filter>头文件\utils</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\utils\alsoft-config\mainwindow.h">
+      <Filter>头文件\utils\alsoft-config</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\utils\alsoft-config\verstr.h">
+      <Filter>头文件\utils\alsoft-config</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\utils\makemhr\loaddef.h">
+      <Filter>头文件\utils\makemhr</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\utils\makemhr\loadsofa.h">
+      <Filter>头文件\utils\makemhr</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\utils\makemhr\makemhr.h">
+      <Filter>头文件\utils\makemhr</Filter>
+    </None>
+    <None Include="BlueOpenAL.props">
+      <Filter>构建与配置</Filter>
+    </None>
+    <None Include="build.ps1">
+      <Filter>构建与配置</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\.clang-tidy">
+      <Filter>构建与配置</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\.gitignore">
+      <Filter>构建与配置</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\.travis.yml">
+      <Filter>构建与配置</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\appveyor.yml">
+      <Filter>构建与配置</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\.github\workflows\ci.yml">
+      <Filter>构建与配置\.github\workflows</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\.github\workflows\utils.yml">
+      <Filter>构建与配置\.github\workflows</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\fmt-11.2.0\.clang-format">
+      <Filter>构建与配置\fmt-11.2.0</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\fmt-11.2.0\.gitignore">
+      <Filter>构建与配置\fmt-11.2.0</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\fmt-11.2.0\.github\dependabot.yml">
+      <Filter>构建与配置\fmt-11.2.0\.github</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\fmt-11.2.0\.github\workflows\cifuzz.yml">
+      <Filter>构建与配置\fmt-11.2.0\.github\workflows</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\fmt-11.2.0\.github\workflows\doc.yml">
+      <Filter>构建与配置\fmt-11.2.0\.github\workflows</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\fmt-11.2.0\.github\workflows\lint.yml">
+      <Filter>构建与配置\fmt-11.2.0\.github\workflows</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\fmt-11.2.0\.github\workflows\linux.yml">
+      <Filter>构建与配置\fmt-11.2.0\.github\workflows</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\fmt-11.2.0\.github\workflows\macos.yml">
+      <Filter>构建与配置\fmt-11.2.0\.github\workflows</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\fmt-11.2.0\.github\workflows\scorecard.yml">
+      <Filter>构建与配置\fmt-11.2.0\.github\workflows</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\fmt-11.2.0\.github\workflows\windows.yml">
+      <Filter>构建与配置\fmt-11.2.0\.github\workflows</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\fmt-11.2.0\support\mkdocs.yml">
+      <Filter>构建与配置\fmt-11.2.0\support</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\gsl\.clang-format">
+      <Filter>构建与配置\gsl</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\logging\log.cmd">
+      <Filter>构建与配置\logging</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\resources\openal32.rc">
+      <Filter>构建与配置\resources</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\resources\router.rc">
+      <Filter>构建与配置\resources</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\resources\soft_oal.rc">
+      <Filter>构建与配置\resources</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\utils\CIAIR.def">
+      <Filter>构建与配置\utils</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\utils\IRC_1005.def">
+      <Filter>构建与配置\utils</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\utils\MIT_KEMAR.def">
+      <Filter>构建与配置\utils</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\utils\MIT_KEMAR_sofa.def">
+      <Filter>构建与配置\utils</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\utils\SCUT_KEMAR.def">
+      <Filter>构建与配置\utils</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\BSD-3Clause">
+      <Filter>文档与许可</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\ChangeLog">
+      <Filter>文档与许可</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\COPYING">
+      <Filter>文档与许可</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\LICENSE-pffft">
+      <Filter>文档与许可</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\README.md">
+      <Filter>文档与许可</Filter>
+    </None>
+    <None Include="README-Blue.md">
+      <Filter>文档与许可</Filter>
+    </None>
+    <None Include="UPSTREAM.txt">
+      <Filter>文档与许可</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\fmt-11.2.0\ChangeLog.md">
+      <Filter>文档与许可\fmt-11.2.0</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\fmt-11.2.0\CONTRIBUTING.md">
+      <Filter>文档与许可\fmt-11.2.0</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\fmt-11.2.0\LICENSE">
+      <Filter>文档与许可\fmt-11.2.0</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\fmt-11.2.0\README.md">
+      <Filter>文档与许可\fmt-11.2.0</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\fmt-11.2.0\.github\issue_template.md">
+      <Filter>文档与许可\fmt-11.2.0\.github</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\fmt-11.2.0\.github\pull_request_template.md">
+      <Filter>文档与许可\fmt-11.2.0\.github</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\fmt-11.2.0\doc\api.md">
+      <Filter>文档与许可\fmt-11.2.0\doc</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\fmt-11.2.0\doc\ChangeLog-old.md">
+      <Filter>文档与许可\fmt-11.2.0\doc</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\fmt-11.2.0\doc\get-started.md">
+      <Filter>文档与许可\fmt-11.2.0\doc</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\fmt-11.2.0\doc\index.md">
+      <Filter>文档与许可\fmt-11.2.0\doc</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\fmt-11.2.0\doc\syntax.md">
+      <Filter>文档与许可\fmt-11.2.0\doc</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\fmt-11.2.0\support\README">
+      <Filter>文档与许可\fmt-11.2.0\support</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\fmt-11.2.0\support\bazel\README.md">
+      <Filter>文档与许可\fmt-11.2.0\support\bazel</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\fmt-11.2.0\support\python\mkdocstrings_handlers\cxx\templates\README">
+      <Filter>文档与许可\fmt-11.2.0\support\python\mkdocstrings_handlers\cxx\templates</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\gsl\CONTRIBUTING.md">
+      <Filter>文档与许可\gsl</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\gsl\LICENSE">
+      <Filter>文档与许可\gsl</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\gsl\README.md">
+      <Filter>文档与许可\gsl</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\gsl\SECURITY.md">
+      <Filter>文档与许可\gsl</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\gsl\docs\headers.md">
+      <Filter>文档与许可\gsl\docs</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\registry\README.md">
+      <Filter>文档与许可\registry</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\alsoftrc.sample">
+      <Filter>资源与模板</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\config.h.in">
+      <Filter>资源与模板</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\config_backends.h.in">
+      <Filter>资源与模板</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\config_simd.h.in">
+      <Filter>资源与模板</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\libopenal.version">
+      <Filter>资源与模板</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\openal.pc.in">
+      <Filter>资源与模板</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\version.h.in">
+      <Filter>资源与模板</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\XCompile-Android.txt">
+      <Filter>资源与模板</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\XCompile.txt">
+      <Filter>资源与模板</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\build\.empty">
+      <Filter>资源与模板\build</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\configs\HRTF\alsoft.ini">
+      <Filter>资源与模板\configs\HRTF</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\configs\HRTF+WASAPI Exclusive\alsoft.ini">
+      <Filter>资源与模板\configs\HRTF+WASAPI Exclusive</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\configs\WASAPI Exclusive\alsoft.ini">
+      <Filter>资源与模板\configs\WASAPI Exclusive</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\docs\3D7.1.txt">
+      <Filter>资源与模板\docs</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\docs\ambdec.txt">
+      <Filter>资源与模板\docs</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\docs\ambisonics.txt">
+      <Filter>资源与模板\docs</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\docs\env-vars.txt">
+      <Filter>资源与模板\docs</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\docs\hrtf.txt">
+      <Filter>资源与模板\docs</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\fmt-11.2.0\doc\fmt.css">
+      <Filter>资源与模板\fmt-11.2.0\doc</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\fmt-11.2.0\doc\fmt.js">
+      <Filter>资源与模板\fmt-11.2.0\doc</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\fmt-11.2.0\doc\perf.svg">
+      <Filter>资源与模板\fmt-11.2.0\doc</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\fmt-11.2.0\doc\python-license.txt">
+      <Filter>资源与模板\fmt-11.2.0\doc</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\fmt-11.2.0\support\Android.mk">
+      <Filter>资源与模板\fmt-11.2.0\support</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\fmt-11.2.0\support\AndroidManifest.xml">
+      <Filter>资源与模板\fmt-11.2.0\support</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\fmt-11.2.0\support\build.gradle">
+      <Filter>资源与模板\fmt-11.2.0\support</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\fmt-11.2.0\support\C++.sublime-syntax">
+      <Filter>资源与模板\fmt-11.2.0\support</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\fmt-11.2.0\support\check-commits">
+      <Filter>资源与模板\fmt-11.2.0\support</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\fmt-11.2.0\support\mkdocs">
+      <Filter>资源与模板\fmt-11.2.0\support</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\fmt-11.2.0\support\Vagrantfile">
+      <Filter>资源与模板\fmt-11.2.0\support</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\fmt-11.2.0\support\bazel\.bazelversion">
+      <Filter>资源与模板\fmt-11.2.0\support\bazel</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\fmt-11.2.0\support\bazel\BUILD.bazel">
+      <Filter>资源与模板\fmt-11.2.0\support\bazel</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\fmt-11.2.0\support\bazel\MODULE.bazel">
+      <Filter>资源与模板\fmt-11.2.0\support\bazel</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\fmt-11.2.0\support\bazel\WORKSPACE.bazel">
+      <Filter>资源与模板\fmt-11.2.0\support\bazel</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\fmt-11.2.0\support\cmake\fmt.pc.in">
+      <Filter>资源与模板\fmt-11.2.0\support\cmake</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\gsl\CMakeSettings.json">
+      <Filter>资源与模板\gsl</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\gsl\GSL.natvis">
+      <Filter>资源与模板\gsl</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\gsl\ThirdPartyNotices.txt">
+      <Filter>资源与模板\gsl</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\gsl\include\gsl\algorithm">
+      <Filter>资源与模板\gsl\include\gsl</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\gsl\include\gsl\assert">
+      <Filter>资源与模板\gsl\include\gsl</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\gsl\include\gsl\byte">
+      <Filter>资源与模板\gsl\include\gsl</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\gsl\include\gsl\gsl">
+      <Filter>资源与模板\gsl\include\gsl</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\gsl\include\gsl\narrow">
+      <Filter>资源与模板\gsl\include\gsl</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\gsl\include\gsl\pointers">
+      <Filter>资源与模板\gsl\include\gsl</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\gsl\include\gsl\span">
+      <Filter>资源与模板\gsl\include\gsl</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\gsl\include\gsl\span_ext">
+      <Filter>资源与模板\gsl\include\gsl</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\gsl\include\gsl\util">
+      <Filter>资源与模板\gsl\include\gsl</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\gsl\include\gsl\zstring">
+      <Filter>资源与模板\gsl\include\gsl</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\hrtf\Default HRTF.mhr">
+      <Filter>资源与模板\hrtf</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\presets\3D7.1.ambdec">
+      <Filter>资源与模板\presets</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\presets\hex-quad.ambdec">
+      <Filter>资源与模板\presets</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\presets\hexagon.ambdec">
+      <Filter>资源与模板\presets</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\presets\itu5.1-nocenter.ambdec">
+      <Filter>资源与模板\presets</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\presets\itu5.1.ambdec">
+      <Filter>资源与模板\presets</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\presets\presets.txt">
+      <Filter>资源与模板\presets</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\presets\rectangle.ambdec">
+      <Filter>资源与模板\presets</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\presets\square.ambdec">
+      <Filter>资源与模板\presets</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\registry\xml\al.xml">
+      <Filter>资源与模板\registry\xml</Filter>
+    </None>
+    <None Include="openal-soft-1.25.2\utils\alsoft-config\mainwindow.ui">
+      <Filter>资源与模板\utils\alsoft-config</Filter>
+    </None>
+  </ItemGroup>
+</Project>

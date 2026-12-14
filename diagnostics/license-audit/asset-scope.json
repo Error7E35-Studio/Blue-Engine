@@ -1,0 +1,59 @@
+{
+  "source-sdk-2013-master/game/": {
+    "tracked_files": 1069,
+    "extensions": {
+      ".txt": 578,
+      ".cfg": 41,
+      ".lst": 9,
+      ".ain": 3,
+      ".vmt": 3,
+      ".res": 302,
+      ".vcs": 7,
+      ".inf": 1,
+      ".dt": 2,
+      ".vtf": 1,
+      ".bik": 1,
+      ".webm": 1,
+      ".cur": 38,
+      ".ttf": 14,
+      ".dat": 30,
+      ".bmp": 1,
+      ".icns": 1,
+      ".ico": 2,
+      ".gam": 1,
+      ".xsc": 1,
+      ".scr": 1,
+      ".wav": 2,
+      ".vdf": 6,
+      ".tga": 21,
+      ".kv": 1,
+      ".ttc": 1
+    }
+  },
+  "Blue Engine Core/bgfx/bgfx-master/examples/assets/": {
+    "tracked_files": 14,
+    "extensions": {
+      ".ninja": 2,
+      ".png": 9,
+      ".blend": 1,
+      ".jpg": 1,
+      ".exr": 1
+    }
+  },
+  "Blue Engine Core/bgfx/bgfx-master/examples/runtime/": {
+    "tracked_files": 1507,
+    "extensions": {
+      "(none)": 1,
+      ".ttf": 16,
+      ".otf": 1,
+      ".png": 6,
+      ".txt": 2,
+      ".jpg": 13,
+      ".plist": 3,
+      ".bin": 1418,
+      ".ktx": 13,
+      ".dds": 30,
+      ".pvr": 4
+    }
+  }
+}

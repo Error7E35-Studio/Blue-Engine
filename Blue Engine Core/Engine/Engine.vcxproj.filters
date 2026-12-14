@@ -1,0 +1,495 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003" ToolsVersion="4.0">
+  <ItemGroup>
+    <Filter Include="源文件">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;c++;cppm;ixx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="头文件">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;h++;hm;inl;inc;ipp;xsd</Extensions>
+    </Filter>
+    <Filter Include="资源文件">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="lib引用">
+      <UniqueIdentifier>{e2d31344-1cf8-4bef-ae32-55defce1deb7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="源文件\ECS">
+      <UniqueIdentifier>{DF82218B-7AC8-4B3D-9F50-067DD165D585}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="源文件\Jobs">
+      <UniqueIdentifier>{4CE1EE6F-B1AA-44EA-A89A-4B173E99F9D3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="头文件\ECS">
+      <UniqueIdentifier>{4F7EFA5B-6CB8-4F9B-A511-66148E892F29}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="头文件\Jobs">
+      <UniqueIdentifier>{D73E2B43-6B1A-4817-8335-30C5B4063600}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="CameraSystem.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="BlueEngine.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="BlueWindowGLFW.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="BlueEngineRuntime.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="BlueSpatialPartitionService.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="BlueVisibilityService.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="BlueBoxCastService.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="BlueGameHostService.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="CrashHandler.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="RendererSystem.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="ECS\BlueSystemScheduler.cpp">
+      <Filter>源文件\ECS</Filter>
+    </ClCompile>
+    <ClCompile Include="Jobs\BlueJobSystem.cpp">
+      <Filter>源文件\Jobs</Filter>
+    </ClCompile>
+    <ClCompile Include="VPhysicsJoltClient.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="BgfxAssetResources.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="BlueCueCatalogService.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="BlueModelAssetService.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="BlueSequenceAssetService.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="BlueFileIOService.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="BlueCaptionService.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="BlueSimulationClockService.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="BlueClientMessageService.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="BlueResourceCacheService.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="BlueTransmitService.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="BlueAudioService.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="BluePlatformInputService.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="BlueResourceQueueService.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="BlueServerControlService.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="BlueStaticPropService.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="BlueStreamService.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="BlueServerExtensionService.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="BlueSoundCueService.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="BlueStatsService.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="BlueClientToolsService.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="IRenderer.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="CameraTypes.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="CameraSystem.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="BlueEngineAPI.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="BlueWindowGLFW.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="CrashHandler.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="RenderAPI.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="RendererSystem.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="BspMesh.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="ECS\BlueECS.h">
+      <Filter>头文件\ECS</Filter>
+    </ClInclude>
+    <ClInclude Include="ECS\BlueEngineComponents.h">
+      <Filter>头文件\ECS</Filter>
+    </ClInclude>
+    <ClInclude Include="ECS\BlueSystemScheduler.h">
+      <Filter>头文件\ECS</Filter>
+    </ClInclude>
+    <ClInclude Include="Jobs\BlueJobSystem.h">
+      <Filter>头文件\Jobs</Filter>
+    </ClInclude>
+    <ClInclude Include="VPhysicsJoltClient.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="BlueEngineVersion.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="BlueRenderAssetAPI.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="RenderAssetTypes.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="BgfxAssetResources.h">
+      <Filter>源文件</Filter>
+    </ClInclude>
+    <ClInclude Include="BlueEntityAPI.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="BlueEntityTransformAPI.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="BlueEntitySnapshotAPI.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="BlueEntityBoundsAPI.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="BlueSpatialQueryAPI.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="BlueSpatialPartitionAPI.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="BlueVisibilityAPI.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="BlueBoxCastAPI.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="BlueGameHostAPI.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="BlueWorldServicesInternal.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="BlueEntitySpatialBoundsAPI.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="BlueRayQueryAPI.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="BlueHullQueryAPI.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="BluePhysicsTraceAPI.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="BlueWorldVolumeAPI.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="BlueWorldVolumeTraceAPI.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="BlueCueCatalogAPI.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="BlueModelAssetAPI.h">
+      <Filter>源文件</Filter>
+    </ClInclude>
+    <ClInclude Include="BlueSequenceAssetAPI.h">
+      <Filter>源文件</Filter>
+    </ClInclude>
+    <ClInclude Include="BlueFileIOAPI.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="BlueScreenNoticeInternal.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="BlueScreenNoticeAPI.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="BlueCaptionAPI.h">
+      <Filter>源文件</Filter>
+    </ClInclude>
+    <ClInclude Include="BlueSimulationClockAPI.h">
+      <Filter>源文件</Filter>
+    </ClInclude>
+    <ClInclude Include="BlueClientMessageAPI.h">
+      <Filter>源文件</Filter>
+    </ClInclude>
+    <ClInclude Include="BlueResourceCacheAPI.h">
+      <Filter>源文件</Filter>
+    </ClInclude>
+    <ClInclude Include="BlueTransmitAPI.h">
+      <Filter>源文件</Filter>
+    </ClInclude>
+    <ClInclude Include="BlueOpenALBackend.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="BlueAudioAPI.h">
+      <Filter>源文件</Filter>
+    </ClInclude>
+    <ClInclude Include="BluePlatformInputAPI.h">
+      <Filter>源文件</Filter>
+    </ClInclude>
+    <ClInclude Include="BlueResourceQueueAPI.h">
+      <Filter>源文件</Filter>
+    </ClInclude>
+    <ClInclude Include="BlueServerControlAPI.h">
+      <Filter>源文件</Filter>
+    </ClInclude>
+    <ClInclude Include="BlueStaticPropAPI.h">
+      <Filter>源文件</Filter>
+    </ClInclude>
+    <ClInclude Include="BlueAudioChannelAPI.h">
+      <Filter>源文件</Filter>
+    </ClInclude>
+    <ClInclude Include="BlueModelQueryAPI.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="BlueStreamAPI.h">
+      <Filter>源文件</Filter>
+    </ClInclude>
+    <ClInclude Include="BlueServerExtensionAPI.h">
+      <Filter>源文件</Filter>
+    </ClInclude>
+    <ClInclude Include="BlueSoundCueAPI.h">
+      <Filter>源文件</Filter>
+    </ClInclude>
+    <ClInclude Include="BlueStatsAPI.h">
+      <Filter>源文件</Filter>
+    </ClInclude>
+    <ClInclude Include="BlueEngineRuntime.h">
+      <Filter>源文件</Filter>
+    </ClInclude>
+    <ClInclude Include="BlueUIAudioAPI.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="BlueUIFontAPI.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="BlueUIAPI.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="BlueClientSceneAPI.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="BlueClientToolsAPI.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="BlueGraphicsDeviceAPI.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="BlueWaterRenderAPI.h">
+      <Filter>源文件</Filter>
+    </ClInclude>
+    <ClInclude Include="BlueClientConnectionAPI.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="BlueModelKindAPI.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="BlueModelRenderAPI.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="BlueSceneLightingInternal.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="BlueWorldRenderAPI.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <Library Include="..\lib\public\glfw3.lib">
+      <Filter>lib引用</Filter>
+    </Library>
+    <Library Include="..\lib\public\glfw3_mt.lib">
+      <Filter>lib引用</Filter>
+    </Library>
+    <Library Include="..\lib\public\glfw3dll.lib">
+      <Filter>lib引用</Filter>
+    </Library>
+    <Library Include="..\lib\public\bimg.lib">
+      <Filter>lib引用</Filter>
+    </Library>
+    <Library Include="..\lib\public\bimg_decode.lib">
+      <Filter>lib引用</Filter>
+    </Library>
+    <Library Include="..\lib\public\bimg_encode.lib">
+      <Filter>lib引用</Filter>
+    </Library>
+    <Library Include="..\lib\public\shaderbgfx.lib">
+      <Filter>lib引用</Filter>
+    </Library>
+    <Library Include="..\lib\public\bx.lib">
+      <Filter>lib引用</Filter>
+    </Library>
+    <Library Include="..\lib\public\VPhysics-Jolt.lib">
+      <Filter>lib引用</Filter>
+    </Library>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="cpp.hint" />
+    <None Include="BlueAudioChannels.inl">
+      <Filter>头文件</Filter>
+    </None>
+    <None Include="BlueModelQueries.inl">
+      <Filter>头文件</Filter>
+    </None>
+    <None Include="BlueModelQueryFunctions.inl">
+      <Filter>头文件</Filter>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="BlueClientHostService.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="BlueLifecycleService.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="BluePhysicsCatalogService.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="BlueProjectionService.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="BlueStringTableService.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="BlueClientHostAPI.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="BlueDebugOverlayAPI.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="BlueDeviceEventsAPI.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="BlueGraphicsAdapterAPI.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="BlueLifecycleAPI.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="BlueMaterialCatalogAPI.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="BluePhysicsCatalogAPI.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="BlueProjectionAPI.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="BlueRenderContextAPI.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="BlueStringTableAPI.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="BlueUIBitmapAPI.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="BlueUIInputAPI.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="BlueUIPlatformAPI.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="BlueUIResourcesAPI.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="BlueUISurfaceExtrasAPI.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="BlueUIHitAPI.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="BlueVideoSettings.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClInclude Include="BlueVideoSettingsAPI.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="BlueVideoSettingsInternal.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="BlueGraphicsPreference.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClInclude Include="BlueGraphicsPreferenceAPI.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="BlueRigidBodyAPI.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="BlueRigidPhysicsInternal.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClCompile Include="BlueRigidPhysicsService.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="..\..\game\Windows\shader_src\vs_world.sc" />
+    <None Include="..\..\game\Windows\shader_src\fs_world.sc" />
+    <None Include="..\..\game\Windows\shader_src\varying_world.def.sc" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="BlueRigidContactQueryAPI.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+  </ItemGroup>
+</Project>

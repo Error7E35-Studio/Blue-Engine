@@ -1,0 +1,9 @@
+# Blue offline platform compatibility
+
+This Bridge-owned module replaces the external Steam runtime for the current x64 local build. The output is named `steam_api64.dll` solely because the existing GameUI, input-system and game DLL import tables require that legacy name. It contains no Steam SDK implementation and loads no Steam client, overlay or networking service. No online interfaces, user handles, authentication, account identity, callbacks or matchmaking are provided. Initialization reports unavailable; local menus and the local game remain usable.
+
+`SteamInternal_ContextInit` follows the accessor storage layout documented in the local SDK's `steam_api_internal.h`, returning the zero-initialized interface/context slot. Legacy callback registration has no effect because no external platform exists. The private `BlueOfflinePlatform_ABIVersion` and `BlueOfflinePlatform_ConfigureLegacyUI` exports let Bridge verify the adapter and isolate the original menu's two platform mutex names to the current process. Only GameUI's `CreateMutexA` import is adapted; other imports and mutex names retain Windows behavior. This runtime adaptation does not modify the vendor DLL on disk.
+
+Build `OfflinePlatform.vcxproj` as Release/x64; it is included in `everything.sln`. Deploy its DLL/PDB together with Bridge. Do not deploy Valve's `steamclient64.dll`, `steam_api.dll`, `steamnetworkingsockets.dll` or `steamerrorreporter.exe` in this local runtime. Existing `|appid_*|` content mounts only locate already-installed game assets; they do not initialize a platform service. Asset content must still be available through normal SearchPaths.
+
+This compatibility surface is temporary. A future Blue platform service should expose Blue-owned capabilities and convert legacy requests in Bridge. Steam online services and Steam-backed HTML are unavailable in this build. The retained server-browser UI is an offline UI, not a working Internet server directory.

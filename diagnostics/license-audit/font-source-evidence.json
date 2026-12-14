@@ -1,0 +1,102 @@
+[
+  {
+    "font": "bleeding_cowboys.ttf",
+    "page": "https://www.dafont.com/bleeding-cowboys.font",
+    "archive_url": "https://dl.dafont.com/dl/?f=bleeding_cowboys",
+    "local_sha256": "5c827d55569edcb75bdd162479905f8290455388f3b51a2acc49a5f83a60b9fc",
+    "archive_sha256": "bd2516301e9a855dae7129137d7ad9a71ebee1aa19ac075c5ae697d101b59b98",
+    "font_entries": [
+      {
+        "name": "Bleeding_Cowboys.ttf",
+        "sha256": "5c827d55569edcb75bdd162479905f8290455388f3b51a2acc49a5f83a60b9fc",
+        "exact_local_match": true
+      }
+    ],
+    "text_entries": []
+  },
+  {
+    "font": "mias_scribblings.ttf",
+    "page": "https://www.dafont.com/mias-scribblings.font",
+    "archive_url": "https://dl.dafont.com/dl/?f=mias_scribblings",
+    "local_sha256": "7659152076df049a0a3229d59b197a354d1f9d53ab78d1819e28029481648375",
+    "archive_sha256": "fb3a3f940259493bc0ea83c346fce55102a661703dd00d1e909fe3f34a89441b",
+    "font_entries": [
+      {
+        "name": "MiasScribblings~.ttf",
+        "sha256": "7659152076df049a0a3229d59b197a354d1f9d53ab78d1819e28029481648375",
+        "exact_local_match": true
+      }
+    ],
+    "text_entries": [
+      {
+        "name": "README.txt",
+        "text": "Mia's Scribblings ~\r\nTrue Type Font for Windows\r\n\r\nThis font is free for all, but if used for commercial purposes, I would appreciate it if I could receive a copy of whatever it is used for. Or at the very least be acknowledged. Coz it is my font, y'know?\r\n\r\nAnyways, enjoy!\r\n\r\nAmelia McVinnie\r\nprincessmia89@gmail.com\r\n\r\np.s. If you are unsure how to install the font after unzipping this file, please go to this website http://support.microsoft.com/kb/314960.  It explains the steps much better than I ever could!"
+      }
+    ]
+  },
+  {
+    "font": "chp-fire.ttf",
+    "page": "https://www.dafont.com/cheap-fire.font",
+    "archive_url": "https://dl.dafont.com/dl/?f=cheap_fire",
+    "local_sha256": "c77551b2a6411bb20cfc01392a4f75a4576b99845b8220fa17e86bc4072bfa13",
+    "archive_sha256": "fa1e9377ba6e87ba54a4f31aae5cab84bea72ebb759e14eb47dd6b25ab28c654",
+    "font_entries": [
+      {
+        "name": "chp-fire.ttf",
+        "sha256": "c77551b2a6411bb20cfc01392a4f75a4576b99845b8220fa17e86bc4072bfa13",
+        "exact_local_match": true
+      }
+    ],
+    "text_entries": [
+      {
+        "name": "chp-fire.txt",
+        "text": "Cheap Fire 1.0\r\nTruetype font by Cheap Type.\r\nCopyright,1998 - Richard D. Collins\r\nEmail: delevan@iland.net\r\n\r\nYou are free to use this font providing the following:\r\n\r\nThis text file is included in the archive.\r\nThis font is not to be included in any CD collection without my permission.\r\nNo modifications to this font without my permisson.\r\nIf this font is to be included on any online, or Web collections, please contact me first.\r\n\r\nRick Collins - May,1998\r\nCheap Type\r\nhttp://www.iland.net/~delevan/\r\ndelevan@iland.net"
+      }
+    ]
+  },
+  {
+    "font": "ruritania.ttf",
+    "page": "https://www.dafont.com/ruritania.font",
+    "archive_url": "https://dl.dafont.com/dl/?f=ruritania",
+    "local_sha256": "bcb5c7e45fb2570a138117adcc643befa91addbf12d3d89c6ee872d6fa753d4a",
+    "archive_sha256": "5cd2a5269145cc41fe001cccd5248be3779bb18949373f7a430548c418c8643b",
+    "font_entries": [
+      {
+        "name": "Ruritania.ttf",
+        "sha256": "bcb5c7e45fb2570a138117adcc643befa91addbf12d3d89c6ee872d6fa753d4a",
+        "exact_local_match": true
+      },
+      {
+        "name": "Ruritania-Outline.ttf",
+        "sha256": "a4ac66049a490c870f35839ab278fa6dfc8e418fffd0f7b852f060b6104268c5",
+        "exact_local_match": false
+      }
+    ],
+    "text_entries": []
+  },
+  {
+    "font": "visitor1.ttf",
+    "page": "https://www.dafont.com/visitor.font",
+    "archive_url": "https://dl.dafont.com/dl/?f=visitor",
+    "local_sha256": "94777124c6d6d76938178e7178f04441d34e9cdf8b777073a10069dc64a3bcff",
+    "archive_sha256": "cd63de4f3f68b0be6eb7b27e3c9e1ff78da41dae1a0fc69d29da07498c70010e",
+    "font_entries": [
+      {
+        "name": "visitor2.ttf",
+        "sha256": "48ccd009dfe6a07223cc3571dc906acea1a255e67c72a121ced1b5071fbb06bb",
+        "exact_local_match": false
+      },
+      {
+        "name": "visitor1.ttf",
+        "sha256": "94777124c6d6d76938178e7178f04441d34e9cdf8b777073a10069dc64a3bcff",
+        "exact_local_match": true
+      }
+    ],
+    "text_entries": [
+      {
+        "name": "visitor.txt",
+        "text": "______________________________\r\nVisitor  Created by Brian Kent\r\n¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯\r\n\r\nThanks for Downloading Visitor.\r\n\r\n-Visitor TT1   [.ttf]\r\n-Visitor TT2   [.ttf]\r\n-Visitor [7pt] [.fon]\r\n\r\n  'Visitor.fon' is a Windows Bitmap Font (.fon).  This font is best\r\nused at 7pt.  To use it at larger point sizes (for images), try using\r\na graphics program like Photo Shop, Paint Shop Pro, or the Paint\r\nprogram that comes with Windows.  Type out your text at the recommended\r\npoint size [7pt], then resize the image.   Set the color mode to 256\r\nor 2 colors so the edges don't get blured when resizing, then after you\r\nhave the text to the size that you want, then change back to a higher\r\ncolor mode and edit the image.\r\n\r\n  For programs that don't show Bitmap Fonts in the Font Selector, you\r\nmay be able to get the font to work by typing in:\r\nvisitor -brk-\r\n\r\n  The TTF versions were created different ways.  TT1 was created from\r\nwithin FontLab and TT2 was created in Illustrator then imported into\r\nFontLab.  I didn't know which one to include so I just included both.\r\n\r\n\r\nIf you have any questions or comments, you can e-mail me at\r\nkentpw@norwich.net\r\n\r\nYou can visit my Homepage <ÆNIGMA GAMES & FONTS> at\r\nhttp://www.aenigmafonts.com/\r\n\r\n____________\r\n!!! NOTE !!!\r\n¯¯¯¯¯¯¯¯¯¯¯¯\r\nThis font has been updated!  I've edited the (BRK) in the font name\r\nto just BRK.  It seems that Adobe Illustrator and web pages with CSS\r\ndon't like fonts with ( and ) in their name.\r\n\r\n________________\r\nINSTALLING FONTS\r\n¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯\r\n  There's a couple of ways to install Fonts. The 'easy' way to\r\ninstall fonts is to just Unzip/place the font file(s) into your\r\nWindows\\Fonts directory (I always use this method). If you're unable\r\nto do it the 'easy' way, then try to do it this way (for Windows\r\n95/98/NT):\r\n\r\n1] Unzip the Font(s) to a folder (or somewhere, just remember where\r\nyou unzipped it) on your Computer.\r\n\r\n2] Next, click on the START button, then select SETTINGS then\r\nCONTROL PANEL.\r\n\r\n3] When the Control Panel Window pops up, Double Click on FONTS.\r\n\r\n4] When the FONTS window pops up, select File then Install New Font...\r\n\r\n5] A Add Fonts window will pop up, just go to the folder that you\r\nunzipped the Font(s) to, select the Font(s) and then click on OK.\r\nNow the Font(s) are installed.\r\n\r\n  Now you can use the Font(s) in programs the utilize Fonts.  Make\r\nsure that you install the font(s) first, then open up your apps\r\n(so the app will recognize the font).    Sometimes you'll have to\r\nwait until you computer 'auto-refreshes' for programs to recognize\r\nfonts (Windows is sometimes slow to do that).  You can refresh your\r\ncomputer quicker by going into Windows Explorer -or- My Computer and\r\npress F5 (or in the menubar select VIEW then REFRESH).\r\n\r\n\r\n__________\r\nDISCLAIMER\r\n¯¯¯¯¯¯¯¯¯¯\r\n-The font(s) in this zip file were created by me (Brian Kent).  All\r\nof my Fonts are Freeware, you can use them any way you want to\r\n(Personal use, Commercial use, or whatever).\r\n\r\n-If you have a Font related site and would like to offer my fonts on\r\nyour site, go right ahead. All I ask is that you keep this text file\r\nintact with the Font.\r\n\r\n-You may not Sell or Distribute my Fonts for profit or alter them in\r\nany way without asking me first.  [e-mail -  kentpw@norwich.net]"
+      }
+    ]
+  }
+]

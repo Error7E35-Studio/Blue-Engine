@@ -1,0 +1,21 @@
+//-----------------------------------------------------------------------------
+// VPhysics-Jolt projects required by the public Source SDK 2013 MP x64 build.
+// Source SDK 2013 MP x64 公开版本所需的 VPhysics-Jolt 工程集合。
+//
+// The upstream mini-source-sdk group also names internal tier projects. This
+// workspace consumes the matching x64 tier libraries shipped in lib/public/x64,
+// so only buildable Jolt projects are listed here.
+// 上游 mini-source-sdk 组还引用内部 tier 工程；本工作区使用
+// lib/public/x64 中随 SDK 提供的对应库，因此这里只列出可构建的 Jolt 工程。
+//-----------------------------------------------------------------------------
+
+$Group "jolt_sdk2013"
+{
+	"joltphysics_avx2"
+	"joltphysics_sse42"
+	"joltphysics_sse2"
+	"vphysics_jolt_avx2"
+	"vphysics_jolt_sse42"
+	"vphysics_jolt_sse2"
+	"vphysics_wrapper_external"
+}

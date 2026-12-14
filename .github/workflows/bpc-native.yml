@@ -1,0 +1,54 @@
+# Copyright (c) 2026 Error7E35 Studio
+# See the repository LICENSE.txt for Blue Engine licensing terms.
+name: BPC native Linux and macOS
+on:
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - 'tools/bpc/**'
+      - '.github/workflows/bpc-native.yml'
+permissions:
+  contents: read
+jobs:
+  native:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-24.04, macos-15, macos-15-intel]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install Linux Qt 5 development packages
+        if: runner.os == 'Linux'
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y qtbase5-dev qtbase5-dev-tools libgl1-mesa-dev xvfb xauth
+      - name: Install macOS Qt 5 development packages
+        if: runner.os == 'macOS'
+        run: |
+          brew install qt@5
+          echo "CMAKE_PREFIX_PATH=$(brew --prefix qt@5)" >> "$GITHUB_ENV"
+          echo "$(brew --prefix qt@5)/bin" >> "$GITHUB_PATH"
+      - name: Build BPC only
+        run: |
+          cmake -S tools/bpc -B build/bpc-native -DCMAKE_BUILD_TYPE=Release
+          cmake --build build/bpc-native --parallel 4
+          ctest --test-dir build/bpc-native --output-on-failure
+      - name: Stage native package
+        run: sh tools/bpc/scripts/package-unix.sh build/bpc-native build/bpc-packages
+      - name: Run installed Linux GUI and CLI
+        if: runner.os == 'Linux'
+        run: |
+          stage="build/bpc-packages/$(cat build/bpc-native/bpc-package-name.txt)"
+          xvfb-run -a python3 tools/bpc/tests/native_smoke.py --cli "$stage/bin/bpc-cli" --gui "$stage/bin/bpc" --preview build/bpc-native/native-preview.png
+      - name: Run installed macOS bundle and CLI launcher
+        if: runner.os == 'macOS'
+        run: |
+          stage="build/bpc-packages/$(cat build/bpc-native/bpc-package-name.txt)"
+          python3 tools/bpc/tests/native_smoke.py --cli "$stage/bin/bpc-cli" --gui "$stage/BPC.app/Contents/MacOS/BPC" --preview build/bpc-native/native-preview.png
+      - uses: actions/upload-artifact@v4
+        with:
+          name: bpc-${{ matrix.os }}
+          path: |
+            build/bpc-packages/*.tar.gz
+            build/bpc-native/native-preview.png

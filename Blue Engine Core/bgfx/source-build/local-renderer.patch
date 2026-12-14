@@ -1,0 +1,184 @@
+diff --git a/src/renderer_d3d11.cpp b/src/renderer_d3d11.cpp
+index d9cbc558..49684ef7 100644
+--- a/src/renderer_d3d11.cpp
++++ b/src/renderer_d3d11.cpp
+@@ -2651,13 +2651,22 @@ namespace bgfx { namespace d3d11
+ 			setShaderUniform(_flags, _regIndex, _val, _numRegs);
+ 		}
+ 
++		// 中文：上传发生变化的 DX11 顶点与像素着色器常量。
++// English: Upload changed DX11 vertex and fragment constants.
+ 		void commitShaderConstants()
+ 		{
+ 			if (0 < m_vsChanges)
+ 			{
+ 				if (NULL != m_currentProgram->m_vsh->m_buffer)
+ 				{
+-					m_deviceCtx->UpdateSubresource(m_currentProgram->m_vsh->m_buffer, 0, 0, m_vsScratch, 0, 0);
++					m_deviceCtx->UpdateSubresource(
++						m_currentProgram->m_vsh->m_buffer,
++						0,
++						0,
++						m_vsScratch,
++						0,
++						0
++					);
+ 				}
+ 
+ 				m_vsChanges = 0;
+@@ -2667,7 +2676,14 @@ namespace bgfx { namespace d3d11
+ 			{
+ 				if (NULL != m_currentProgram->m_fsh->m_buffer)
+ 				{
+-					m_deviceCtx->UpdateSubresource(m_currentProgram->m_fsh->m_buffer, 0, 0, m_fsScratch, 0, 0);
++					m_deviceCtx->UpdateSubresource(
++						m_currentProgram->m_fsh->m_buffer,
++						0,
++						0,
++						m_fsScratch,
++						0,
++						0
++					);
+ 				}
+ 
+ 				m_fsChanges = 0;
+diff --git a/src/renderer_d3d12.cpp b/src/renderer_d3d12.cpp
+index 68d01c56..d0acecd9 100644
+--- a/src/renderer_d3d12.cpp
++++ b/src/renderer_d3d12.cpp
+@@ -2547,7 +2547,14 @@ namespace bgfx { namespace d3d12
+ 			};
+ 			m_commandList->SetDescriptorHeaps(BX_COUNTOF(heaps), heaps);
+ 			m_commandList->SetGraphicsRootConstantBufferView(RenderRp::CBV, gpuAddress);
+-			m_commandList->SetGraphicsRootConstantBufferView(RenderRp::CBF, gpuAddress + m_program[_blitter.m_program.idx].m_vsh->m_size);
++			// 中文：像素常量地址与上传时的对齐偏移一致。
++			// English: Match the aligned fragment constant upload offset.
++			m_commandList->SetGraphicsRootConstantBufferView(
++				RenderRp::CBF,
++				gpuAddress + shaderConstantStride(
++					m_program[_blitter.m_program.idx].m_vsh->m_size
++				)
++			);
+ 
+ 			TextureD3D12& texture = m_textures[_blitter.m_texture.idx];
+ 			const uint32_t samplerFlags[] = { uint32_t(texture.m_flags & BGFX_SAMPLER_BITS_MASK) };
+@@ -2925,25 +2932,69 @@ namespace bgfx { namespace d3d12
+ 			setShaderUniform(_flags, _regIndex, _val, _numRegs);
+ 		}
+ 
+-		void commitShaderConstants(ProgramHandle _program, D3D12_GPU_VIRTUAL_ADDRESS& _gpuAddress)
++		// 中文：每个阶段的常量空间独立按 256 字节对齐。
++		// English: Align each stage's constant storage to 256 bytes.
++		static uint32_t shaderConstantStride(uint32_t size)
++		{
++			const uint32_t alignment =
++				D3D12_CONSTANT_BUFFER_DATA_PLACEMENT_ALIGNMENT;
++
++			return bx::alignUp(
++				size == 0 ? alignment : size,
++				alignment
++			);
++		}
++
++		void commitShaderConstants(
++			ProgramHandle _program,
++			D3D12_GPU_VIRTUAL_ADDRESS& _gpuAddress)
+ 		{
+ 			const ProgramD3D12& program = m_program[_program.idx];
+-			uint32_t total = bx::strideAlign(0
+-				+ program.m_vsh->m_size
+-				+ (NULL != program.m_fsh ? program.m_fsh->m_size : 0)
+-				, D3D12_CONSTANT_BUFFER_DATA_PLACEMENT_ALIGNMENT
++
++			const uint32_t vertexSize = program.m_vsh->m_size;
++
++			// 中文：没有像素着色器时，像素常量大小为零。
++			// English: No fragment shader means no fragment constants.
++			uint32_t fragmentSize = 0;
++
++			if (program.m_fsh != nullptr)
++			{
++				fragmentSize = program.m_fsh->m_size;
++			}
++
++			const uint32_t vertexStride =
++				shaderConstantStride(vertexSize);
++
++			const uint32_t fragmentStride =
++				shaderConstantStride(fragmentSize);
++
++			const uint32_t total = vertexStride + fragmentStride;
++
++			uint8_t* data = static_cast<uint8_t*>(
++				m_scratchBuffer[m_backBufferColorIdx].allocCbv(
++					_gpuAddress,
++					total
++				)
+ 				);
+-			uint8_t* data = (uint8_t*)m_scratchBuffer[m_backBufferColorIdx].allocCbv(_gpuAddress, total);
+ 
++			// 中文：清空常量区及填充区。
++			// English: Clear constants and padding.
++			bx::memSet(data, 0, total);
++
++			if (vertexSize != 0)
+ 			{
+-				uint32_t size = program.m_vsh->m_size;
+-				bx::memCopy(data, m_vsScratch, size);
+-				data += size;
++				bx::memCopy(data, m_vsScratch, vertexSize);
+ 			}
+ 
+-			if (NULL != program.m_fsh)
++			if (fragmentSize != 0)
+ 			{
+-				bx::memCopy(data, m_fsScratch, program.m_fsh->m_size);
++				// 中文：像素常量从对齐后的偏移开始。
++				// English: Use the aligned fragment offset.
++				bx::memCopy(
++					data + vertexStride,
++					m_fsScratch,
++					fragmentSize
++				);
+ 			}
+ 		}
+ 
+@@ -3622,8 +3673,18 @@ namespace bgfx { namespace d3d12
+ 			else
+ 			{
+ 				desc.NumRenderTargets = 1;
+-				desc.RTVFormats[0] = DXGI_FORMAT_R8G8B8A8_UNORM;
+-				desc.DSVFormat     = DXGI_FORMAT_D24_UNORM_S8_UINT;
++
++				// 中文：管线颜色格式与主窗口实际 RTV 格式一致。
++				// English: Match the main-window render target view format.
++				desc.RTVFormats[0] =
++					(m_resolution.reset & BGFX_RESET_SRGB_BACKBUFFER)
++					? s_textureFormat[m_resolution.formatColor].m_fmtSrgb
++					: s_textureFormat[m_resolution.formatColor].m_fmt;
++
++				// 中文：管线深度格式与实际配置一致。
++				// English: Match the configured depth/stencil format.
++				desc.DSVFormat =
++					s_textureFormat[m_resolution.formatDepthStencil].m_fmtDsv;
+ 			}
+ 
+ 			desc.SampleDesc = m_scd.sampleDesc;
+@@ -7658,7 +7719,16 @@ namespace bgfx { namespace d3d12
+ 						commitShaderConstants(key.m_program, gpuAddress);
+ 					}
+ 
+-					uint32_t numIndices        = m_batch.draw(m_commandList, gpuAddress, gpuAddress + m_program[currentProgram.idx].m_vsh->m_size, draw);
++					// 中文：普通绘制使用相同的像素常量对齐偏移。
++// English: Use the same aligned fragment constant offset.
++					uint32_t numIndices = m_batch.draw(
++						m_commandList,
++						gpuAddress,
++						gpuAddress + shaderConstantStride(
++							m_program[currentProgram.idx].m_vsh->m_size
++						),
++						draw
++					);
+ 					uint32_t numPrimsSubmitted = numIndices / prim.m_div - prim.m_sub;
+ 					uint32_t numPrimsRendered  = numPrimsSubmitted*draw.m_numInstances;
+ 

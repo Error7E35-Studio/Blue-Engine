@@ -1,0 +1,40 @@
+{
+  "directories": {
+    "Documents/bin": {
+      "absolute_path": "C:\\Users\\SB\\Documents\\Windows\\bin",
+      "all_files": 344,
+      "examined_binaries_and_symbols": 168,
+      "named_notices": [],
+      "decisions": {
+        "排除待授权": 118,
+        "核对项目构建来源": 11,
+        "排除开发物": 17,
+        "补随包许可并核对来源": 12,
+        "补许可证及对应源码": 6,
+        "改用官方发行件": 3,
+        "核对官方再分发件": 1
+      },
+      "prior_hash_matches": 94,
+      "errors": []
+    },
+    "rnu/Windows": {
+      "absolute_path": "C:\\Users\\SB\\Desktop\\Blue Engine\\rnu\\Windows",
+      "all_files": 493,
+      "examined_binaries_and_symbols": 178,
+      "named_notices": [],
+      "decisions": {
+        "核对项目构建来源": 15,
+        "排除开发物": 20,
+        "排除待授权": 121,
+        "补随包许可并核对来源": 12,
+        "补许可证及对应源码": 5,
+        "改用官方发行件": 3,
+        "核对官方再分发件": 2
+      },
+      "prior_hash_matches": 103,
+      "errors": []
+    }
+  },
+  "unique_hashes": 198,
+  "hashes_in_both_roots": 140
+}

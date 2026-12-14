@@ -1,0 +1,1677 @@
+{
+  "date": "2026-12-14",
+  "windows_bpc_packages": [
+    {
+      "path": "tools/bpc/dist/bpc-qt-amd64",
+      "files": [
+        "bpc-cli.exe",
+        "bpc.exe",
+        "PACKAGE.txt",
+        "platforms/qwindows.dll",
+        "qt.conf",
+        "Qt5Core.dll",
+        "Qt5Gui.dll",
+        "Qt5Widgets.dll",
+        "Qt5Xml.dll",
+        "README.md"
+      ],
+      "notice_paths": [],
+      "qt_payload": [
+        {
+          "path": "tools/bpc/dist/bpc-qt-amd64/platforms/qwindows.dll",
+          "bytes": 1477104,
+          "sha256": "3333ba244c97264e3bd19db5953efa80a6e47aaced9d337ac3287ec718162b85",
+          "tracked": false,
+          "local_qt_input": "_deps/bpc-qt/5.15.2/msvc2019_64/plugins/platforms/qwindows.dll",
+          "matches_local_input": true
+        },
+        {
+          "path": "tools/bpc/dist/bpc-qt-amd64/Qt5Core.dll",
+          "bytes": 6023664,
+          "sha256": "8d2ff4ce9096ddccc4f4cd62c2e41fc854cfd1b0d6e8d296645a7f5fd4ae565a",
+          "tracked": false,
+          "local_qt_input": "_deps/bpc-qt/5.15.2/msvc2019_64/bin/Qt5Core.dll",
+          "matches_local_input": true
+        },
+        {
+          "path": "tools/bpc/dist/bpc-qt-amd64/Qt5Gui.dll",
+          "bytes": 7008240,
+          "sha256": "5e7d2d41b8b92a880e83b8cc0ca173f5da61218604186196787ee1600956be1e",
+          "tracked": false,
+          "local_qt_input": "_deps/bpc-qt/5.15.2/msvc2019_64/bin/Qt5Gui.dll",
+          "matches_local_input": true
+        },
+        {
+          "path": "tools/bpc/dist/bpc-qt-amd64/Qt5Widgets.dll",
+          "bytes": 5498352,
+          "sha256": "3788c669d4b645e5a576de9fc77fca776bf516d43c89143dc2ca28291ba14358",
+          "tracked": false,
+          "local_qt_input": "_deps/bpc-qt/5.15.2/msvc2019_64/bin/Qt5Widgets.dll",
+          "matches_local_input": true
+        },
+        {
+          "path": "tools/bpc/dist/bpc-qt-amd64/Qt5Xml.dll",
+          "bytes": 213488,
+          "sha256": "ebdf91f0310ab67a79abd2385fa428205856f81e3a753e6e47c31d5946ddd590",
+          "tracked": false,
+          "local_qt_input": "_deps/bpc-qt/5.15.2/msvc2019_64/bin/Qt5Xml.dll",
+          "matches_local_input": true
+        }
+      ]
+    },
+    {
+      "path": "tools/bpc/dist/bpc-qt-amd64-native",
+      "files": [
+        "bpc-cli.exe",
+        "bpc.exe",
+        "NATIVE.md",
+        "PACKAGE.txt",
+        "platforms/qwindows.dll",
+        "qt.conf",
+        "Qt5Core.dll",
+        "Qt5Gui.dll",
+        "Qt5Widgets.dll",
+        "Qt5Xml.dll",
+        "README.md"
+      ],
+      "notice_paths": [],
+      "qt_payload": [
+        {
+          "path": "tools/bpc/dist/bpc-qt-amd64-native/platforms/qwindows.dll",
+          "bytes": 1477104,
+          "sha256": "3333ba244c97264e3bd19db5953efa80a6e47aaced9d337ac3287ec718162b85",
+          "tracked": false,
+          "local_qt_input": "_deps/bpc-qt/5.15.2/msvc2019_64/plugins/platforms/qwindows.dll",
+          "matches_local_input": true
+        },
+        {
+          "path": "tools/bpc/dist/bpc-qt-amd64-native/Qt5Core.dll",
+          "bytes": 6023664,
+          "sha256": "8d2ff4ce9096ddccc4f4cd62c2e41fc854cfd1b0d6e8d296645a7f5fd4ae565a",
+          "tracked": false,
+          "local_qt_input": "_deps/bpc-qt/5.15.2/msvc2019_64/bin/Qt5Core.dll",
+          "matches_local_input": true
+        },
+        {
+          "path": "tools/bpc/dist/bpc-qt-amd64-native/Qt5Gui.dll",
+          "bytes": 7008240,
+          "sha256": "5e7d2d41b8b92a880e83b8cc0ca173f5da61218604186196787ee1600956be1e",
+          "tracked": false,
+          "local_qt_input": "_deps/bpc-qt/5.15.2/msvc2019_64/bin/Qt5Gui.dll",
+          "matches_local_input": true
+        },
+        {
+          "path": "tools/bpc/dist/bpc-qt-amd64-native/Qt5Widgets.dll",
+          "bytes": 5498352,
+          "sha256": "3788c669d4b645e5a576de9fc77fca776bf516d43c89143dc2ca28291ba14358",
+          "tracked": false,
+          "local_qt_input": "_deps/bpc-qt/5.15.2/msvc2019_64/bin/Qt5Widgets.dll",
+          "matches_local_input": true
+        },
+        {
+          "path": "tools/bpc/dist/bpc-qt-amd64-native/Qt5Xml.dll",
+          "bytes": 213488,
+          "sha256": "ebdf91f0310ab67a79abd2385fa428205856f81e3a753e6e47c31d5946ddd590",
+          "tracked": false,
+          "local_qt_input": "_deps/bpc-qt/5.15.2/msvc2019_64/bin/Qt5Xml.dll",
+          "matches_local_input": true
+        }
+      ]
+    },
+    {
+      "path": "tools/bpc/dist/bpc-qt-x86",
+      "files": [
+        "bpc-cli.exe",
+        "bpc.exe",
+        "NATIVE.md",
+        "PACKAGE.txt",
+        "platforms/qwindows.dll",
+        "qt.conf",
+        "Qt5Core.dll",
+        "Qt5Gui.dll",
+        "Qt5Widgets.dll",
+        "Qt5Xml.dll",
+        "README.md"
+      ],
+      "notice_paths": [],
+      "qt_payload": [
+        {
+          "path": "tools/bpc/dist/bpc-qt-x86/platforms/qwindows.dll",
+          "bytes": 1219568,
+          "sha256": "4d1eaf41136ac3faefb76f5cf2efe8e7f8a11fd6a943a8b11f2f2a8be5cfe19b",
+          "tracked": false,
+          "local_qt_input": "_deps/bpc-qt/5.15.2/msvc2019/plugins/platforms/qwindows.dll",
+          "matches_local_input": true
+        },
+        {
+          "path": "tools/bpc/dist/bpc-qt-x86/Qt5Core.dll",
+          "bytes": 5381616,
+          "sha256": "4f8dc460162407cfccb1be6ef9cce45c4449de838aeffa3fd33378f01a3f9cc4",
+          "tracked": false,
+          "local_qt_input": "_deps/bpc-qt/5.15.2/msvc2019/bin/Qt5Core.dll",
+          "matches_local_input": true
+        },
+        {
+          "path": "tools/bpc/dist/bpc-qt-x86/Qt5Gui.dll",
+          "bytes": 5894128,
+          "sha256": "80016776efea2b2a838c3ffa4c82e5f146baff68c36073c0c34668809d1c4297",
+          "tracked": false,
+          "local_qt_input": "_deps/bpc-qt/5.15.2/msvc2019/bin/Qt5Gui.dll",
+          "matches_local_input": true
+        },
+        {
+          "path": "tools/bpc/dist/bpc-qt-x86/Qt5Widgets.dll",
+          "bytes": 4459504,
+          "sha256": "600285754e7eee7239b9d252dbed5c9d2c9c4c432751b8953dcb2e8b45e0408a",
+          "tracked": false,
+          "local_qt_input": "_deps/bpc-qt/5.15.2/msvc2019/bin/Qt5Widgets.dll",
+          "matches_local_input": true
+        },
+        {
+          "path": "tools/bpc/dist/bpc-qt-x86/Qt5Xml.dll",
+          "bytes": 174576,
+          "sha256": "d1de30f5e7247b0a945839028e78d8e91c79b234da33735466040ccb9deddb44",
+          "tracked": false,
+          "local_qt_input": "_deps/bpc-qt/5.15.2/msvc2019/bin/Qt5Xml.dll",
+          "matches_local_input": true
+        }
+      ]
+    }
+  ],
+  "mac_bpc_validation_source_zip": {
+    "path": "tools/bpc/dist/BPC-Mac-validation.zip",
+    "bytes": 269180,
+    "sha256": "5f1434ad3d564761c6642d81be84a52e4d1e80ba36041eea8171e9d83e90980d",
+    "tracked": false,
+    "entries": 114,
+    "notice_paths": [],
+    "sdk_entries": [
+      "BPC-Mac-validation/source-sdk-2013-master/src/fgdlib/fgdlib_win64.vcxproj",
+      "BPC-Mac-validation/source-sdk-2013-master/src/fgdlib/fgdlib_win64.vcxproj.filters",
+      "BPC-Mac-validation/source-sdk-2013-master/src/game/client/client_win64_hl2mp.vcxproj",
+      "BPC-Mac-validation/source-sdk-2013-master/src/game/client/client_win64_hl2mp.vcxproj.filters",
+      "BPC-Mac-validation/source-sdk-2013-master/src/game/server/server_win64_hl2mp.vcxproj",
+      "BPC-Mac-validation/source-sdk-2013-master/src/game/server/server_win64_hl2mp.vcxproj.filters",
+      "BPC-Mac-validation/source-sdk-2013-master/src/materialsystem/stdshaders/game_shader_generic_example_win64_hl2mp.vcxproj",
+      "BPC-Mac-validation/source-sdk-2013-master/src/materialsystem/stdshaders/game_shader_generic_example_win64_hl2mp.vcxproj.filters",
+      "BPC-Mac-validation/source-sdk-2013-master/src/mathlib/mathlib_win64.vcxproj",
+      "BPC-Mac-validation/source-sdk-2013-master/src/mathlib/mathlib_win64.vcxproj.filters",
+      "BPC-Mac-validation/source-sdk-2013-master/src/raytrace/raytrace_win64.vcxproj",
+      "BPC-Mac-validation/source-sdk-2013-master/src/raytrace/raytrace_win64.vcxproj.filters",
+      "BPC-Mac-validation/source-sdk-2013-master/src/tier1/tier1_win64.vcxproj",
+      "BPC-Mac-validation/source-sdk-2013-master/src/tier1/tier1_win64.vcxproj.filters",
+      "BPC-Mac-validation/source-sdk-2013-master/src/utils/captioncompiler/captioncompiler_win64.vcxproj",
+      "BPC-Mac-validation/source-sdk-2013-master/src/utils/captioncompiler/captioncompiler_win64.vcxproj.filters",
+      "BPC-Mac-validation/source-sdk-2013-master/src/utils/glview/glview_win64.vcxproj",
+      "BPC-Mac-validation/source-sdk-2013-master/src/utils/glview/glview_win64.vcxproj.filters",
+      "BPC-Mac-validation/source-sdk-2013-master/src/utils/height2normal/height2normal_win64.vcxproj",
+      "BPC-Mac-validation/source-sdk-2013-master/src/utils/height2normal/height2normal_win64.vcxproj.filters",
+      "BPC-Mac-validation/source-sdk-2013-master/src/utils/motionmapper/motionmapper_win64.vcxproj",
+      "BPC-Mac-validation/source-sdk-2013-master/src/utils/motionmapper/motionmapper_win64.vcxproj.filters",
+      "BPC-Mac-validation/source-sdk-2013-master/src/utils/qc_eyes/qc_eyes_win64.vcxproj",
+      "BPC-Mac-validation/source-sdk-2013-master/src/utils/qc_eyes/qc_eyes_win64.vcxproj.filters",
+      "BPC-Mac-validation/source-sdk-2013-master/src/utils/serverplugin_sample/serverplugin_empty_win64.vcxproj",
+      "BPC-Mac-validation/source-sdk-2013-master/src/utils/serverplugin_sample/serverplugin_empty_win64.vcxproj.filters",
+      "BPC-Mac-validation/source-sdk-2013-master/src/utils/tgadiff/tgadiff_win64.vcxproj",
+      "BPC-Mac-validation/source-sdk-2013-master/src/utils/tgadiff/tgadiff_win64.vcxproj.filters",
+      "BPC-Mac-validation/source-sdk-2013-master/src/utils/vbsp/vbsp_win64.vcxproj",
+      "BPC-Mac-validation/source-sdk-2013-master/src/utils/vbsp/vbsp_win64.vcxproj.filters",
+      "BPC-Mac-validation/source-sdk-2013-master/src/utils/vice/vice_win64.vcxproj",
+      "BPC-Mac-validation/source-sdk-2013-master/src/utils/vice/vice_win64.vcxproj.filters",
+      "BPC-Mac-validation/source-sdk-2013-master/src/utils/vrad/vrad_dll_win64.vcxproj",
+      "BPC-Mac-validation/source-sdk-2013-master/src/utils/vrad/vrad_dll_win64.vcxproj.filters",
+      "BPC-Mac-validation/source-sdk-2013-master/src/utils/vrad_launcher/vrad_launcher_win64.vcxproj",
+      "BPC-Mac-validation/source-sdk-2013-master/src/utils/vrad_launcher/vrad_launcher_win64.vcxproj.filters",
+      "BPC-Mac-validation/source-sdk-2013-master/src/utils/vtf2tga/vtf2tga_win64.vcxproj",
+      "BPC-Mac-validation/source-sdk-2013-master/src/utils/vtf2tga/vtf2tga_win64.vcxproj.filters",
+      "BPC-Mac-validation/source-sdk-2013-master/src/utils/vtfdiff/vtfdiff_win64.vcxproj",
+      "BPC-Mac-validation/source-sdk-2013-master/src/utils/vtfdiff/vtfdiff_win64.vcxproj.filters",
+      "BPC-Mac-validation/source-sdk-2013-master/src/utils/vvis/vvis_dll_win64.vcxproj",
+      "BPC-Mac-validation/source-sdk-2013-master/src/utils/vvis/vvis_dll_win64.vcxproj.filters",
+      "BPC-Mac-validation/source-sdk-2013-master/src/utils/vvis_launcher/vvis_launcher_win64.vcxproj",
+      "BPC-Mac-validation/source-sdk-2013-master/src/utils/vvis_launcher/vvis_launcher_win64.vcxproj.filters",
+      "BPC-Mac-validation/source-sdk-2013-master/src/vgui2/matsys_controls/matsys_controls_win64.vcxproj",
+      "BPC-Mac-validation/source-sdk-2013-master/src/vgui2/matsys_controls/matsys_controls_win64.vcxproj.filters",
+      "BPC-Mac-validation/source-sdk-2013-master/src/vgui2/vgui_controls/vgui_controls_win64.vcxproj",
+      "BPC-Mac-validation/source-sdk-2013-master/src/vgui2/vgui_controls/vgui_controls_win64.vcxproj.filters"
+    ],
+    "root_license_included": false,
+    "zip_integrity_ok": true
+  },
+  "local_binary_groups": {
+    "source-sdk-2013-master/src/lib": [
+      {
+        "path": "source-sdk-2013-master/src/lib/common/linux64/bzip2.a",
+        "bytes": 627836,
+        "sha256": "d72b2b786cf9f9d10e6a0b2b0aa409052c1044f4d2c7d0fc2044bf5d68f5199c",
+        "tracked": false
+      },
+      {
+        "path": "source-sdk-2013-master/src/lib/common/linux64/jpeglib.a",
+        "bytes": 2710304,
+        "sha256": "a19afa34b361b51947d80fa79973def75a0d38c1de97a74267a8b2bd6388c1dc",
+        "tracked": false
+      },
+      {
+        "path": "source-sdk-2013-master/src/lib/common/linux64/libspng.a",
+        "bytes": 498504,
+        "sha256": "8b1ef38f6ade94deb85ab14003653df143d52d5eb51bf7d2ccc66aeabb79f622",
+        "tracked": false
+      },
+      {
+        "path": "source-sdk-2013-master/src/lib/common/linux64/lzma.a",
+        "bytes": 441556,
+        "sha256": "9e10e4903458a2c39cf68a2528b8f08473fde125c1e58e63b0fc16eabf39e040",
+        "tracked": false
+      },
+      {
+        "path": "source-sdk-2013-master/src/lib/common/linux64/replay_common.a",
+        "bytes": 846230,
+        "sha256": "eb3645aedb65c0e999f3cbe3c84d91db29d24763d5ba481d00f55a6d750c53f4",
+        "tracked": false
+      },
+      {
+        "path": "source-sdk-2013-master/src/lib/common/x64/2015/release/bzip2.lib",
+        "bytes": 784830,
+        "sha256": "5c50cb79bf41fe47b596e45b56286ed17f510b6f727cfef71461edc741311f5b",
+        "tracked": false
+      },
+      {
+        "path": "source-sdk-2013-master/src/lib/common/x64/2015/release/jpeglib.lib",
+        "bytes": 2174224,
+        "sha256": "105cbf855e47e4d9e7d8edd9095f6eaeac147d17a753aa76a68c5ca12002fa6c",
+        "tracked": false
+      },
+      {
+        "path": "source-sdk-2013-master/src/lib/common/x64/2015/release/libspng.lib",
+        "bytes": 376476,
+        "sha256": "ec5d9cfaa1e5485baf8f69d8e039444d17d7ef04767559aafe4afa10bd1b1078",
+        "tracked": false
+      },
+      {
+        "path": "source-sdk-2013-master/src/lib/common/x64/2015/release/lzma.lib",
+        "bytes": 343520,
+        "sha256": "3de193bf76d6b73df810954acc62932e81f03e4b7ffd62c4b6e8f4d3a745153e",
+        "tracked": false
+      },
+      {
+        "path": "source-sdk-2013-master/src/lib/common/x64/2015/release/replay_common.lib",
+        "bytes": 883356,
+        "sha256": "b7792431575602f2abbba03bd8e627e9f9660a5ec57a010374d1dabb64940c2f",
+        "tracked": false
+      },
+      {
+        "path": "source-sdk-2013-master/src/lib/public/linux64/appframework.a",
+        "bytes": 2185406,
+        "sha256": "7603b70069e678b5c148410761083d920db56306ad9dd9784dc0c0e4321cbade",
+        "tracked": false
+      },
+      {
+        "path": "source-sdk-2013-master/src/lib/public/linux64/bitmap.a",
+        "bytes": 3118192,
+        "sha256": "7ba66a08397a56c8236e9fa7a3dfd1a78b27a3d62abf3c8170d8b2a6a5b72afc",
+        "tracked": false
+      },
+      {
+        "path": "source-sdk-2013-master/src/lib/public/linux64/choreoobjects.a",
+        "bytes": 5388038,
+        "sha256": "67f8a02f9fdf60f1c36aea9fefa366af22048867e5d99ed8713ddff003bbffa4",
+        "tracked": false
+      },
+      {
+        "path": "source-sdk-2013-master/src/lib/public/linux64/dmxloader.a",
+        "bytes": 4452952,
+        "sha256": "799d54fbac8d325d62e5200a303ee15413ea3206edd2fa59909fbb656a225690",
+        "tracked": false
+      },
+      {
+        "path": "source-sdk-2013-master/src/lib/public/linux64/gcsdk_sdk.a",
+        "bytes": 32008596,
+        "sha256": "d1add59136f3d12a77a1a62fc40f62fb5d2f7492b0a625e5824f5f20dc9aa750",
+        "tracked": false
+      },
+      {
+        "path": "source-sdk-2013-master/src/lib/public/linux64/libsteam_api.so",
+        "bytes": 421001,
+        "sha256": "c0cc3d2802e5f2463bfa0046c41d2f65a6335baaeefbba6c7dbd5681d5ca7c46",
+        "tracked": false
+      },
+      {
+        "path": "source-sdk-2013-master/src/lib/public/linux64/libtier0.so",
+        "bytes": 1497880,
+        "sha256": "c9965ecbe9693736de9b73ad747a9ebefca5db64272ba8d574b18de85558d386",
+        "tracked": false
+      },
+      {
+        "path": "source-sdk-2013-master/src/lib/public/linux64/libvstdlib.so",
+        "bytes": 3289904,
+        "sha256": "4326bde45205d7087fdaf403e8e47c07db6c61a3256abe639a46387fe9ef5452",
+        "tracked": false
+      },
+      {
+        "path": "source-sdk-2013-master/src/lib/public/linux64/particles.a",
+        "bytes": 16215938,
+        "sha256": "e492467b930018b2b1bbc57d6374fdc01b169f0664c35470c9e7aea396d522e0",
+        "tracked": false
+      },
+      {
+        "path": "source-sdk-2013-master/src/lib/public/linux64/shaderlib.a",
+        "bytes": 695430,
+        "sha256": "02a75a1131cd8ea7ff76c49f4c22e4c4f85fdedd3ce9c7bb411c1750374ec96d",
+        "tracked": false
+      },
+      {
+        "path": "source-sdk-2013-master/src/lib/public/linux64/tier2.a",
+        "bytes": 3092946,
+        "sha256": "9906881c19d3161212b12c5341b5f9608966a9f55e49f421fef0db0472aeb85f",
+        "tracked": false
+      },
+      {
+        "path": "source-sdk-2013-master/src/lib/public/linux64/tier3.a",
+        "bytes": 1976738,
+        "sha256": "39705e57557324d78cf569a6bbba50138bcd047a68d4cd2830f2ea9f376c116b",
+        "tracked": false
+      },
+      {
+        "path": "source-sdk-2013-master/src/lib/public/linux64/vpklib.a",
+        "bytes": 1931304,
+        "sha256": "973e6b20bf4fd3c3eab4191a7276a84e198990baec876e3b3520968ab5ab97eb",
+        "tracked": false
+      },
+      {
+        "path": "source-sdk-2013-master/src/lib/public/linux64/vtf.a",
+        "bytes": 1208108,
+        "sha256": "1b8026da511652b513a4467c233096473e43efdf1ad3e20ab7ad258f61b5b928",
+        "tracked": false
+      },
+      {
+        "path": "source-sdk-2013-master/src/lib/public/x64/appframework.lib",
+        "bytes": 1391056,
+        "sha256": "89098c9ef8d7b970fba95fbf68bd7ff7ef046d1a31d2c6cf169a627875e96d7d",
+        "tracked": false
+      },
+      {
+        "path": "source-sdk-2013-master/src/lib/public/x64/bitmap.lib",
+        "bytes": 2348854,
+        "sha256": "eeebe7313d172b384b8369185245c4633081b222d929f18bf1022dba3dd42943",
+        "tracked": false
+      },
+      {
+        "path": "source-sdk-2013-master/src/lib/public/x64/choreoobjects.lib",
+        "bytes": 3058678,
+        "sha256": "8b92bf9ebe3bd73661bc597e03b15a72906b77a0f2e3c31ed9e6af2b99237fb8",
+        "tracked": false
+      },
+      {
+        "path": "source-sdk-2013-master/src/lib/public/x64/datamodel.lib",
+        "bytes": 14851618,
+        "sha256": "2609e5115f9e8152baab73fbd8f80d1677f6bb171f86ee1168df6681a8f1e1fc",
+        "tracked": false
+      },
+      {
+        "path": "source-sdk-2013-master/src/lib/public/x64/dmxloader.lib",
+        "bytes": 2270330,
+        "sha256": "70e018c0e3411522e3a5324f5381a3124049036b3864ef9ce385ed0db8ee7135",
+        "tracked": false
+      },
+      {
+        "path": "source-sdk-2013-master/src/lib/public/x64/fgdlib.lib",
+        "bytes": 2189536,
+        "sha256": "0d25fbf32ff58aa0258013b5992a5fe6ea8a34ccc395219ce057cfb010ef1e73",
+        "tracked": false
+      },
+      {
+        "path": "source-sdk-2013-master/src/lib/public/x64/gcsdk_sdk.lib",
+        "bytes": 15782736,
+        "sha256": "de9421d29dedcb9451546e3444782c8a4caf98d97093adadf062c2b8bcfab84e",
+        "tracked": false
+      },
+      {
+        "path": "source-sdk-2013-master/src/lib/public/x64/joltphysics_avx2.lib",
+        "bytes": 52591432,
+        "sha256": "ed63dd485ed9bdf0e5612c826ac1136a53838617f8b751dc1c0f192095992946",
+        "tracked": false
+      },
+      {
+        "path": "source-sdk-2013-master/src/lib/public/x64/joltphysics_blue.lib",
+        "bytes": 306506012,
+        "sha256": "2bcb44540b7fbcc22d594a09badf5c68d4dbfd6737b7f2139de8422df4669329",
+        "tracked": false
+      },
+      {
+        "path": "source-sdk-2013-master/src/lib/public/x64/joltphysics_blue_debug.lib",
+        "bytes": 67734940,
+        "sha256": "e2f5e89d5ebc97974ad9b2cca3800b2fb61b823d564e5c9375443ab4421a34fa",
+        "tracked": false
+      },
+      {
+        "path": "source-sdk-2013-master/src/lib/public/x64/joltphysics_sse2.lib",
+        "bytes": 54006894,
+        "sha256": "a0f82fb6aebaca2e0ea5c5a906f94494900eab36b5255e572e06e2ab417cea7f",
+        "tracked": false
+      },
+      {
+        "path": "source-sdk-2013-master/src/lib/public/x64/joltphysics_sse42.lib",
+        "bytes": 52863560,
+        "sha256": "6d62f79db657a01d6f9280b2cff54f93d8e1971dc99aca29c6dcbc010e22d56f",
+        "tracked": false
+      },
+      {
+        "path": "source-sdk-2013-master/src/lib/public/x64/libz.lib",
+        "bytes": 440982,
+        "sha256": "3c7681fb0aa58d35a0e3785dd3c201b6c07492d58b48f9a0d0b5296141e30397",
+        "tracked": false
+      },
+      {
+        "path": "source-sdk-2013-master/src/lib/public/x64/mathlib.lib",
+        "bytes": 1688216,
+        "sha256": "6a8c8782c776dff8249970678401e0fd952815374d449d956d93febc8794fe03",
+        "tracked": false
+      },
+      {
+        "path": "source-sdk-2013-master/src/lib/public/x64/matsys_controls.lib",
+        "bytes": 13236818,
+        "sha256": "26aca0fed82b7b7e164e5a2d8ae7026ff0497d309ef4e74f28d783316e1b4e57",
+        "tracked": false
+      },
+      {
+        "path": "source-sdk-2013-master/src/lib/public/x64/particles.lib",
+        "bytes": 8511374,
+        "sha256": "22482abe12109ef10b9d21344f1f11d852c1acdde716cb5a2a7e8acf8bcbc98a",
+        "tracked": false
+      },
+      {
+        "path": "source-sdk-2013-master/src/lib/public/x64/raytrace.lib",
+        "bytes": 620364,
+        "sha256": "8325385347490452e50fd903b124576301bdab862a6af77f5d1d4700f362a301",
+        "tracked": false
+      },
+      {
+        "path": "source-sdk-2013-master/src/lib/public/x64/shaderlib.lib",
+        "bytes": 706330,
+        "sha256": "0c83a0001c6a57f170fe8577c67f5aa2638e0790acea803bbfb829e11c76be27",
+        "tracked": false
+      },
+      {
+        "path": "source-sdk-2013-master/src/lib/public/x64/steam_api64.lib",
+        "bytes": 370672,
+        "sha256": "6e31c035783b63bd0865fd0bbe32f850de100b8cc04635955d7c5d331a5c5398",
+        "tracked": false
+      },
+      {
+        "path": "source-sdk-2013-master/src/lib/public/x64/tier0.lib",
+        "bytes": 115438,
+        "sha256": "3bb64de3b0f1a9a2b132e94e9fa5db65afda9f0f3ba741ae09a257a2c5cfd887",
+        "tracked": false
+      },
+      {
+        "path": "source-sdk-2013-master/src/lib/public/x64/tier1.lib",
+        "bytes": 6852826,
+        "sha256": "582fc267a215c808bbbcb8c2ee1adda86662fc1a7152a7610bc812242603d296",
+        "tracked": false
+      },
+      {
+        "path": "source-sdk-2013-master/src/lib/public/x64/tier2.lib",
+        "bytes": 2862414,
+        "sha256": "92b25a5f5f6fdf4d9623461a24cf51134be0d8c332f682207765ac918c17eb2a",
+        "tracked": false
+      },
+      {
+        "path": "source-sdk-2013-master/src/lib/public/x64/tier3.lib",
+        "bytes": 2329490,
+        "sha256": "e91e657d2692051230fef8edc717def61306b5b7db688554c0f3b79c7df22e37",
+        "tracked": false
+      },
+      {
+        "path": "source-sdk-2013-master/src/lib/public/x64/vgui_controls.lib",
+        "bytes": 42797892,
+        "sha256": "1767b0a18791cb493df508c10073e06c463af7c8c55a1bf634faf1318a819b0f",
+        "tracked": false
+      },
+      {
+        "path": "source-sdk-2013-master/src/lib/public/x64/vpklib.lib",
+        "bytes": 1007686,
+        "sha256": "094572494e2e3afaac390997347387897813e9ca88649b981c40d5c764242c44",
+        "tracked": false
+      },
+      {
+        "path": "source-sdk-2013-master/src/lib/public/x64/vstdlib.lib",
+        "bytes": 19380,
+        "sha256": "dfcfe76aae891fb67bd654ab0fcfa3146533a1a0ff068e0576c4a9f27580efe6",
+        "tracked": false
+      },
+      {
+        "path": "source-sdk-2013-master/src/lib/public/x64/vtf.lib",
+        "bytes": 936490,
+        "sha256": "cce3c276fd15bc5478ee85a98c688a4436e45fae00c520e99bfab7043e88b5fa",
+        "tracked": false
+      }
+    ],
+    "source-sdk-2013-master/game/bin": [
+      {
+        "path": "source-sdk-2013-master/game/bin/AdminServer.dll",
+        "bytes": 903264,
+        "sha256": "8e49e505143393f18b920e0526e8345ba4556c6090f1a16a32748ed024a6884f",
+        "tracked": false
+      },
+      {
+        "path": "source-sdk-2013-master/game/bin/bin/hammerplusplus/bin/discord_game_sdk.dll",
+        "bytes": 3154744,
+        "sha256": "d8e7d9feb3de8482b186ae44fd1c9abb41fe2b3b3d2c7cd3a4d742ebbad30cdf",
+        "tracked": false
+      },
+      {
+        "path": "source-sdk-2013-master/game/bin/bin/hammerplusplus/bin/hammerplusplus_dll.dll",
+        "bytes": 14922240,
+        "sha256": "dadfb6dac03e227727bc1ae8f016bcddf69e0b5084f9f1b03a907b91b9f4a922",
+        "tracked": false
+      },
+      {
+        "path": "source-sdk-2013-master/game/bin/bin/hlmvplusplus.dll",
+        "bytes": 2195968,
+        "sha256": "0b59a878c8070c0877fbf00045501de8df1882613acf3e0e6c854699bda62e59",
+        "tracked": false
+      },
+      {
+        "path": "source-sdk-2013-master/game/bin/binkw32.dll",
+        "bytes": 233760,
+        "sha256": "9a8d9cf24693a78aab565a207d30c06e8bc072afd5c5de335d69a69b2f136b6e",
+        "tracked": false
+      },
+      {
+        "path": "source-sdk-2013-master/game/bin/bsppack.dll",
+        "bytes": 363616,
+        "sha256": "b81da8d6a001e955c45fb13b1eaeb16a5bc67b2b8e4da7a85b559960ea1a3a45",
+        "tracked": false
+      },
+      {
+        "path": "source-sdk-2013-master/game/bin/bugreporter.dll",
+        "bytes": 196704,
+        "sha256": "e5e4807896addf95f475f70f2d67fd314980bca3e318ffae5eb251b36bd63488",
+        "tracked": false
+      },
+      {
+        "path": "source-sdk-2013-master/game/bin/bugreporter_filequeue.dll",
+        "bytes": 222304,
+        "sha256": "da3f20dd8f8b0debb9441773e70859103277eccd08cbed6e7d1be1d833292098",
+        "tracked": false
+      },
+      {
+        "path": "source-sdk-2013-master/game/bin/bugreporter_public.dll",
+        "bytes": 177248,
+        "sha256": "2bda6850763396b044f9488e1c23a214b552e7d61b9ba364b1122717459e3757",
+        "tracked": false
+      },
+      {
+        "path": "source-sdk-2013-master/game/bin/datacache.dll",
+        "bytes": 297056,
+        "sha256": "6f4688ddf162a13223f2757ab9d345c854b33c0d94f449a97d33a0496b34c810",
+        "tracked": false
+      },
+      {
+        "path": "source-sdk-2013-master/game/bin/datamodel.dll",
+        "bytes": 1040384,
+        "sha256": "0dbe3a43238513ab770c9a53aff4e7a10a87f6c4a0e22ca87677c9643c9dcfdc",
+        "tracked": false
+      },
+      {
+        "path": "source-sdk-2013-master/game/bin/dmserializers.dll",
+        "bytes": 712704,
+        "sha256": "7d214d0d9d853e2daf4f607c9cd3a84b94a910f9af854a6a79270e03cebb96b3",
+        "tracked": false
+      },
+      {
+        "path": "source-sdk-2013-master/game/bin/dxvk_d3d9.dll",
+        "bytes": 3870734,
+        "sha256": "616b49df4940c36108bb765844363894d537b7b2efb9e9ed0968b1447550f5d5",
+        "tracked": false
+      },
+      {
+        "path": "source-sdk-2013-master/game/bin/engine.dll",
+        "bytes": 4288096,
+        "sha256": "e47af656cea6bf41413c506467cc46c4fdca450803d1b8621d8b2fa987ced2de",
+        "tracked": false
+      },
+      {
+        "path": "source-sdk-2013-master/game/bin/FileSystem_Stdio.dll",
+        "bytes": 693856,
+        "sha256": "47622bd6e2b1405e5bb66b613fbe01acc105c247ef55fc2d784a5d2ca8dc3c6c",
+        "tracked": false
+      },
+      {
+        "path": "source-sdk-2013-master/game/bin/FileSystemOpenDialog.dll",
+        "bytes": 2122336,
+        "sha256": "cbf1838e4cd0f49e3a67f5bc9d1aae74721bc23d13eaffe4cf29a58e0f7328fb",
+        "tracked": false
+      },
+      {
+        "path": "source-sdk-2013-master/game/bin/GameUI.dll",
+        "bytes": 2040416,
+        "sha256": "7e1bef27b5db7dc01d156e473eabfc716d511f27cd488ee1a7727ce63fb8174d",
+        "tracked": false
+      },
+      {
+        "path": "source-sdk-2013-master/game/bin/hammer_dll.dll",
+        "bytes": 5840480,
+        "sha256": "9b5e440cd4f6bc7925e9b4fd595ed03410fafa9577937c87932f7f17e8ebacf1",
+        "tracked": false
+      },
+      {
+        "path": "source-sdk-2013-master/game/bin/hammerplusplus/bin/discord_game_sdk.dll",
+        "bytes": 3154744,
+        "sha256": "d8e7d9feb3de8482b186ae44fd1c9abb41fe2b3b3d2c7cd3a4d742ebbad30cdf",
+        "tracked": false
+      },
+      {
+        "path": "source-sdk-2013-master/game/bin/hammerplusplus/bin/hammerplusplus_dll.dll",
+        "bytes": 14922240,
+        "sha256": "dadfb6dac03e227727bc1ae8f016bcddf69e0b5084f9f1b03a907b91b9f4a922",
+        "tracked": false
+      },
+      {
+        "path": "source-sdk-2013-master/game/bin/haptics.dll",
+        "bytes": 265312,
+        "sha256": "ff3adc2158c6156b8070f0448514c9e22c45568629205b3f19b4f4b5d91671d0",
+        "tracked": false
+      },
+      {
+        "path": "source-sdk-2013-master/game/bin/hlmvplusplus.dll",
+        "bytes": 2195968,
+        "sha256": "0b59a878c8070c0877fbf00045501de8df1882613acf3e0e6c854699bda62e59",
+        "tracked": false
+      },
+      {
+        "path": "source-sdk-2013-master/game/bin/icudt.dll",
+        "bytes": 9955112,
+        "sha256": "a20010e097e5a4ae7f7065da7b290cb535d1ef98a6a7cc299a343e26d688aa5d",
+        "tracked": false
+      },
+      {
+        "path": "source-sdk-2013-master/game/bin/icudt42.dll",
+        "bytes": 10899456,
+        "sha256": "487a102d8dc13650f6093287860e470b771b6b958ba6c1f80098a90f3f1b848a",
+        "tracked": false
+      },
+      {
+        "path": "source-sdk-2013-master/game/bin/inputsystem.dll",
+        "bytes": 217696,
+        "sha256": "b973869ecaefd4a97dab22037ddbf347390cc1f0fff77b8a1f526b346fe792d2",
+        "tracked": false
+      },
+      {
+        "path": "source-sdk-2013-master/game/bin/launcher.dll",
+        "bytes": 233568,
+        "sha256": "a66bf947b5e388a7083b2918ef2f252e055dbc61d5b8c31203c4348863cd3820",
+        "tracked": false
+      },
+      {
+        "path": "source-sdk-2013-master/game/bin/libcurl.dll",
+        "bytes": 323584,
+        "sha256": "008265aeab2f43bd2015f579ced62ce86146344ebb54790f493d074afb48d36a",
+        "tracked": false
+      },
+      {
+        "path": "source-sdk-2013-master/game/bin/libfbxsdk.dll",
+        "bytes": 7382912,
+        "sha256": "3a46ff82752123a5a6f30381fb552d089d6bee4d9b773470ed58ed472f92ad42",
+        "tracked": false
+      },
+      {
+        "path": "source-sdk-2013-master/game/bin/libfontconfig-1.dll",
+        "bytes": 801215,
+        "sha256": "3ae50bf8c2375a10bc1b03a2035424daff5da45de680963a9abfb05cb2dfb187",
+        "tracked": false
+      },
+      {
+        "path": "source-sdk-2013-master/game/bin/libfreetype-6.dll",
+        "bytes": 1486309,
+        "sha256": "6ef472508f05b1fe7a83a69e2f0c1354c1f66b0d98fef66056ff77bd13fd3b53",
+        "tracked": false
+      },
+      {
+        "path": "source-sdk-2013-master/game/bin/libharfbuzz-0.dll",
+        "bytes": 2185677,
+        "sha256": "32d6ea489d5ae87abfd3dea2dc92d2fa998dfc1b079beef71faf031bf014df02",
+        "tracked": false
+      },
+      {
+        "path": "source-sdk-2013-master/game/bin/libsasl.dll",
+        "bytes": 81920,
+        "sha256": "a4cf67af6d13fd3ba310e51697362aa82a3f2653f17faed26ad7e6c1ba65dc56",
+        "tracked": false
+      },
+      {
+        "path": "source-sdk-2013-master/game/bin/libxml2-2.dll",
+        "bytes": 2447781,
+        "sha256": "6108296a857a9379fd4966f8f61aed74403af47bd1154c9f5f90ee89c864268c",
+        "tracked": false
+      },
+      {
+        "path": "source-sdk-2013-master/game/bin/MaterialSystem.dll",
+        "bytes": 1279584,
+        "sha256": "2697278ea72de545d535f594e8c9c65f4358746a68d63d6b219f25ef5b4b7bd2",
+        "tracked": false
+      },
+      {
+        "path": "source-sdk-2013-master/game/bin/mdllib.dll",
+        "bytes": 178784,
+        "sha256": "0200bd41aca3c8840482f09e1e5909bc7830c421d076da14648ab00c2d04027b",
+        "tracked": false
+      },
+      {
+        "path": "source-sdk-2013-master/game/bin/Mss32.dll",
+        "bytes": 453920,
+        "sha256": "9ff707f8feb76f240816b425f175cea19debd87b305a8d178976672625e86d49",
+        "tracked": false
+      },
+      {
+        "path": "source-sdk-2013-master/game/bin/msvcr71.dll",
+        "bytes": 348160,
+        "sha256": "8094af5ee310714caebccaeee7769ffb08048503ba478b879edfef5f1a24fefe",
+        "tracked": false
+      },
+      {
+        "path": "source-sdk-2013-master/game/bin/mysql_wrapper.dll",
+        "bytes": 118880,
+        "sha256": "58e5f63edd6ab1c7822aef4f3bb3964c262558b8ac356d34789c091e0b2e7edf",
+        "tracked": false
+      },
+      {
+        "path": "source-sdk-2013-master/game/bin/openvr_api.dll",
+        "bytes": 65312,
+        "sha256": "d8dce8d7d3239648d2ed133bfa3848f26e3451e5d90d4ebcc4db1be88ad0e63a",
+        "tracked": false
+      },
+      {
+        "path": "source-sdk-2013-master/game/bin/phonemeextractors/ims_helper.dll",
+        "bytes": 471040,
+        "sha256": "cef8c74b4907d89dfa2819391bf5272bd94b92a79a8e9a045a5d716214f3daf4",
+        "tracked": false
+      },
+      {
+        "path": "source-sdk-2013-master/game/bin/phonemeextractors/phonemeextractor.dll",
+        "bytes": 180832,
+        "sha256": "ac951b5be1ab9b59d4d88ae96e88fb56d1ffb53e60d4def53c5c1cddf9c2d153",
+        "tracked": false
+      },
+      {
+        "path": "source-sdk-2013-master/game/bin/phonemeextractors/phonemeextractor_ims.dll",
+        "bytes": 180832,
+        "sha256": "08f6e647338a4dd86b786a071def0e7f06155cd6dd83daf2e605322485e8f7b5",
+        "tracked": false
+      },
+      {
+        "path": "source-sdk-2013-master/game/bin/replay.dll",
+        "bytes": 936544,
+        "sha256": "5edf2b58f5190a3c3eee15482006c56dd71d58cfbb11bf8c1f8a10349343d360",
+        "tracked": false
+      },
+      {
+        "path": "source-sdk-2013-master/game/bin/scenefilecache.dll",
+        "bytes": 170080,
+        "sha256": "9364d2111dae7da455dcd6287a3b357088839bcc25fe52c420ba9c12cb6c5435",
+        "tracked": false
+      },
+      {
+        "path": "source-sdk-2013-master/game/bin/SDL2.dll",
+        "bytes": 781600,
+        "sha256": "82d94c2dd6b520f87b61ee4cd8e1a400ba75ed956e16718190ad4fe8f41b1c72",
+        "tracked": false
+      },
+      {
+        "path": "source-sdk-2013-master/game/bin/ServerBrowser.dll",
+        "bytes": 956512,
+        "sha256": "a90d49eee209f034cb9a7e1cc6c6db2769d0c77095c466d68f0500fad7345aca",
+        "tracked": false
+      },
+      {
+        "path": "source-sdk-2013-master/game/bin/serverplugin_empty.dll",
+        "bytes": 187488,
+        "sha256": "50e333f98a61650b080e63a1658db7f19e6718b398f18c9bfdd3215b240d181a",
+        "tracked": false
+      },
+      {
+        "path": "source-sdk-2013-master/game/bin/shaderapidx9.dll",
+        "bytes": 989280,
+        "sha256": "1607e911752b638423c0716e454b3cfe351df74f66f1ac7522c0de89600574c6",
+        "tracked": false
+      },
+      {
+        "path": "source-sdk-2013-master/game/bin/shaderapiempty.dll",
+        "bytes": 124512,
+        "sha256": "d18e1c685845543c38d0a938a3f83244c17dba1b8ef6c251436dbf0c1ace231c",
+        "tracked": false
+      },
+      {
+        "path": "source-sdk-2013-master/game/bin/shaderapivk.dll",
+        "bytes": 985696,
+        "sha256": "966a4312996cc7afc43756680d0ba1b9791f2bf19cdd75bc1426ece8c7287d16",
+        "tracked": false
+      },
+      {
+        "path": "source-sdk-2013-master/game/bin/shadercompile_dll.dll",
+        "bytes": 484960,
+        "sha256": "6c3823fb38f1951652d03912ce96df15b9c90a306e166cd12aed7fbf4cf28653",
+        "tracked": false
+      },
+      {
+        "path": "source-sdk-2013-master/game/bin/sixense.dll",
+        "bytes": 622592,
+        "sha256": "39d17ab312d31de146889bee6cb3aca71c71721ee56589df62392e66c82bbebe",
+        "tracked": false
+      },
+      {
+        "path": "source-sdk-2013-master/game/bin/sixense_utils.dll",
+        "bytes": 294912,
+        "sha256": "031f41893f40a3ea08d71c322051d0e1ce291fdad7d75a66a30e00839cf09810",
+        "tracked": false
+      },
+      {
+        "path": "source-sdk-2013-master/game/bin/SoundEmitterSystem.dll",
+        "bytes": 209504,
+        "sha256": "bc5f36c89f63fc6c7423e23e0f296d3a63bbd8f9ae85b23c2b51ed0589491474",
+        "tracked": false
+      },
+      {
+        "path": "source-sdk-2013-master/game/bin/soundsystem.dll",
+        "bytes": 203872,
+        "sha256": "1e84b3dbbcd2a61c769f79152f84f918b417956631491dfe42aad7f2e9b89a8d",
+        "tracked": false
+      },
+      {
+        "path": "source-sdk-2013-master/game/bin/sourcevr.dll",
+        "bytes": 187200,
+        "sha256": "c6dfcca63fcc2889b53c6e5f96a4a766e9ff620a9fdd46347ba74d044c3543f5",
+        "tracked": false
+      },
+      {
+        "path": "source-sdk-2013-master/game/bin/stdshader_dbg.dll",
+        "bytes": 200288,
+        "sha256": "830e6dadc89aa079c36365e70d6a7e2dbed983d697d867b6ed3f366ea9e24ad6",
+        "tracked": false
+      },
+      {
+        "path": "source-sdk-2013-master/game/bin/stdshader_dx6.dll",
+        "bytes": 279136,
+        "sha256": "30591e86dddd4093a72f5dfa557ec4fe6af9f75be7ca28ba4db5b97cb436dfc1",
+        "tracked": false
+      },
+      {
+        "path": "source-sdk-2013-master/game/bin/stdshader_dx7.dll",
+        "bytes": 209504,
+        "sha256": "013ad6fa0af840f6bb815821b4e07599d22cd476134fea1fd2eaf5a168e042e2",
+        "tracked": false
+      },
+      {
+        "path": "source-sdk-2013-master/game/bin/stdshader_dx8.dll",
+        "bytes": 397408,
+        "sha256": "4c71dce5302a8bbc575b3bd20411588b51cedfbce9ab7ce83d9347e98bee3a1a",
+        "tracked": false
+      },
+      {
+        "path": "source-sdk-2013-master/game/bin/stdshader_dx9.dll",
+        "bytes": 620640,
+        "sha256": "a6334a14ee4319f074ffbe5a12f39b9b3d6365fad020bf7a497b18f44470b539",
+        "tracked": false
+      },
+      {
+        "path": "source-sdk-2013-master/game/bin/steam_api.dll",
+        "bytes": 266600,
+        "sha256": "df431862608823f54df423428296273e1ca65c9928fa93633b882fe1c3d7d153",
+        "tracked": false
+      },
+      {
+        "path": "source-sdk-2013-master/game/bin/steamnetworkingsockets.dll",
+        "bytes": 2777472,
+        "sha256": "c662ae716da01ccf6b33a08ec50cb9859ab02e619930593cb63f1d8430bcd6a2",
+        "tracked": false
+      },
+      {
+        "path": "source-sdk-2013-master/game/bin/StudioRender.dll",
+        "bytes": 545888,
+        "sha256": "084dc8778be2b13041076f2a6d0a73ae2724a7ed97ebb9dd095b35418b922be6",
+        "tracked": false
+      },
+      {
+        "path": "source-sdk-2013-master/game/bin/telemetry32.dll",
+        "bytes": 75264,
+        "sha256": "a7b60388681b5e232bf08674b3a0f6cf8d8297b710260f2c070995152445785b",
+        "tracked": false
+      },
+      {
+        "path": "source-sdk-2013-master/game/bin/texturecompile_dll.dll",
+        "bytes": 403552,
+        "sha256": "d78632425ecfcd70b2b85d3b0088c799d6972f6a5bab4a9ade44748b71993e5a",
+        "tracked": false
+      },
+      {
+        "path": "source-sdk-2013-master/game/bin/tier0.dll",
+        "bytes": 330848,
+        "sha256": "7721451b042124cb0779f24c9cfeb331d58dc6110050cff03bddee08b7d9a92e",
+        "tracked": false
+      },
+      {
+        "path": "source-sdk-2013-master/game/bin/tools/commedit.dll",
+        "bytes": 1447520,
+        "sha256": "cfaa21fff03fe2d27181b0662efa1fe248381d2742f34fe3e488d78dafca0f9a",
+        "tracked": false
+      },
+      {
+        "path": "source-sdk-2013-master/game/bin/tools/pet.dll",
+        "bytes": 3546720,
+        "sha256": "7c55e00eda0402675195de7a6fcb63c8fd0e1a4384197067cd5f1cba557975cb",
+        "tracked": false
+      },
+      {
+        "path": "source-sdk-2013-master/game/bin/tools/vmt.dll",
+        "bytes": 3146848,
+        "sha256": "c2e1f670ba5502c8f0428d4b31f2dd8f23a532a517a05385e01ac6ee3b1613c3",
+        "tracked": false
+      },
+      {
+        "path": "source-sdk-2013-master/game/bin/tools/x64/actbusy.dll",
+        "bytes": 3770976,
+        "sha256": "a1c1ab3c02d93cb02ca4bcf51da94c2cf1d0089ce8b0320fe060fabe0d07d5ce",
+        "tracked": false
+      },
+      {
+        "path": "source-sdk-2013-master/game/bin/tools/x64/commedit.dll",
+        "bytes": 2135136,
+        "sha256": "36d0a09de4ffc7d84557a15aff5e4815a7b90c823b4d946280505e41eed86d5b",
+        "tracked": false
+      },
+      {
+        "path": "source-sdk-2013-master/game/bin/tools/x64/gameevents.dll",
+        "bytes": 1910880,
+        "sha256": "84e76c42626cac3db77bf7816e6166dbed93bb5b4b5a28ad1daa6d20eab640f7",
+        "tracked": false
+      },
+      {
+        "path": "source-sdk-2013-master/game/bin/tools/x64/pet.dll",
+        "bytes": 4264544,
+        "sha256": "9ea49d467503389b5d50a7718d23e686695ec2be59434aa7e3631460b4c7d5b1",
+        "tracked": false
+      },
+      {
+        "path": "source-sdk-2013-master/game/bin/tools/x64/sampletool.dll",
+        "bytes": 1893984,
+        "sha256": "ab735cefe8591af9610701077330490f9c22f84acf7230ccb1991ce2405f8296",
+        "tracked": false
+      },
+      {
+        "path": "source-sdk-2013-master/game/bin/tools/x64/vcdblock.dll",
+        "bytes": 2065504,
+        "sha256": "a129e0334199493c4831fb0a5c9dcc872460149e2f3213b788ae502aed803c64",
+        "tracked": false
+      },
+      {
+        "path": "source-sdk-2013-master/game/bin/tools/x64/vmt.dll",
+        "bytes": 3774560,
+        "sha256": "8046480573f3ee7e8d5f3e515d89e18764ff8686c7408ad7a82c11a222dd9061",
+        "tracked": false
+      },
+      {
+        "path": "source-sdk-2013-master/game/bin/unicode.dll",
+        "bytes": 117344,
+        "sha256": "29bfa7dc4996de173aa3d54741a8d4ebb4f9379cbccf8269dfeca5d45a911d3c",
+        "tracked": false
+      },
+      {
+        "path": "source-sdk-2013-master/game/bin/unicows.dll",
+        "bytes": 245408,
+        "sha256": "22f23cc65698741184ec34f46e6f69717644e0b5aabf5d5bd015101f2d72e56e",
+        "tracked": false
+      },
+      {
+        "path": "source-sdk-2013-master/game/bin/unitlib.dll",
+        "bytes": 94304,
+        "sha256": "2b6414eef56bed77b4afe75fe7cda33a3aeb27ac40368bf4edd3cd5690ecd252",
+        "tracked": false
+      },
+      {
+        "path": "source-sdk-2013-master/game/bin/valvedeviceapi.dll",
+        "bytes": 125440,
+        "sha256": "68f16d9775a4c1105be864a9526e4b422798d37b322a06710183cf5e408a4342",
+        "tracked": false
+      },
+      {
+        "path": "source-sdk-2013-master/game/bin/vaudio_celt.dll",
+        "bytes": 204384,
+        "sha256": "7f28bfab501e211d61609245673f392d453134e6c1ef52999cf5f8656b166e10",
+        "tracked": false
+      },
+      {
+        "path": "source-sdk-2013-master/game/bin/vaudio_miles.dll",
+        "bytes": 120640,
+        "sha256": "1420952213fdcd5c5b2c064aa9e9085c517eaaae7e7d9526f2c691585d7c54ac",
+        "tracked": false
+      },
+      {
+        "path": "source-sdk-2013-master/game/bin/vaudio_minimp3.dll",
+        "bytes": 138848,
+        "sha256": "dfd436a4225421a0f380cf974dfce0af6508742207177bebbc299cd76a5fb4f1",
+        "tracked": false
+      },
+      {
+        "path": "source-sdk-2013-master/game/bin/vaudio_speex.dll",
+        "bytes": 318048,
+        "sha256": "539b1fc47cabac892aee3ee3ab9a4bbfea34aaa99aa72d0906f89f5672920fe3",
+        "tracked": false
+      },
+      {
+        "path": "source-sdk-2013-master/game/bin/vgui2.dll",
+        "bytes": 900704,
+        "sha256": "dafbaf561e0023cb4dad813f0d8a4d36a71d503a377d21e833025be7665a82ca",
+        "tracked": false
+      },
+      {
+        "path": "source-sdk-2013-master/game/bin/vguimatsurface.dll",
+        "bytes": 1383008,
+        "sha256": "1f012c1183c535e0e7e3f342769150df0a113a6c147a6fd6f19bb8b32d9ec656",
+        "tracked": false
+      },
+      {
+        "path": "source-sdk-2013-master/game/bin/video_bink.dll",
+        "bytes": 187488,
+        "sha256": "aff291e697355b252da0e5fd59b179e8de8acf0f97b5a1f79a9135a79b0f8b81",
+        "tracked": false
+      },
+      {
+        "path": "source-sdk-2013-master/game/bin/video_quicktime.dll",
+        "bytes": 190048,
+        "sha256": "67452c6a3435e8ea2d3e775bf1bc3f2b3db775fffd0b75e09f27e5e37be09c47",
+        "tracked": false
+      },
+      {
+        "path": "source-sdk-2013-master/game/bin/video_services.dll",
+        "bytes": 173152,
+        "sha256": "81e328124799be7f8b06b2aec8438249df9d8044f551f3203412c5aa80b5cf0b",
+        "tracked": false
+      },
+      {
+        "path": "source-sdk-2013-master/game/bin/vphysics.dll",
+        "bytes": 982624,
+        "sha256": "c1e2ebf9b40994eddf26afd677c6d674a1e96e1ade834a9498db3af8104783d3",
+        "tracked": false
+      },
+      {
+        "path": "source-sdk-2013-master/game/bin/vrad_dll.dll",
+        "bytes": 1458784,
+        "sha256": "bc9d06f324f03194afbc1b1b2c8ce9bf9d37f9d59e0f71fd6db422f01fb1ee61",
+        "tracked": false
+      },
+      {
+        "path": "source-sdk-2013-master/game/bin/vscript.dll",
+        "bytes": 444000,
+        "sha256": "40e40a612d1d81606005d6bf1de52f1c51a871f07f2ffb036a3f57f0b88f1b79",
+        "tracked": false
+      },
+      {
+        "path": "source-sdk-2013-master/game/bin/vstdlib.dll",
+        "bytes": 237152,
+        "sha256": "43297289a4db0fa60ec344a01bcd86ee96f367a37752c9609e7befebf47a899b",
+        "tracked": false
+      },
+      {
+        "path": "source-sdk-2013-master/game/bin/vtex.dll",
+        "bytes": 368640,
+        "sha256": "9d6616549dd2938d2a565f0a58f2a8a06b56639afadb6e32138134c91521e501",
+        "tracked": false
+      },
+      {
+        "path": "source-sdk-2013-master/game/bin/vtex_dll.dll",
+        "bytes": 876640,
+        "sha256": "ab3ebd57167125ca2768c6d5f641cee8275457baedc0feaeea3087ac93c95b79",
+        "tracked": false
+      },
+      {
+        "path": "source-sdk-2013-master/game/bin/vvis_dll.dll",
+        "bytes": 570464,
+        "sha256": "b3f607482a49eb41551e61a632841bc65b597a8bfc0a612c9c80533b409403dd",
+        "tracked": false
+      },
+      {
+        "path": "source-sdk-2013-master/game/bin/x64/bsppack.dll",
+        "bytes": 613984,
+        "sha256": "4b0657bdf283cec3b8fe603732a594f0722ac6fdbe5be84ea77cab8c222e26a9",
+        "tracked": false
+      },
+      {
+        "path": "source-sdk-2013-master/game/bin/x64/bugreporter_filequeue.dll",
+        "bytes": 280672,
+        "sha256": "ac4d0be18591e36cdb141adb18f9a8cb9961f228577ce43d4a54738d20cde2e5",
+        "tracked": false
+      },
+      {
+        "path": "source-sdk-2013-master/game/bin/x64/bugreporter_public.dll",
+        "bytes": 226400,
+        "sha256": "0e09308ba12c05d126a9b5eff191ac9ae048afc4dcefed71dd7c11c758fcaffb",
+        "tracked": false
+      },
+      {
+        "path": "source-sdk-2013-master/game/bin/x64/datacache.dll",
+        "bytes": 393824,
+        "sha256": "49f05b729b393be5e7bda7c1ac98228674c58cd8b1b017e7e6f956e0a6890628",
+        "tracked": false
+      },
+      {
+        "path": "source-sdk-2013-master/game/bin/x64/dedicated.dll",
+        "bytes": 1769056,
+        "sha256": "35679c6738164f0058598ae9293f6967cc7f2ef1d2b0e278c781343758effe39",
+        "tracked": false
+      },
+      {
+        "path": "source-sdk-2013-master/game/bin/x64/dxvk_d3d9.dll",
+        "bytes": 3493902,
+        "sha256": "ac43cfdbf252b91e485ac04c728bfe16e1735c5520af16ce9eafa63ceff0be26",
+        "tracked": false
+      },
+      {
+        "path": "source-sdk-2013-master/game/bin/x64/engine.dll",
+        "bytes": 5211744,
+        "sha256": "adba182f610ae3ccac3e42430e23c3eefc3f5f3b6b36d1b7b09225ec6016c5a6",
+        "tracked": false
+      },
+      {
+        "path": "source-sdk-2013-master/game/bin/x64/filesystem_stdio.dll",
+        "bytes": 873568,
+        "sha256": "a8700336a3fd448515798d26d3df2a0fda351e569887b8af2ed30cc97331decb",
+        "tracked": false
+      },
+      {
+        "path": "source-sdk-2013-master/game/bin/x64/FileSystemOpenDialog.dll",
+        "bytes": 2704992,
+        "sha256": "92ceb10019a47292039bfc8bcdfc04f1d74727f1dde569b2a43bac7442bb3119",
+        "tracked": false
+      },
+      {
+        "path": "source-sdk-2013-master/game/bin/x64/GameUI.dll",
+        "bytes": 2226784,
+        "sha256": "bb7bea4442dac519f931351b0cfb34a64389a6c410984cc1cdd3403d574268f7",
+        "tracked": false
+      },
+      {
+        "path": "source-sdk-2013-master/game/bin/x64/hammer_dll.dll",
+        "bytes": 6840928,
+        "sha256": "62cfbf9ac77a37480a19203f07d35124af3a56e74826638f3f94bc6de33e0eeb",
+        "tracked": false
+      },
+      {
+        "path": "source-sdk-2013-master/game/bin/x64/inputsystem.dll",
+        "bytes": 252512,
+        "sha256": "1a59a4d8e13b37ca92407c051fc9b9da7b433a5e7d9b37e982cbbf2dd9692e54",
+        "tracked": false
+      },
+      {
+        "path": "source-sdk-2013-master/game/bin/x64/launcher.dll",
+        "bytes": 299104,
+        "sha256": "0c55be03653eab6cfee4384bacaa9914942bbbf4866619d5aa246d1891a3a3eb",
+        "tracked": false
+      },
+      {
+        "path": "source-sdk-2013-master/game/bin/x64/libavcodec-58.dll",
+        "bytes": 6627176,
+        "sha256": "0984e89dce98008fcdfe82ba398ecbda8356ca9374fe40a784c5d25056558870",
+        "tracked": false
+      },
+      {
+        "path": "source-sdk-2013-master/game/bin/x64/libavformat-58.dll",
+        "bytes": 1847656,
+        "sha256": "9a7e0abf5a09e983d7f46999b6b413a31f0b70dfb8cca1072ec6b88f790c0d0d",
+        "tracked": false
+      },
+      {
+        "path": "source-sdk-2013-master/game/bin/x64/libavresample-4.dll",
+        "bytes": 756584,
+        "sha256": "b2a72526916f00748fc8957d8186d1756c8eb2d0628102135d0244bed2773c45",
+        "tracked": false
+      },
+      {
+        "path": "source-sdk-2013-master/game/bin/x64/libavutil-56.dll",
+        "bytes": 1572712,
+        "sha256": "114622d5f56bc8c27d2dc01059e4ea975069643f5d0f24da585f62854191bb1b",
+        "tracked": false
+      },
+      {
+        "path": "source-sdk-2013-master/game/bin/x64/libfbxsdk.dll",
+        "bytes": 9216384,
+        "sha256": "e04a178b1a2e75584a3aa7970cfd7bcc12efba087683f7be30bfa649d31bfd77",
+        "tracked": false
+      },
+      {
+        "path": "source-sdk-2013-master/game/bin/x64/libfontconfig-1.dll",
+        "bytes": 808455,
+        "sha256": "2e92d7fa337b05ef8931b959aaf1a64a2786dcee13b0f500c2f3ff98ccaffb0e",
+        "tracked": false
+      },
+      {
+        "path": "source-sdk-2013-master/game/bin/x64/libfreetype-6.dll",
+        "bytes": 1530855,
+        "sha256": "ffcad0cbfbf02a242630395be9213c97ff40a08683ca64ad127ab076e33d4972",
+        "tracked": false
+      },
+      {
+        "path": "source-sdk-2013-master/game/bin/x64/libharfbuzz-0.dll",
+        "bytes": 2092948,
+        "sha256": "2e83b726b5232a62661598e96b9c7ddb0a89e9433349bd5fc54e0ad042384f92",
+        "tracked": false
+      },
+      {
+        "path": "source-sdk-2013-master/game/bin/x64/libswscale-5.dll",
+        "bytes": 1283432,
+        "sha256": "0ef8ffe68f41957b36a3f0390e8fb13e400b41cc7e0f63c2bb43d18ab8c5419c",
+        "tracked": false
+      },
+      {
+        "path": "source-sdk-2013-master/game/bin/x64/libxml2-2.dll",
+        "bytes": 2423793,
+        "sha256": "80e7a169a79eada651f778f8b0ce620a6645bf0c88c5aed6475aaa4f7e31f5c8",
+        "tracked": false
+      },
+      {
+        "path": "source-sdk-2013-master/game/bin/x64/materialsystem.dll",
+        "bytes": 1171552,
+        "sha256": "dd8059fa55f22e8088a6b9ec33adc7425ea857f916b3264b8055159a4bc8d4f2",
+        "tracked": false
+      },
+      {
+        "path": "source-sdk-2013-master/game/bin/x64/networksystem.dll",
+        "bytes": 226912,
+        "sha256": "bcccd8b989c4aa378955bb84239824a561da9cc28e2486929c08936ef9f1d279",
+        "tracked": false
+      },
+      {
+        "path": "source-sdk-2013-master/game/bin/x64/p4lib.dll",
+        "bytes": 8087648,
+        "sha256": "d4ba91abad44dc613f77b87b1ff8e17b1ed3a0d729eb1dd3ec7785a534ab41de",
+        "tracked": false
+      },
+      {
+        "path": "source-sdk-2013-master/game/bin/x64/replay.dll",
+        "bytes": 751200,
+        "sha256": "a39da2a666210ba162e8a670da72ee345c7f946c15a1548842128a9c535ba09f",
+        "tracked": false
+      },
+      {
+        "path": "source-sdk-2013-master/game/bin/x64/scenefilecache.dll",
+        "bytes": 213600,
+        "sha256": "760d6f17dcade6bfeb68cf363fa02864d48d52a679888be81061248ca8e5c507",
+        "tracked": false
+      },
+      {
+        "path": "source-sdk-2013-master/game/bin/x64/SDL2.dll",
+        "bytes": 2500096,
+        "sha256": "de23db1694a3c7a4a735e7ecd3d214b2023cc2267922c6c35d30c7fc7370d677",
+        "tracked": false
+      },
+      {
+        "path": "source-sdk-2013-master/game/bin/x64/ServerBrowser.dll",
+        "bytes": 1443424,
+        "sha256": "6763b25daef7ff61813749763fab4f088d490aa1535aa351b6115e4405a89d04",
+        "tracked": false
+      },
+      {
+        "path": "source-sdk-2013-master/game/bin/x64/serverplugin_empty.dll",
+        "bytes": 373248,
+        "sha256": "6ad12cb5b295383457a34216e248fbcdc7bfbe8e2e68163932ed2540c1933852",
+        "tracked": false
+      },
+      {
+        "path": "source-sdk-2013-master/game/bin/x64/shaderapidx9.dll",
+        "bytes": 816736,
+        "sha256": "eadbea8cfe02459f9d1d979d92fea6f16f6b27f317241a15d8358a4ae8e33e23",
+        "tracked": false
+      },
+      {
+        "path": "source-sdk-2013-master/game/bin/x64/shaderapiempty.dll",
+        "bytes": 165472,
+        "sha256": "24c8528f30bb8e410d755033c9d6cc1d12f4d1439cae056738a360a230ee537e",
+        "tracked": false
+      },
+      {
+        "path": "source-sdk-2013-master/game/bin/x64/shaderapivk.dll",
+        "bytes": 801376,
+        "sha256": "a534d5f239f5000de146489db2e2ca8d101055153e3308281f8bc492b0ff09e5",
+        "tracked": false
+      },
+      {
+        "path": "source-sdk-2013-master/game/bin/x64/soundemittersystem.dll",
+        "bytes": 267872,
+        "sha256": "bad288272b77489dd9434169a3a861cf6153de9a35355f4cb5fc8c983fa84e4f",
+        "tracked": false
+      },
+      {
+        "path": "source-sdk-2013-master/game/bin/x64/soundsystem.dll",
+        "bytes": 415328,
+        "sha256": "9a1a119e15e14f354052787ba2d06a3271af6aa140db7a664f8684f54022704a",
+        "tracked": false
+      },
+      {
+        "path": "source-sdk-2013-master/game/bin/x64/stdshader_dbg.dll",
+        "bytes": 407136,
+        "sha256": "d142c3c3600ef721e5fe4381037e14f4ed6e8236a4d5f67d39880421d17425b0",
+        "tracked": false
+      },
+      {
+        "path": "source-sdk-2013-master/game/bin/x64/stdshader_dx6.dll",
+        "bytes": 515168,
+        "sha256": "5344cdcf107a1d335e86a5972c4364b61c827eab4fc7840be5a5a0c546ca1d75",
+        "tracked": false
+      },
+      {
+        "path": "source-sdk-2013-master/game/bin/x64/stdshader_dx7.dll",
+        "bytes": 419936,
+        "sha256": "7a3ba8434225647f7c34938da528c860ac8b0350047df0f4850ae4a004a90def",
+        "tracked": false
+      },
+      {
+        "path": "source-sdk-2013-master/game/bin/x64/stdshader_dx8.dll",
+        "bytes": 676960,
+        "sha256": "c07662aa4e2e521ff5bc878a9b3c79dc8cdfe45db6cddfefa446fcb6cc7aec14",
+        "tracked": false
+      },
+      {
+        "path": "source-sdk-2013-master/game/bin/x64/stdshader_dx9.dll",
+        "bytes": 946784,
+        "sha256": "b52d5194677df8f953932ce4e6ab8581363ac3c4760699f55c8d6ca3c1d69d66",
+        "tracked": false
+      },
+      {
+        "path": "source-sdk-2013-master/game/bin/x64/steam_api64.dll",
+        "bytes": 298856,
+        "sha256": "a44e5537939ae4eebc69000589aa9b2437a667813a1657cc779198bae9b815a9",
+        "tracked": false
+      },
+      {
+        "path": "source-sdk-2013-master/game/bin/x64/steamclient64.dll",
+        "bytes": 23688912,
+        "sha256": "7374088e1d97045f8895dd93efc6f8924e0bdbdcbef95aa47e524009dd2b9130",
+        "tracked": false
+      },
+      {
+        "path": "source-sdk-2013-master/game/bin/x64/studiorender.dll",
+        "bytes": 780384,
+        "sha256": "4765b37069e67127a76687364da66e6bd29b4305db1cb7ae0be27beaed003cc6",
+        "tracked": false
+      },
+      {
+        "path": "source-sdk-2013-master/game/bin/x64/tier0.dll",
+        "bytes": 415328,
+        "sha256": "089c71ffffebf0bc9b72e7586ed57162028d781fe08bb129661c6a82fed92010",
+        "tracked": false
+      },
+      {
+        "path": "source-sdk-2013-master/game/bin/x64/tier0_s64.dll",
+        "bytes": 397160,
+        "sha256": "21227641cd6c59e64611abfa0d6e0ec465d2874abbf30166b52a4ddcc659a635",
+        "tracked": false
+      },
+      {
+        "path": "source-sdk-2013-master/game/bin/x64/unicode.dll",
+        "bytes": 153184,
+        "sha256": "abe6f9509924a17d1c4bb01b3baa6c817c4de99579b378bde06629f843e3d827",
+        "tracked": false
+      },
+      {
+        "path": "source-sdk-2013-master/game/bin/x64/unitlib.dll",
+        "bytes": 124512,
+        "sha256": "b3716d39b8b1732dff1084b4d79fbd2c6fc5d6c69737cc28d3b962ce893953f8",
+        "tracked": false
+      },
+      {
+        "path": "source-sdk-2013-master/game/bin/x64/vaudio_celt.dll",
+        "bytes": 280672,
+        "sha256": "2863a03ec9a47119110442843b7f010a0dfb1497417719640c0d1ce693285129",
+        "tracked": false
+      },
+      {
+        "path": "source-sdk-2013-master/game/bin/x64/vaudio_minimp3.dll",
+        "bytes": 180832,
+        "sha256": "0055ef895809e4b6e3d9ab89505e9103a9f4db82820f0fdefd15c9cec4d808b5",
+        "tracked": false
+      },
+      {
+        "path": "source-sdk-2013-master/game/bin/x64/vgui2.dll",
+        "bytes": 686688,
+        "sha256": "2acda2b4ad5c370c0535ef621b8b3996b9504befd9fabc876fc1e6d983789e00",
+        "tracked": false
+      },
+      {
+        "path": "source-sdk-2013-master/game/bin/x64/vguimatsurface.dll",
+        "bytes": 1338976,
+        "sha256": "a06ccdabecad54507eff84a20b44b484fc51fdd8dd052932430758e793a08b70",
+        "tracked": false
+      },
+      {
+        "path": "source-sdk-2013-master/game/bin/x64/video64.dll",
+        "bytes": 4610448,
+        "sha256": "bd0b26c5ce10647ab04bdedc8d33d7850e678f1a285748b46290c669e2f187fb",
+        "tracked": false
+      },
+      {
+        "path": "source-sdk-2013-master/game/bin/x64/video_quicktime.dll",
+        "bytes": 121952,
+        "sha256": "30784862831b787069333ca1f18d4aa1245f6cbaa0ecb2de936bbb1b583a3d10",
+        "tracked": false
+      },
+      {
+        "path": "source-sdk-2013-master/game/bin/x64/video_services.dll",
+        "bytes": 219744,
+        "sha256": "dfe462e725a0f51e7f57c13d2798a551d5079538874d391499f2390805454e75",
+        "tracked": false
+      },
+      {
+        "path": "source-sdk-2013-master/game/bin/x64/video_source2wrapper.dll",
+        "bytes": 238688,
+        "sha256": "f2854e659ba85dc49031ebccfd5d844e85bde6c9b4aaf51be73fe250ea9cb204",
+        "tracked": false
+      },
+      {
+        "path": "source-sdk-2013-master/game/bin/x64/vphysics.dll",
+        "bytes": 1381472,
+        "sha256": "8cb09dc7a4b711f6bf64ccdac12c7b16e9dcf7027dc25c74a57741fcf54e6f9c",
+        "tracked": false
+      },
+      {
+        "path": "source-sdk-2013-master/game/bin/x64/vrad_dll.dll",
+        "bytes": 1242624,
+        "sha256": "16fbd1d1da3571b712ca113bafb49fa53ffa4133599b6020507e02d089cb3f72",
+        "tracked": false
+      },
+      {
+        "path": "source-sdk-2013-master/game/bin/x64/vscript.dll",
+        "bytes": 753248,
+        "sha256": "a2d3ff0050016670af2886a7052fbdb41600f3e83782b1d042060a4b6e682192",
+        "tracked": false
+      },
+      {
+        "path": "source-sdk-2013-master/game/bin/x64/vstdlib.dll",
+        "bytes": 318048,
+        "sha256": "7f21c5572e520310f42d3329d9bde6b995cdb552d9cbb87728e5deeee765253b",
+        "tracked": false
+      },
+      {
+        "path": "source-sdk-2013-master/game/bin/x64/vstdlib_s64.dll",
+        "bytes": 715112,
+        "sha256": "ac72e848de36f48c0436cb45006e2aadd86595423d72d40a22710a9bf29b2e9d",
+        "tracked": false
+      },
+      {
+        "path": "source-sdk-2013-master/game/bin/x64/vtex_dll.dll",
+        "bytes": 638560,
+        "sha256": "acc981e6fc3e91376e625b6d902c4f88296cf0f73d4f6ee9d5b6ea2a246ec12c",
+        "tracked": false
+      },
+      {
+        "path": "source-sdk-2013-master/game/bin/x64/vvis_dll.dll",
+        "bytes": 651264,
+        "sha256": "bf25972610cab237af33bc8fb82158815fef7d5422f64dc7beaaa7c5108db8ca",
+        "tracked": false
+      },
+      {
+        "path": "source-sdk-2013-master/game/bin/xinput1_3.dll",
+        "bytes": 68888,
+        "sha256": "cc42da948da5be1186ed92265f2b5dd895795ac9ed264efe822b242946ad9f39",
+        "tracked": false
+      }
+    ],
+    "Blue Engine Core/lib/public": [
+      {
+        "path": "Blue Engine Core/lib/public/bimg.lib",
+        "bytes": 1149754,
+        "sha256": "ce8f9f4d3845a9b9578fe1b44d7a8a12290f0bdc6725e13247a4c7bde600cd9e",
+        "tracked": false
+      },
+      {
+        "path": "Blue Engine Core/lib/public/bimg_decode.lib",
+        "bytes": 1239620,
+        "sha256": "b947db6b8e42966ef119183a4fdb95b9a6aa8cade02c4236796d7886753a8865",
+        "tracked": false
+      },
+      {
+        "path": "Blue Engine Core/lib/public/bimg_encode.lib",
+        "bytes": 915856,
+        "sha256": "3955da4898542d1e74f733454a6ebd2de22c5fd8e7b402557076f705725bdf69",
+        "tracked": false
+      },
+      {
+        "path": "Blue Engine Core/lib/public/Bridge.lib",
+        "bytes": 92908,
+        "sha256": "b205838124327bbef0bd54ff6cf82e78427586940fa3e7ae9c863992b41dbfd6",
+        "tracked": false
+      },
+      {
+        "path": "Blue Engine Core/lib/public/bx.lib",
+        "bytes": 796150,
+        "sha256": "69b261ac4ac01d5469f9c87eb5df1cecb07de0350bebe05684b2c99a07baf70c",
+        "tracked": false
+      },
+      {
+        "path": "Blue Engine Core/lib/public/Engine.lib",
+        "bytes": 5176,
+        "sha256": "81e7d56b2e51f61e87ad4e2251d2941a87cc621250745e18b42ddcf0868d7613",
+        "tracked": false
+      },
+      {
+        "path": "Blue Engine Core/lib/public/fgdlib.lib",
+        "bytes": 2189536,
+        "sha256": "787c8b5bbad19332746366832a22958d5faa1df740e85e9a7038b5a92b1e1ae5",
+        "tracked": false
+      },
+      {
+        "path": "Blue Engine Core/lib/public/game_shader_generic_example.lib",
+        "bytes": 2220,
+        "sha256": "fb2610b28d711e2bd0eb2fada826f2a7e477e8f43973a61d85d37e8cebf65fd8",
+        "tracked": false
+      },
+      {
+        "path": "Blue Engine Core/lib/public/glfw3.dll",
+        "bytes": 232448,
+        "sha256": "4429adff46d4d1038bb5836cecc59661eef7126e4941de6fdfde8855e7c14bb1",
+        "tracked": false
+      },
+      {
+        "path": "Blue Engine Core/lib/public/glfw3.lib",
+        "bytes": 706276,
+        "sha256": "add69a85d68a5304c49f306e99619a7169d182012e635d3b58143f511ec31e60",
+        "tracked": false
+      },
+      {
+        "path": "Blue Engine Core/lib/public/glfw3_mt.lib",
+        "bytes": 706026,
+        "sha256": "27eaaa5ba43324a5b24f895bdf0f84c18a097af0911a26d21ac92b390345be2c",
+        "tracked": false
+      },
+      {
+        "path": "Blue Engine Core/lib/public/glfw3dll.lib",
+        "bytes": 31378,
+        "sha256": "3b1e0f2e4e9f443838a0917b7c58aedc4af2c25823a811254a75c5b1ad62e0d3",
+        "tracked": false
+      },
+      {
+        "path": "Blue Engine Core/lib/public/IArchitecture(tier0).lib",
+        "bytes": 9728,
+        "sha256": "55cf07f6f9c532539a6eb74fb12006b6dadf38679ed2131fc681df7fc9baaa98",
+        "tracked": false
+      },
+      {
+        "path": "Blue Engine Core/lib/public/IArchitecture.lib",
+        "bytes": 3986,
+        "sha256": "f16e7b6cbba1277a729d3baaf6fd05a3807f0ce993f22d4798810dc17cc46491",
+        "tracked": false
+      },
+      {
+        "path": "Blue Engine Core/lib/public/joltphysics_blue.lib",
+        "bytes": 306506012,
+        "sha256": "3121ca7befc20017d2ead2a5c338c9f317e6d78b34da544fe6820b11bfe82af9",
+        "tracked": false
+      },
+      {
+        "path": "Blue Engine Core/lib/public/LOD.lib",
+        "bytes": 528826,
+        "sha256": "5151d35cfccaaa4f560a80af349d9bbde05409bcfb6673a679a396e20a7b3ce6",
+        "tracked": false
+      },
+      {
+        "path": "Blue Engine Core/lib/public/mathlib.lib",
+        "bytes": 1688216,
+        "sha256": "aebacf647598b3099ffee1bf738e214dd6bcbf0f36b950435d6fd8ff0b2bf461",
+        "tracked": false
+      },
+      {
+        "path": "Blue Engine Core/lib/public/matsys_controls.lib",
+        "bytes": 13236818,
+        "sha256": "2d3a29d59668c8ac636659247984bc4f1411f555284127a620a55d7d44168081",
+        "tracked": false
+      },
+      {
+        "path": "Blue Engine Core/lib/public/Physics.lib",
+        "bytes": 3740222,
+        "sha256": "29f38885dbe0626182787d6d52db7ec630982971ac50aab42444ac022ce57d34",
+        "tracked": false
+      },
+      {
+        "path": "Blue Engine Core/lib/public/raytrace.lib",
+        "bytes": 620364,
+        "sha256": "56dc7c321d9908754eeb5b50e7e8abb6e042f9bbf3171fd912f2d6301be04bb0",
+        "tracked": false
+      },
+      {
+        "path": "Blue Engine Core/lib/public/shaderbgfx.lib",
+        "bytes": 6025338,
+        "sha256": "b31e4e83aa53ff64de32cbc380e3d0a7a70c8ef39abab088accd6c08d4c24405",
+        "tracked": false
+      },
+      {
+        "path": "Blue Engine Core/lib/public/tier0.lib",
+        "bytes": 15408,
+        "sha256": "f77c4445e3ff22456371459f2d03a4a92194c4317f86657ec21555df7adbe6f4",
+        "tracked": false
+      },
+      {
+        "path": "Blue Engine Core/lib/public/tier0_static.lib",
+        "bytes": 5450818,
+        "sha256": "6beef45e30b50064081bfb2d12bfbbb1cb04ad080afd9fc378372fb0e3e42821",
+        "tracked": false
+      },
+      {
+        "path": "Blue Engine Core/lib/public/tier1.lib",
+        "bytes": 6852826,
+        "sha256": "4f3bbec696247ca167749df51c41b72d053309d381364782b3d219b595984709",
+        "tracked": false
+      },
+      {
+        "path": "Blue Engine Core/lib/public/vgui_controls.lib",
+        "bytes": 42794722,
+        "sha256": "4f796c7e4f4bde1c9d2e762922b5d4257fdb1b3153edeec8ac1af8df0a631325",
+        "tracked": false
+      },
+      {
+        "path": "Blue Engine Core/lib/public/VPhysics-Jolt.lib",
+        "bytes": 4474,
+        "sha256": "b7dc2dc0fd1caa3998d9880a8e150929ef1bd039b89bbacfb9d4c19b56149719",
+        "tracked": false
+      }
+    ]
+  }
+}

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <!-- 中文：源码构建独立输出。/ English: Isolate source-build outputs. -->
+  <PropertyGroup>
+    <BlueBgfxRoot>$(MSBuildThisFileDirectory)</BlueBgfxRoot>
+    <BlueBgfxBuild>$(BlueBgfxRoot)build\$(Configuration)</BlueBgfxBuild>
+    <BlueBgfxInstall>$(BlueBgfxRoot)install\$(Configuration)</BlueBgfxInstall>
+    <BlueBgfxCMake Condition="'$(BlueBgfxCMake)' == ''">$(BlueBgfxRoot)tools\cmake-3.31.6-windows-x86_64\bin\cmake.exe</BlueBgfxCMake>
+    <DisableFastUpToDateCheck>true</DisableFastUpToDateCheck>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Platform)' == 'x64'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>$(BlueBgfxInstall)\include;$(BlueBgfxInstall)\include\bx\compat\msvc;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+    </ClCompile>
+  </ItemDefinitionGroup>
+  <!-- 中文：仅由 Utility 项目构建，Engine 通过项目引用等待，避免重复并行构建。 -->
+  <!-- English: Only the utility project builds; Engine waits through its reference. -->
+  <Target Name="BlueBuildBgfxFromSource" BeforeTargets="PrepareForBuild" Condition="'$(ConfigurationType)' == 'Utility' and '$(Platform)' == 'x64' and '$(DesignTimeBuild)' != 'true'">
+    <Error Condition="!Exists('$(BlueBgfxCMake)')" Text="CMake missing: set BlueBgfxCMake to the full cmake.exe path." />
+    <Error Condition="!Exists('$(BlueBgfxRoot)upstream\CMakeLists.txt')" Text="Missing bgfx.cmake source checkout." />
+    <Message Importance="high" Text="[Blue Engine] Building bgfx, bx and bimg from source..." />
+    <Exec Command="&quot;$(BlueBgfxCMake)&quot; -S &quot;$(BlueBgfxRoot).&quot; -B &quot;$(BlueBgfxBuild)&quot; -G &quot;Visual Studio 17 2022&quot; -A x64 -DCMAKE_INSTALL_PREFIX=&quot;$(BlueBgfxInstall)&quot;" />
+    <Exec Command="&quot;$(BlueBgfxCMake)&quot; --build &quot;$(BlueBgfxBuild)&quot; --config $(Configuration) --parallel 4" />
+    <Exec Command="&quot;$(BlueBgfxCMake)&quot; --install &quot;$(BlueBgfxBuild)&quot; --config $(Configuration)" />
+  </Target>
+</Project>

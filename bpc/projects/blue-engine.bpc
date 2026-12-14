@@ -1,0 +1,612 @@
+{
+  "format": 1,
+  "projects": [
+    {
+      "id": "mathlib",
+      "template": "source-sdk-2013-master/src/mathlib/mathlib_win64.vcxproj",
+      "template_targets": [
+        "windows-nt6-amd64-vs2022"
+      ],
+      "dependencies": [],
+      "link_dependencies": [],
+      "source_dependencies": [],
+      "remove_legacy_vpc_checks": true,
+      "library_set": "sdk",
+      "abi": "windows-amd64-msvc143-${configuration}-mathlib",
+      "artifact_name": "mathlib.lib"
+    },
+    {
+      "id": "tier1",
+      "template": "source-sdk-2013-master/src/tier1/tier1_win64.vcxproj",
+      "template_targets": [
+        "windows-nt6-amd64-vs2022"
+      ],
+      "dependencies": [],
+      "link_dependencies": [],
+      "source_dependencies": [],
+      "remove_legacy_vpc_checks": true,
+      "library_set": "sdk",
+      "abi": "windows-amd64-msvc143-${configuration}-tier1",
+      "artifact_name": "tier1.lib"
+    },
+    {
+      "id": "vgui-controls",
+      "template": "source-sdk-2013-master/src/vgui2/vgui_controls/vgui_controls_win64.vcxproj",
+      "template_targets": [
+        "windows-nt6-amd64-vs2022"
+      ],
+      "dependencies": [],
+      "link_dependencies": [],
+      "source_dependencies": [],
+      "remove_legacy_vpc_checks": true,
+      "library_set": "sdk",
+      "abi": "windows-amd64-msvc143-${configuration}-vgui-controls",
+      "artifact_name": "vgui_controls.lib"
+    },
+    {
+      "id": "game-shaders-hl2mp",
+      "template": "source-sdk-2013-master/src/materialsystem/stdshaders/game_shader_generic_example_win64_hl2mp.vcxproj",
+      "template_targets": [
+        "windows-nt6-amd64-vs2022"
+      ],
+      "dependencies": [],
+      "link_dependencies": [],
+      "source_dependencies": [
+        "mathlib",
+        "tier1"
+      ],
+      "remove_legacy_vpc_checks": true,
+      "library_set": "sdk",
+      "abi": "windows-amd64-msvc143-${configuration}-game-shaders-hl2mp",
+      "artifact_name": "game_shader_generic_example.lib"
+    },
+    {
+      "id": "client-hl2mp",
+      "template": "source-sdk-2013-master/src/game/client/client_win64_hl2mp.vcxproj",
+      "template_targets": [
+        "windows-nt6-amd64-vs2022"
+      ],
+      "dependencies": [],
+      "link_dependencies": [],
+      "source_dependencies": [
+        "bridge",
+        "mathlib",
+        "matsys_controls",
+        "raytrace",
+        "tier1",
+        "vgui-controls"
+      ],
+      "remove_legacy_vpc_checks": true,
+      "library_set": "sdk",
+      "abi": "windows-amd64-msvc143-${configuration}-client-hl2mp",
+      "artifact_name": "client.lib"
+    },
+    {
+      "id": "server-hl2mp",
+      "template": "source-sdk-2013-master/src/game/server/server_win64_hl2mp.vcxproj",
+      "template_targets": [
+        "windows-nt6-amd64-vs2022"
+      ],
+      "dependencies": [],
+      "link_dependencies": [],
+      "source_dependencies": [
+        "bridge",
+        "mathlib",
+        "tier1"
+      ],
+      "remove_legacy_vpc_checks": true,
+      "library_set": "sdk",
+      "abi": "windows-amd64-msvc143-${configuration}-server-hl2mp",
+      "artifact_name": "server.lib"
+    },
+    {
+      "id": "raytrace",
+      "template": "source-sdk-2013-master/src/raytrace/raytrace_win64.vcxproj",
+      "template_targets": [
+        "windows-nt6-amd64-vs2022"
+      ],
+      "dependencies": [],
+      "link_dependencies": [],
+      "source_dependencies": [],
+      "remove_legacy_vpc_checks": true,
+      "library_set": "sdk",
+      "abi": "windows-amd64-msvc143-${configuration}-raytrace",
+      "artifact_name": "raytrace.lib"
+    },
+    {
+      "id": "fgdlib",
+      "template": "source-sdk-2013-master/src/fgdlib/fgdlib_win64.vcxproj",
+      "template_targets": [
+        "windows-nt6-amd64-vs2022"
+      ],
+      "dependencies": [],
+      "link_dependencies": [],
+      "source_dependencies": [],
+      "remove_legacy_vpc_checks": true,
+      "library_set": "sdk",
+      "abi": "windows-amd64-msvc143-${configuration}-fgdlib",
+      "artifact_name": "fgdlib.lib"
+    },
+    {
+      "id": "caption-compiler",
+      "template": "source-sdk-2013-master/src/utils/captioncompiler/captioncompiler_win64.vcxproj",
+      "template_targets": [
+        "windows-nt6-amd64-vs2022"
+      ],
+      "dependencies": [],
+      "link_dependencies": [],
+      "source_dependencies": [
+        "mathlib",
+        "tier1"
+      ],
+      "remove_legacy_vpc_checks": true
+    },
+    {
+      "id": "qc-eyes",
+      "template": "source-sdk-2013-master/src/utils/qc_eyes/qc_eyes_win64.vcxproj",
+      "template_targets": [
+        "windows-nt6-amd64-vs2022"
+      ],
+      "dependencies": [],
+      "link_dependencies": [],
+      "source_dependencies": [
+        "tier1"
+      ],
+      "remove_legacy_vpc_checks": true
+    },
+    {
+      "id": "server-plugin-empty",
+      "template": "source-sdk-2013-master/src/utils/serverplugin_sample/serverplugin_empty_win64.vcxproj",
+      "template_targets": [
+        "windows-nt6-amd64-vs2022"
+      ],
+      "dependencies": [],
+      "link_dependencies": [],
+      "source_dependencies": [
+        "mathlib",
+        "tier1"
+      ],
+      "remove_legacy_vpc_checks": true,
+      "library_set": "sdk",
+      "abi": "windows-amd64-msvc143-${configuration}-server-plugin-empty",
+      "artifact_name": "serverplugin_empty.lib"
+    },
+    {
+      "id": "vvis-launcher",
+      "template": "source-sdk-2013-master/src/utils/vvis_launcher/vvis_launcher_win64.vcxproj",
+      "template_targets": [
+        "windows-nt6-amd64-vs2022"
+      ],
+      "dependencies": [],
+      "link_dependencies": [],
+      "source_dependencies": [
+        "tier1"
+      ],
+      "remove_legacy_vpc_checks": true
+    },
+    {
+      "id": "vvis",
+      "template": "source-sdk-2013-master/src/utils/vvis/vvis_dll_win64.vcxproj",
+      "template_targets": [
+        "windows-nt6-amd64-vs2022"
+      ],
+      "dependencies": [],
+      "link_dependencies": [],
+      "source_dependencies": [
+        "mathlib",
+        "tier1"
+      ],
+      "remove_legacy_vpc_checks": true,
+      "library_set": "sdk",
+      "abi": "windows-amd64-msvc143-${configuration}-vvis",
+      "artifact_name": "vvis_dll.lib"
+    },
+    {
+      "id": "vtf-diff",
+      "template": "source-sdk-2013-master/src/utils/vtfdiff/vtfdiff_win64.vcxproj",
+      "template_targets": [
+        "windows-nt6-amd64-vs2022"
+      ],
+      "dependencies": [],
+      "link_dependencies": [],
+      "source_dependencies": [
+        "mathlib",
+        "tier1"
+      ],
+      "remove_legacy_vpc_checks": true
+    },
+    {
+      "id": "vtf2tga",
+      "template": "source-sdk-2013-master/src/utils/vtf2tga/vtf2tga_win64.vcxproj",
+      "template_targets": [
+        "windows-nt6-amd64-vs2022"
+      ],
+      "dependencies": [],
+      "link_dependencies": [],
+      "source_dependencies": [
+        "mathlib",
+        "tier1"
+      ],
+      "remove_legacy_vpc_checks": true
+    },
+    {
+      "id": "vrad",
+      "template": "source-sdk-2013-master/src/utils/vrad/vrad_dll_win64.vcxproj",
+      "template_targets": [
+        "windows-nt6-amd64-vs2022"
+      ],
+      "dependencies": [],
+      "link_dependencies": [],
+      "source_dependencies": [
+        "mathlib",
+        "raytrace",
+        "tier1"
+      ],
+      "remove_legacy_vpc_checks": true,
+      "library_set": "sdk",
+      "abi": "windows-amd64-msvc143-${configuration}-vrad",
+      "artifact_name": "vrad_dll.lib"
+    },
+    {
+      "id": "vrad-launcher",
+      "template": "source-sdk-2013-master/src/utils/vrad_launcher/vrad_launcher_win64.vcxproj",
+      "template_targets": [
+        "windows-nt6-amd64-vs2022"
+      ],
+      "dependencies": [],
+      "link_dependencies": [],
+      "source_dependencies": [
+        "tier1"
+      ],
+      "remove_legacy_vpc_checks": true
+    },
+    {
+      "id": "vbsp",
+      "template": "source-sdk-2013-master/src/utils/vbsp/vbsp_win64.vcxproj",
+      "template_targets": [
+        "windows-nt6-amd64-vs2022"
+      ],
+      "dependencies": [],
+      "link_dependencies": [],
+      "source_dependencies": [
+        "fgdlib",
+        "mathlib",
+        "tier1"
+      ],
+      "remove_legacy_vpc_checks": true
+    },
+    {
+      "id": "vice",
+      "template": "source-sdk-2013-master/src/utils/vice/vice_win64.vcxproj",
+      "template_targets": [
+        "windows-nt6-amd64-vs2022"
+      ],
+      "dependencies": [],
+      "link_dependencies": [],
+      "source_dependencies": [
+        "mathlib",
+        "tier1"
+      ],
+      "remove_legacy_vpc_checks": true
+    },
+    {
+      "id": "motion-mapper",
+      "template": "source-sdk-2013-master/src/utils/motionmapper/motionmapper_win64.vcxproj",
+      "template_targets": [
+        "windows-nt6-amd64-vs2022"
+      ],
+      "dependencies": [],
+      "link_dependencies": [],
+      "source_dependencies": [
+        "mathlib",
+        "tier1"
+      ],
+      "remove_legacy_vpc_checks": true
+    },
+    {
+      "id": "height2normal",
+      "template": "source-sdk-2013-master/src/utils/height2normal/height2normal_win64.vcxproj",
+      "template_targets": [
+        "windows-nt6-amd64-vs2022"
+      ],
+      "dependencies": [],
+      "link_dependencies": [],
+      "source_dependencies": [
+        "mathlib",
+        "tier1"
+      ],
+      "remove_legacy_vpc_checks": true
+    },
+    {
+      "id": "gl-view",
+      "template": "source-sdk-2013-master/src/utils/glview/glview_win64.vcxproj",
+      "template_targets": [
+        "windows-nt6-amd64-vs2022"
+      ],
+      "dependencies": [],
+      "link_dependencies": [],
+      "source_dependencies": [
+        "mathlib",
+        "tier1"
+      ],
+      "remove_legacy_vpc_checks": true
+    },
+    {
+      "id": "tga-diff",
+      "template": "source-sdk-2013-master/src/utils/tgadiff/tgadiff_win64.vcxproj",
+      "template_targets": [
+        "windows-nt6-amd64-vs2022"
+      ],
+      "dependencies": [],
+      "link_dependencies": [],
+      "source_dependencies": [
+        "mathlib",
+        "tier1"
+      ],
+      "remove_legacy_vpc_checks": true
+    },
+    {
+      "id": "engine",
+      "template": "Blue Engine Core/Engine/Engine.vcxproj",
+      "template_targets": [
+        "windows-nt6-amd64-vs2022"
+      ],
+      "dependencies": [
+        "openal",
+        "materialsystem_bgfx"
+      ],
+      "link_dependencies": [
+        "lod",
+        "iarchitecture",
+        "tier0"
+      ],
+      "source_dependencies": [
+        "vphysics-jolt"
+      ],
+      "library_set": "engine",
+      "abi": "windows-amd64-msvc143-${configuration}-engine",
+      "artifact_name": "Engine.lib"
+    },
+    {
+      "id": "iarchitecture",
+      "template": "Blue Engine Core/IArchitecture/IArchitecture.vcxproj",
+      "template_targets": [
+        "windows-nt6-amd64-vs2022"
+      ],
+      "dependencies": [],
+      "link_dependencies": [],
+      "source_dependencies": [],
+      "library_set": "engine",
+      "abi": "windows-amd64-msvc143-${configuration}-iarchitecture",
+      "artifact_name": "IArchitecture.lib"
+    },
+    {
+      "id": "main",
+      "template": "Blue Engine Core/Main/Main.vcxproj",
+      "template_targets": [
+        "windows-nt6-amd64-vs2022"
+      ],
+      "dependencies": [
+        "launcher"
+      ],
+      "link_dependencies": [],
+      "source_dependencies": []
+    },
+    {
+      "id": "launcher",
+      "template": "Blue Engine Core/Launcher/Launcher.vcxproj",
+      "template_targets": [
+        "windows-nt6-amd64-vs2022"
+      ],
+      "dependencies": [
+        "engine"
+      ],
+      "link_dependencies": [
+        "bridge"
+      ],
+      "source_dependencies": [],
+      "library_set": "engine",
+      "abi": "windows-amd64-msvc143-${configuration}-launcher",
+      "artifact_name": "launcher.lib"
+    },
+    {
+      "id": "bridge",
+      "template": "Bridge/Bridge/Bridge.vcxproj",
+      "template_targets": [
+        "windows-nt6-amd64-vs2022"
+      ],
+      "dependencies": [],
+      "link_dependencies": [],
+      "source_dependencies": [
+        "tier1"
+      ],
+      "library_set": "engine",
+      "abi": "windows-amd64-msvc143-${configuration}-bridge",
+      "artifact_name": "Bridge.lib"
+    },
+    {
+      "id": "tier0",
+      "template": "Blue Engine Core/tier0/tier0.vcxproj",
+      "template_targets": [
+        "windows-nt6-amd64-vs2022"
+      ],
+      "dependencies": [],
+      "link_dependencies": [
+        "iarchitecture"
+      ],
+      "source_dependencies": [],
+      "library_set": "engine",
+      "abi": "windows-amd64-msvc143-${configuration}-tier0",
+      "artifact_name": "tier0.lib"
+    },
+    {
+      "id": "lod",
+      "template": "Blue Engine Core/LOD/LOD.vcxproj",
+      "template_targets": [
+        "windows-nt6-amd64-vs2022"
+      ],
+      "dependencies": [],
+      "link_dependencies": [],
+      "source_dependencies": [],
+      "library_set": "engine",
+      "abi": "windows-amd64-msvc143-${configuration}-lod",
+      "artifact_name": "LOD.lib"
+    },
+    {
+      "id": "matsys_controls",
+      "template": "source-sdk-2013-master/src/vgui2/matsys_controls/matsys_controls_win64.vcxproj",
+      "template_targets": [
+        "windows-nt6-amd64-vs2022"
+      ],
+      "dependencies": [],
+      "link_dependencies": [],
+      "source_dependencies": [],
+      "remove_legacy_vpc_checks": true,
+      "library_set": "sdk",
+      "abi": "windows-amd64-msvc143-${configuration}-matsys_controls",
+      "artifact_name": "matsys_controls.lib"
+    },
+    {
+      "id": "bgfx-sources",
+      "template": "Blue Engine Core/bgfx/bgfx-sources.vcxproj",
+      "template_targets": [
+        "windows-nt6-amd64-vs2022"
+      ],
+      "dependencies": [],
+      "link_dependencies": [],
+      "source_dependencies": []
+    },
+    {
+      "id": "vphysics-jolt",
+      "template": "Blue Engine Core/VPhysics-Jolt-0.20/VPhysics-Jolt.vcxproj",
+      "template_targets": [
+        "windows-nt6-amd64-vs2022"
+      ],
+      "dependencies": [],
+      "link_dependencies": [],
+      "source_dependencies": [],
+      "library_set": "engine",
+      "abi": "windows-amd64-msvc143-${configuration}-vphysics-jolt",
+      "artifact_name": "VPhysics-Jolt.lib"
+    },
+    {
+      "id": "openal",
+      "template": "Blue Engine Core/OpenAL/OpenAL.vcxproj",
+      "template_targets": [
+        "windows-nt6-amd64-vs2022"
+      ],
+      "dependencies": [],
+      "link_dependencies": [],
+      "source_dependencies": []
+    },
+    {
+      "id": "vgui2",
+      "template": "Blue Engine Core/vgui2/vgui2.vcxproj",
+      "template_targets": [
+        "windows-nt6-amd64-vs2022"
+      ],
+      "dependencies": [],
+      "link_dependencies": [],
+      "source_dependencies": [],
+      "library_set": "engine",
+      "abi": "windows-amd64-msvc143-${configuration}-vgui2",
+      "artifact_name": "vgui2.lib"
+    },
+    {
+      "id": "vguimatsurface",
+      "template": "Blue Engine Core/vguimatsurface/vguimatsurface.vcxproj",
+      "template_targets": [
+        "windows-nt6-amd64-vs2022"
+      ],
+      "dependencies": [],
+      "link_dependencies": [],
+      "source_dependencies": [],
+      "library_set": "engine",
+      "abi": "windows-amd64-msvc143-${configuration}-vguimatsurface",
+      "artifact_name": "vguimatsurface.lib"
+    },
+    {
+      "id": "gameui",
+      "template": "Blue Engine Core/GameUI/GameUI.vcxproj",
+      "template_targets": [
+        "windows-nt6-amd64-vs2022"
+      ],
+      "dependencies": [],
+      "link_dependencies": [],
+      "source_dependencies": []
+    },
+    {
+      "id": "blue-offline-platform",
+      "template": "Bridge/OfflinePlatform/OfflinePlatform.vcxproj",
+      "template_targets": [
+        "windows-nt6-amd64-vs2022"
+      ],
+      "dependencies": [],
+      "link_dependencies": [],
+      "source_dependencies": [],
+      "library_set": "engine",
+      "abi": "windows-amd64-msvc143-${configuration}-blue-offline-platform",
+      "artifact_name": "steam_api64.lib"
+    },
+    {
+      "id": "materialsystem_bgfx",
+      "template": "Blue Engine Core/MaterialSystem_bgfx/MaterialSystem_bgfx.vcxproj",
+      "template_targets": [
+        "windows-nt6-amd64-vs2022"
+      ],
+      "dependencies": [
+        "iarchitecture"
+      ],
+      "link_dependencies": [],
+      "source_dependencies": []
+    }
+  ],
+  "scopes": {
+    "game": [
+      "client-hl2mp",
+      "server-hl2mp",
+      "game-shaders-hl2mp"
+    ],
+    "full": [
+      "mathlib",
+      "tier1",
+      "vgui-controls",
+      "game-shaders-hl2mp",
+      "client-hl2mp",
+      "server-hl2mp",
+      "raytrace",
+      "fgdlib",
+      "caption-compiler",
+      "qc-eyes",
+      "server-plugin-empty",
+      "vvis-launcher",
+      "vvis",
+      "vtf-diff",
+      "vtf2tga",
+      "vrad",
+      "vrad-launcher",
+      "vbsp",
+      "vice",
+      "motion-mapper",
+      "height2normal",
+      "gl-view",
+      "tga-diff",
+      "engine",
+      "iarchitecture",
+      "main",
+      "launcher",
+      "bridge",
+      "tier0",
+      "lod",
+      "matsys_controls",
+      "bgfx-sources",
+      "vphysics-jolt",
+      "openal",
+      "vgui2",
+      "vguimatsurface",
+      "gameui",
+      "blue-offline-platform",
+      "materialsystem_bgfx"
+    ]
+  }
+}

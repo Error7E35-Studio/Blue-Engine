@@ -1,0 +1,383 @@
+decorated	demangled
+??$V_sprintf_safe@$0BAE@@@YAHAEAY0BAE@DPEBDZZ	int __cdecl V_sprintf_safe<260>(char (& __ptr64)[260],char const * __ptr64,...)
+??$V_strcat_safe@$0BAE@@@YAPEADAEAY0BAE@DPEBDH@Z	char * __ptr64 __cdecl V_strcat_safe<260>(char (& __ptr64)[260],char const * __ptr64,int)
+??$V_strcpy_safe@$0BAE@@@YAXAEAY0BAE@DPEBD@Z	void __cdecl V_strcpy_safe<260>(char (& __ptr64)[260],char const * __ptr64)
+??0?$CUtlDict@HG@@QEAA@HHH@Z	public: __cdecl CUtlDict<int,unsigned short>::CUtlDict<int,unsigned short>(int,int,int) __ptr64
+??0?$CUtlMemory@DH@@QEAA@HH@Z	public: __cdecl CUtlMemory<char,int>::CUtlMemory<char,int>(int,int) __ptr64
+??0?$CUtlMemory@PEADH@@QEAA@HH@Z	public: __cdecl CUtlMemory<char * __ptr64,int>::CUtlMemory<char * __ptr64,int>(int,int) __ptr64
+??0?$CUtlMemory@PEAVIAppSystem@@H@@QEAA@HH@Z	public: __cdecl CUtlMemory<class IAppSystem * __ptr64,int>::CUtlMemory<class IAppSystem * __ptr64,int>(int,int) __ptr64
+??0?$CUtlMemory@U?$UtlRBTreeNode_t@UNode_t@?$CUtlMap@PEBDHGP6A_NAEBQEBD0@Z@@G@@G@@QEAA@HH@Z	public: __cdecl CUtlMemory<struct UtlRBTreeNode_t<struct CUtlMap<char const * __ptr64,int,unsigned short,bool (__cdecl*)(char const * __ptr64 const & __ptr64,char const * __ptr64 const & __ptr64)>::Node_t,unsigned short>,unsigned short>::CUtlMemory<struct UtlRBTreeNode_t<struct CUtlMap<char const * __ptr64,int,unsigned short,bool (__cdecl*)(char const * __ptr64 const & __ptr64,char const * __ptr64 const & __ptr64)>::Node_t,unsigned short>,unsigned short>(int,int) __ptr64
+??0?$CUtlMemory@UModule_t@CAppSystemGroup@@H@@QEAA@HH@Z	public: __cdecl CUtlMemory<struct CAppSystemGroup::Module_t,int>::CUtlMemory<struct CAppSystemGroup::Module_t,int>(int,int) __ptr64
+??0CAppSystemGroup@@QEAA@PEAV0@@Z	public: __cdecl CAppSystemGroup::CAppSystemGroup(class CAppSystemGroup * __ptr64) __ptr64
+??0CFSLoadModuleInfo@@QEAA@XZ	public: __cdecl CFSLoadModuleInfo::CFSLoadModuleInfo(void) __ptr64
+??0CFSMountContentInfo@@QEAA@XZ	public: __cdecl CFSMountContentInfo::CFSMountContentInfo(void) __ptr64
+??0CFSSearchPathsInit@@QEAA@XZ	public: __cdecl CFSSearchPathsInit::CFSSearchPathsInit(void) __ptr64
+??0CFSSteamSetupInfo@@QEAA@XZ	public: __cdecl CFSSteamSetupInfo::CFSSteamSetupInfo(void) __ptr64
+??0CSteamAppSystemGroup@@QEAA@PEAVIFileSystem@@PEAVCAppSystemGroup@@@Z	public: __cdecl CSteamAppSystemGroup::CSteamAppSystemGroup(class IFileSystem * __ptr64,class CAppSystemGroup * __ptr64) __ptr64
+??0CSteamApplication@@QEAA@PEAVCSteamAppSystemGroup@@@Z	public: __cdecl CSteamApplication::CSteamApplication(class CSteamAppSystemGroup * __ptr64) __ptr64
+??0CTempEnvVar@@QEAA@PEBD@Z	public: __cdecl CTempEnvVar::CTempEnvVar(char const * __ptr64) __ptr64
+??0CVguiMatSysApp@@QEAA@XZ	public: __cdecl CVguiMatSysApp::CVguiMatSysApp(void) __ptr64
+??1?$CUtlDict@HG@@QEAA@XZ	public: __cdecl CUtlDict<int,unsigned short>::~CUtlDict<int,unsigned short>(void) __ptr64
+??1?$CUtlMemory@DH@@QEAA@XZ	public: __cdecl CUtlMemory<char,int>::~CUtlMemory<char,int>(void) __ptr64
+??1?$CUtlMemory@PEADH@@QEAA@XZ	public: __cdecl CUtlMemory<char * __ptr64,int>::~CUtlMemory<char * __ptr64,int>(void) __ptr64
+??1?$CUtlMemory@PEAVIAppSystem@@H@@QEAA@XZ	public: __cdecl CUtlMemory<class IAppSystem * __ptr64,int>::~CUtlMemory<class IAppSystem * __ptr64,int>(void) __ptr64
+??1?$CUtlMemory@U?$UtlRBTreeNode_t@UNode_t@?$CUtlMap@PEBDHGP6A_NAEBQEBD0@Z@@G@@G@@QEAA@XZ	public: __cdecl CUtlMemory<struct UtlRBTreeNode_t<struct CUtlMap<char const * __ptr64,int,unsigned short,bool (__cdecl*)(char const * __ptr64 const & __ptr64,char const * __ptr64 const & __ptr64)>::Node_t,unsigned short>,unsigned short>::~CUtlMemory<struct UtlRBTreeNode_t<struct CUtlMap<char const * __ptr64,int,unsigned short,bool (__cdecl*)(char const * __ptr64 const & __ptr64,char const * __ptr64 const & __ptr64)>::Node_t,unsigned short>,unsigned short>(void) __ptr64
+??1?$CUtlMemory@UModule_t@CAppSystemGroup@@H@@QEAA@XZ	public: __cdecl CUtlMemory<struct CAppSystemGroup::Module_t,int>::~CUtlMemory<struct CAppSystemGroup::Module_t,int>(void) __ptr64
+??1?$CUtlVector@DV?$CUtlMemory@DH@@@@QEAA@XZ	public: __cdecl CUtlVector<char,class CUtlMemory<char,int> >::~CUtlVector<char,class CUtlMemory<char,int> >(void) __ptr64
+??1?$CUtlVectorAutoPurge@PEAD@@QEAA@XZ	public: __cdecl CUtlVectorAutoPurge<char * __ptr64>::~CUtlVectorAutoPurge<char * __ptr64>(void) __ptr64
+??_7CAppSystemGroup@@6B@	const CAppSystemGroup::`vftable'
+??_7CSteamAppSystemGroup@@6B@	const CSteamAppSystemGroup::`vftable'
+??_7CSteamApplication@@6B@	const CSteamApplication::`vftable'
+??_7CTier2SteamApp@@6B@	const CTier2SteamApp::`vftable'
+??_7CTier3SteamApp@@6B@	const CTier3SteamApp::`vftable'
+??_7CVguiMatSysApp@@6B@	const CVguiMatSysApp::`vftable'
+??_7CVguiSteamApp@@6B@	const CVguiSteamApp::`vftable'
+??_7IAppSystemGroup@@6B@	const IAppSystemGroup::`vftable'
+??_C@_00CNPNBAHC@@	`string'
+??_C@_01IHBHIGKO@?0@	`string'
+??_C@_01KICIPPFI@?2@	`string'
+??_C@_01LFCBOECM@?4@	`string'
+??_C@_01MIFGBAGJ@?$CL@	`string'
+??_C@_01NBENCBCI@?$CK@	`string'
+??_C@_01OGPIMHDM@?$DP@	`string'
+??_C@_02DKCKIIND@?$CFs@	`string'
+??_C@_02JDPG@rb@	`string'
+??_C@_03FFONCNID@mod@	`string'
+??_C@_03FIBGOAPP@MOD@	`string'
+??_C@_03HFAIOBFI@?$CFs?$DN@	`string'
+??_C@_03HHEBJBCJ@_?$CFs@	`string'
+??_C@_03OFAPEBGM@?$CFs?6@	`string'
+??_C@_04BLMKLGAB@SKIN@	`string'
+??_C@_04FOKBGDA@GAME@	`string'
+??_C@_04ILAGGJBN@maps@	`string'
+??_C@_04LMABEOKK@?9ref@	`string'
+??_C@_04LNEJFJGI@path@	`string'
+??_C@_04MJNAPEEI@game@	`string'
+??_C@_04NLIALMPL@?4vpk@	`string'
+??_C@_04OKGDLNCL@NONE@	`string'
+??_C@_05FACLEBO@?9game@	`string'
+??_C@_05JPPLNOIE@?$CFs?$DN?$CFs@	`string'
+??_C@_05MHNANJII@sound@	`string'
+??_C@_06EGEBBOP@?9width@	`string'
+??_C@_06FEMFHOOG@models@	`string'
+??_C@_06FPPGHFGB@Portal@	`string'
+??_C@_06HPIJBGJD@?1game?1@	`string'
+??_C@_06LKAEIJLJ@?$CFs?2x64@	`string'
+??_C@_07CDEMNJBM@game_lv@	`string'
+??_C@_07CHIKDHJG@?9height@	`string'
+??_C@_07CNNBJDHA@english@	`string'
+??_C@_07FIIABPFG@GAMEBIN@	`string'
+??_C@_07FMLBABBD@game_hd@	`string'
+??_C@_07IKMAJEPI@?$HMappid_@	`string'
+??_C@_07KFNNKDNC@gamebin@	`string'
+??_C@_07NBCGADJA@Unknown@	`string'
+??_C@_07OMEBBDEO@scripts@	`string'
+??_C@_07OMGHCACA@bin?2x64@	`string'
+??_C@_08BBHFPNLA@VProject@	`string'
+??_C@_08CHKOCPBH@SHUTDOWN@	`string'
+??_C@_08DBBNGBA@_english@	`string'
+??_C@_08FGOHFPF@CREATION@	`string'
+??_C@_08FKCFNKFC@_dir?4vpk@	`string'
+??_C@_08FONOGHLN@PLATFORM@	`string'
+??_C@_08HNIAHLMM@download@	`string'
+??_C@_08IEMCFPDC@?9adapter@	`string'
+??_C@_08IJLEJCDC@Portal?52@	`string'
+??_C@_08NGFNFJHL@Valve001@	`string'
+??_C@_08NJJFDENH@resource@	`string'
+??_C@_09CODMFJIB@vgui2?4dll@	`string'
+??_C@_09DHDPPAHL@BASE_PATH@	`string'
+??_C@_09EOPDDICB@?1content?1@	`string'
+??_C@_09IPEKJFOM@?9resizing@	`string'
+??_C@_09JGGNEAGH@materials@	`string'
+??_C@_09JMGAENLL@steam?4cfg@	`string'
+??_C@_09KCODAIBC@mod_write@	`string'
+??_C@_09NFNCOJPN@?9vproject@	`string'
+??_C@_09ONJBBFFA@?$CIUnknown?$CJ@	`string'
+??_C@_0BA@JBLHMOPO@inputsystem?4dll@	`string'
+??_C@_0BA@LLOKIJCD@executable_path@	`string'
+??_C@_0BA@MDDINGGJ@?$HMgameinfo_path?$HM@	`string'
+??_C@_0BA@MMPHHKBG@VGUI_Surface030@	`string'
+??_C@_0BA@OHPMOENJ@Team?5Fortress?52@	`string'
+??_C@_0BA@PDPKJDAD@EXECUTABLE_PATH@	`string'
+??_C@_0BB@CLIGEHHL@WebDavRedirector@	`string'
+??_C@_0BB@IDMFBLEL@shaderapidx9?4dll@	`string'
+??_C@_0BB@POMCHAMJ@?$CFs?$CFc?4?4?$CFcbin?$CFcx64@	`string'
+??_C@_0BC@CJEFOPMF@Unable?5to?5load?5?$CFs@	`string'
+??_C@_0BC@FDMINDEE@Half?9Life?3?5Source@	`string'
+??_C@_0BC@FKBDLEOA@PREINITIALIZATION@	`string'
+??_C@_0BD@HANHFBDE@VMaterialSystem082@	`string'
+??_C@_0BD@NKPNDPNB@vguimatsurface?4dll@	`string'
+??_C@_0BD@PEHNKAML@materialsystem?4dll@	`string'
+??_C@_0BE@BNCNDMLM@?9insert_search_path@	`string'
+??_C@_0BE@JJBEBMEE@Unable?5to?5set?5mode?6@	`string'
+??_C@_0BE@LHDCBEHB@Source?5SDK?5?$CILegacy?$CJ@	`string'
+??_C@_0BE@MHMPCCEN@SteamUserPassphrase@	`string'
+??_C@_0BF@BLBOLLLI@Source?5SDK?5Base?52007@	`string'
+??_C@_0BF@CAFIKPJ@Source?5SDK?5Base?52006@	`string'
+??_C@_0BG@BKNMCPPE@InputSystemVersion001@	`string'
+??_C@_0BG@EMENODEA@CUtlRBTree?5overflow?$CB?6@	`string'
+??_C@_0BG@MNGFCEKD@Day?5of?5Defeat?3?5Source@	`string'
+??_C@_0BH@IDOFAOBM@Counter?9Strike?3?5Source@	`string'
+??_C@_0BI@FPAAOPPO@config?2SteamAppData?4vdf@	`string'
+??_C@_0BI@LGHEKOAG@Half?9Life?52?3?5Lost?5Coast@	`string'
+??_C@_0BI@PBEHANME@Half?9Life?52?3?5Deathmatch@	`string'
+??_C@_0BJ@EDPLIIJG@?$CFs?$CFcfilesystem_steam?4dll@	`string'
+??_C@_0BJ@PBHGGHGE@?$CFs?$CFcfilesystem_stdio?4dll@	`string'
+??_C@_0BK@FOIMLNGE@?$HMall_source_engine_paths?$HM@	`string'
+??_C@_0BK@LENANHBB@?$CFs?5is?5not?5a?5valid?5format?4@	`string'
+??_C@_0BN@KCAPPOMI@Half?9Life?5Deathmatch?3?5Source@	`string'
+??_C@_0BN@OJPKFLKO@?$CFs?5IFileSystem?3?3Init?5failed?4@	`string'
+??_C@_0BO@DKGHAMPB@FileSystem_GetBaseDir?5failed?4@	`string'
+??_C@_0CA@KIDODKHJ@?$CFs?5IFileSystem?3?3Connect?5failed?4@	`string'
+??_C@_0CA@LJBFCIPK@Can?8t?5find?5steam?5app?5user?5info?4@	`string'
+??_C@_0CB@PADEJNGK@Source?5SDK?5Base?52013?5Multiplaye@	`string'
+??_C@_0CC@FCICDAGH@Source?5SDK?5Base?52013?5Singleplay@	`string'
+??_C@_0CE@ICDPACDF@FileSystem_GetExecutableDir?5fai@	`string'
+??_C@_0CE@LPNEFCED@System?5?$CI?$CFs?$CJ?5failed?5during?5stage@	`string'
+??_C@_0CF@BALFHPMF@Unable?5to?5load?5interface?5?$CFs?5fro@	`string'
+??_C@_0CK@MAGMLPFG@AppFramework?5?3?5Unable?5to?5load?5m@	`string'
+??_C@_0CK@NCNJBALI@AppFramework?5?3?5Unable?5to?5load?5m@	`string'
+??_C@_0CM@COGIKKBI@AppFramework?5?3?5Unable?5to?5create@	`string'
+??_C@_0CO@DMLJFCHJ@Should?5not?5be?5using?5filesystem_@	`string'
+??_C@_0DB@DMFGMLBG@bOnlyUseDirectoryName?$DN1?5and?5pDi@	`string'
+??_C@_0DK@HDHHNFK@FileSystem_LoadSearchPaths?3?5Inv@	`string'
+??_C@_0DK@MIMBMFPM@Bad?5?9insert_search_path?5?9?5Can?8t@	`string'
+??_C@_0EA@HIENCNPL@Warning?3?5falling?5back?5to?5auto?5d@	`string'
+??_C@_0EB@JBHGIPO@FileSystem_AddLoadedSearchPath?5@	`string'
+??_C@_0EC@LFDMNCEJ@Appid?5based?5mounting?5is?5not?5sup@	`string'
+??_C@_0ED@DNPOELNE@CVguiMatSysApp?3?3Create?3?5Unable?5@	`string'
+??_C@_0EE@JDCMDKML@CVguiMatSysApp?3?3PreInit?3?5Unable@	`string'
+??_C@_0GD@JOJOEGKB@Setup?5file?5?8?$CFs?8?5doesn?8t?5exist?5i@	`string'
+??_C@_0GE@OLJJPDMI@Tried?5to?5add?5?$CFs?5as?5a?5search?5pat@	`string'
+??_C@_0L@CDAEMBML@readme?4txt@	`string'
+??_C@_0L@DCFBNFEL@?9mat_vsync@	`string'
+??_C@_0L@DPGIJBEM@CONNECTION@	`string'
+??_C@_0L@ECGBBIEJ@SteamAppId@	`string'
+??_C@_0L@FPFLHALM@FileSystem@	`string'
+??_C@_0L@JACELBLD@?9NoVConfig@	`string'
+??_C@_0L@KLGBJKKF@game_write@	`string'
+??_C@_0M@BPBMEHMA@vconfig?4exe@	`string'
+??_C@_0M@IBKMNJIA@Alien?5Swarm@	`string'
+??_C@_0M@KKIPAPFI@Left?54?5Dead@	`string'
+??_C@_0M@LMFMLBCA@DESTRUCTION@	`string'
+??_C@_0M@MGCJAMOD@Half?9Life?52@	`string'
+??_C@_0M@OGFGHLLN@SearchPaths@	`string'
+??_C@_0M@OJHILNKA@?9allowdebug@	`string'
+??_C@_0M@POMOHKFL@?9fullscreen@	`string'
+??_C@_0N@BOBCLPON@SDK_EXEC_DIR@	`string'
+??_C@_0N@DDAKDDIF@gameinfo?4txt@	`string'
+??_C@_0N@JBMCJGB@SteamAppUser@	`string'
+??_C@_0N@MHLNGBBM@?1?4?4?1platform@	`string'
+??_C@_0N@MOHILAIK@?9tempcontent@	`string'
+??_C@_0N@NEANPPNM@POSTSHUTDOWN@	`string'
+??_C@_0O@DHOAHCND@Left?54?5Dead?52@	`string'
+??_C@_0O@EJJCIFE@CVguiSteamApp@	`string'
+??_C@_0O@JKIHLNMO@AutoLoginUser@	`string'
+??_C@_0O@KIENLDFE@VGUI_ivgui008@	`string'
+??_C@_0O@KMLMDCDC@DISCONNECTION@	`string'
+??_C@_0OL@LLIOCNMK@Unable?5to?5find?5?$CFs?4?5Solutions?3?6?6@	`string'
+??_C@_0P@BAICOJOC@?$CFs?5is?5missing?4@	`string'
+??_C@_0P@BMLDPPDB@VEngineCvar004@	`string'
+??_C@_0P@HAFMAJHG@?9mat_antialias@	`string'
+??_C@_0P@HNMHCAOM@Can?8t?5load?5?$CFs?4@	`string'
+??_C@_0P@IPHNCBGP@VFileSystem022@	`string'
+??_C@_0P@KHHJLHGI@?9mat_aaquality@	`string'
+??_C@_0P@LEPJBDJA@INITIALIZATION@	`string'
+??_C@_0P@OBDLCKKL@?$CFs_tempcontent@	`string'
+??_R0?AVCAppSystemGroup@@@8	class CAppSystemGroup `RTTI Type Descriptor'
+??_R0?AVCSteamAppSystemGroup@@@8	class CSteamAppSystemGroup `RTTI Type Descriptor'
+??_R0?AVCSteamApplication@@@8	class CSteamApplication `RTTI Type Descriptor'
+??_R0?AVCTier2SteamApp@@@8	class CTier2SteamApp `RTTI Type Descriptor'
+??_R0?AVCTier3SteamApp@@@8	class CTier3SteamApp `RTTI Type Descriptor'
+??_R0?AVCVguiMatSysApp@@@8	class CVguiMatSysApp `RTTI Type Descriptor'
+??_R0?AVCVguiSteamApp@@@8	class CVguiSteamApp `RTTI Type Descriptor'
+??_R0?AVIAppSystemGroup@@@8	class IAppSystemGroup `RTTI Type Descriptor'
+??_R1A@?0A@EA@CAppSystemGroup@@8	CAppSystemGroup::`RTTI Base Class Descriptor at (0,-1,0,64)'
+??_R1A@?0A@EA@CSteamAppSystemGroup@@8	CSteamAppSystemGroup::`RTTI Base Class Descriptor at (0,-1,0,64)'
+??_R1A@?0A@EA@CSteamApplication@@8	CSteamApplication::`RTTI Base Class Descriptor at (0,-1,0,64)'
+??_R1A@?0A@EA@CTier2SteamApp@@8	CTier2SteamApp::`RTTI Base Class Descriptor at (0,-1,0,64)'
+??_R1A@?0A@EA@CTier3SteamApp@@8	CTier3SteamApp::`RTTI Base Class Descriptor at (0,-1,0,64)'
+??_R1A@?0A@EA@CVguiMatSysApp@@8	CVguiMatSysApp::`RTTI Base Class Descriptor at (0,-1,0,64)'
+??_R1A@?0A@EA@CVguiSteamApp@@8	CVguiSteamApp::`RTTI Base Class Descriptor at (0,-1,0,64)'
+??_R1A@?0A@EA@IAppSystemGroup@@8	IAppSystemGroup::`RTTI Base Class Descriptor at (0,-1,0,64)'
+??_R2CAppSystemGroup@@8	CAppSystemGroup::`RTTI Base Class Array'
+??_R2CSteamAppSystemGroup@@8	CSteamAppSystemGroup::`RTTI Base Class Array'
+??_R2CSteamApplication@@8	CSteamApplication::`RTTI Base Class Array'
+??_R2CTier2SteamApp@@8	CTier2SteamApp::`RTTI Base Class Array'
+??_R2CTier3SteamApp@@8	CTier3SteamApp::`RTTI Base Class Array'
+??_R2CVguiMatSysApp@@8	CVguiMatSysApp::`RTTI Base Class Array'
+??_R2CVguiSteamApp@@8	CVguiSteamApp::`RTTI Base Class Array'
+??_R2IAppSystemGroup@@8	IAppSystemGroup::`RTTI Base Class Array'
+??_R3CAppSystemGroup@@8	CAppSystemGroup::`RTTI Class Hierarchy Descriptor'
+??_R3CSteamAppSystemGroup@@8	CSteamAppSystemGroup::`RTTI Class Hierarchy Descriptor'
+??_R3CSteamApplication@@8	CSteamApplication::`RTTI Class Hierarchy Descriptor'
+??_R3CTier2SteamApp@@8	CTier2SteamApp::`RTTI Class Hierarchy Descriptor'
+??_R3CTier3SteamApp@@8	CTier3SteamApp::`RTTI Class Hierarchy Descriptor'
+??_R3CVguiMatSysApp@@8	CVguiMatSysApp::`RTTI Class Hierarchy Descriptor'
+??_R3CVguiSteamApp@@8	CVguiSteamApp::`RTTI Class Hierarchy Descriptor'
+??_R3IAppSystemGroup@@8	IAppSystemGroup::`RTTI Class Hierarchy Descriptor'
+??_R4CAppSystemGroup@@6B@	const CAppSystemGroup::`RTTI Complete Object Locator'
+??_R4CSteamAppSystemGroup@@6B@	const CSteamAppSystemGroup::`RTTI Complete Object Locator'
+??_R4CSteamApplication@@6B@	const CSteamApplication::`RTTI Complete Object Locator'
+??_R4CTier2SteamApp@@6B@	const CTier2SteamApp::`RTTI Complete Object Locator'
+??_R4CTier3SteamApp@@6B@	const CTier3SteamApp::`RTTI Complete Object Locator'
+??_R4CVguiMatSysApp@@6B@	const CVguiMatSysApp::`RTTI Complete Object Locator'
+??_R4CVguiSteamApp@@6B@	const CVguiSteamApp::`RTTI Complete Object Locator'
+??_R4IAppSystemGroup@@6B@	const IAppSystemGroup::`RTTI Complete Object Locator'
+?AddSystem@CAppSystemGroup@@IEAAPEAVIAppSystem@@HPEBD@Z	protected: class IAppSystem * __ptr64 __cdecl CAppSystemGroup::AddSystem(int,char const * __ptr64) __ptr64
+?AddSystem@CAppSystemGroup@@IEAAXPEAVIAppSystem@@PEBD@Z	protected: void __cdecl CAppSystemGroup::AddSystem(class IAppSystem * __ptr64,char const * __ptr64) __ptr64
+?AddSystems@CAppSystemGroup@@IEAA_NPEAUAppSystemInfo_t@@@Z	protected: bool __cdecl CAppSystemGroup::AddSystems(struct AppSystemInfo_t * __ptr64) __ptr64
+?AddToTail@?$CUtlVector@PEAVIAppSystem@@V?$CUtlMemory@PEAVIAppSystem@@H@@@@QEAAHAEBQEAVIAppSystem@@@Z	public: int __cdecl CUtlVector<class IAppSystem * __ptr64,class CUtlMemory<class IAppSystem * __ptr64,int> >::AddToTail(class IAppSystem * __ptr64 const & __ptr64) __ptr64
+?AddToTail@?$CUtlVector@UModule_t@CAppSystemGroup@@V?$CUtlMemory@UModule_t@CAppSystemGroup@@H@@@@QEAAHXZ	public: int __cdecl CUtlVector<struct CAppSystemGroup::Module_t,class CUtlMemory<struct CAppSystemGroup::Module_t,int> >::AddToTail(void) __ptr64
+?AppMain@@YAHHPEAPEADPEAVCAppSystemGroup@@@Z	int __cdecl AppMain(int,char * __ptr64 * __ptr64,class CAppSystemGroup * __ptr64)
+?AppMain@@YAHPEAX0PEBDHPEAVCAppSystemGroup@@@Z	int __cdecl AppMain(void * __ptr64,void * __ptr64,char const * __ptr64,int,class CAppSystemGroup * __ptr64)
+?AppPumpMessages@CVguiMatSysApp@@IEAAXXZ	protected: void __cdecl CVguiMatSysApp::AppPumpMessages(void) __ptr64
+?AppShutdown@@YAXPEAVCAppSystemGroup@@@Z	void __cdecl AppShutdown(class CAppSystemGroup * __ptr64)
+?AppStartup@@YAHHPEAPEADPEAVCAppSystemGroup@@@Z	int __cdecl AppStartup(int,char * __ptr64 * __ptr64,class CAppSystemGroup * __ptr64)
+?AppStartup@@YAHPEAX0PEBDHPEAVCAppSystemGroup@@@Z	int __cdecl AppStartup(void * __ptr64,void * __ptr64,char const * __ptr64,int,class CAppSystemGroup * __ptr64)
+?AppSystemCreateInterfaceFn@@YAPEAXPEBDPEAH@Z	void * __ptr64 __cdecl AppSystemCreateInterfaceFn(char const * __ptr64,int * __ptr64)
+?AppUsesReadPixels@CVguiMatSysApp@@EEAA_NXZ	private: virtual bool __cdecl CVguiMatSysApp::AppUsesReadPixels(void) __ptr64
+?CaselessStringLessThan@@YA_NAEBQEBD0@Z	bool __cdecl CaselessStringLessThan(char const * __ptr64 const & __ptr64,char const * __ptr64 const & __ptr64)
+?CaselessStringLessThanIgnoreSlashes@@YA_NAEBQEBD0@Z	bool __cdecl CaselessStringLessThanIgnoreSlashes(char const * __ptr64 const & __ptr64,char const * __ptr64 const & __ptr64)
+?ConnectSystems@CAppSystemGroup@@AEAA_NXZ	private: bool __cdecl CAppSystemGroup::ConnectSystems(void) __ptr64
+?Create@CSteamApplication@@UEAA_NXZ	public: virtual bool __cdecl CSteamApplication::Create(void) __ptr64
+?Create@CVguiMatSysApp@@UEAA_NXZ	public: virtual bool __cdecl CVguiMatSysApp::Create(void) __ptr64
+?CreateAppWindow@CVguiMatSysApp@@EEAAPEAXPEBD_NHH@Z	private: virtual void * __ptr64 __cdecl CVguiMatSysApp::CreateAppWindow(char const * __ptr64,bool,int,int) __ptr64
+?Destroy@CSteamApplication@@UEAAXXZ	public: virtual void __cdecl CSteamApplication::Destroy(void) __ptr64
+?Destroy@CVguiMatSysApp@@UEAAXXZ	public: virtual void __cdecl CVguiMatSysApp::Destroy(void) __ptr64
+?DisconnectSystems@CAppSystemGroup@@AEAAXXZ	private: void __cdecl CAppSystemGroup::DisconnectSystems(void) __ptr64
+?DoesFileExistIn@@YA_NPEBD0@Z	bool __cdecl DoesFileExistIn(char const * __ptr64,char const * __ptr64)
+?DoesPathExistAlready@@YA_NPEBD0@Z	bool __cdecl DoesPathExistAlready(char const * __ptr64,char const * __ptr64)
+?FileSystem_AddSearchPath_Platform@@YAXPEAVIFileSystem@@PEBD@Z	void __cdecl FileSystem_AddSearchPath_Platform(class IFileSystem * __ptr64,char const * __ptr64)
+?FileSystem_AllowedSearchPath@@YA_NPEBD@Z	bool __cdecl FileSystem_AllowedSearchPath(char const * __ptr64)
+?FileSystem_ClearSteamEnvVars@@YAXXZ	void __cdecl FileSystem_ClearSteamEnvVars(void)
+?FileSystem_GetExecutableDir@@YA_NPEADH@Z	bool __cdecl FileSystem_GetExecutableDir(char * __ptr64,int)
+?FileSystem_GetFileSystemDLLName@@YA?AW4FSReturnCode_t@@PEADHAEA_N@Z	enum FSReturnCode_t __cdecl FileSystem_GetFileSystemDLLName(char * __ptr64,int,bool & __ptr64)
+?FileSystem_GetLastErrorString@@YAPEBDXZ	char const * __ptr64 __cdecl FileSystem_GetLastErrorString(void)
+?FileSystem_LoadFileSystemModule@@YA?AW4FSReturnCode_t@@AEAVCFSLoadModuleInfo@@@Z	enum FSReturnCode_t __cdecl FileSystem_LoadFileSystemModule(class CFSLoadModuleInfo & __ptr64)
+?FileSystem_LoadSearchPaths@@YA?AW4FSReturnCode_t@@AEAVCFSSearchPathsInit@@@Z	enum FSReturnCode_t __cdecl FileSystem_LoadSearchPaths(class CFSSearchPathsInit & __ptr64)
+?FileSystem_MountContent@@YA?AW4FSReturnCode_t@@AEAVCFSMountContentInfo@@@Z	enum FSReturnCode_t __cdecl FileSystem_MountContent(class CFSMountContentInfo & __ptr64)
+?FileSystem_SetBasePaths@@YA?AW4FSReturnCode_t@@PEAVIFileSystem@@@Z	enum FSReturnCode_t __cdecl FileSystem_SetBasePaths(class IFileSystem * __ptr64)
+?FileSystem_SetErrorMode@@YAXW4FSErrorMode_t@@@Z	void __cdecl FileSystem_SetErrorMode(enum FSErrorMode_t)
+?FileSystem_SetupSteamEnvironment@@YA?AW4FSReturnCode_t@@AEAVCFSSteamSetupInfo@@@Z	enum FSReturnCode_t __cdecl FileSystem_SetupSteamEnvironment(class CFSSteamSetupInfo & __ptr64)
+?FileSystem_UseVProjectBinDir@@YAX_N@Z	void __cdecl FileSystem_UseVProjectBinDir(bool)
+?Find@?$CUtlDict@HG@@QEBAGPEBD@Z	public: unsigned short __cdecl CUtlDict<int,unsigned short>::Find(char const * __ptr64)const __ptr64
+?Find@?$CUtlRBTree@UNode_t@?$CUtlMap@PEBDHGP6A_NAEBQEBD0@Z@@GVCKeyLess@2@V?$CUtlMemory@U?$UtlRBTreeNode_t@UNode_t@?$CUtlMap@PEBDHGP6A_NAEBQEBD0@Z@@G@@G@@@@QEBAGAEBUNode_t@?$CUtlMap@PEBDHGP6A_NAEBQEBD0@Z@@@Z	public: unsigned short __cdecl CUtlRBTree<struct CUtlMap<char const * __ptr64,int,unsigned short,bool (__cdecl*)(char const * __ptr64 const & __ptr64,char const * __ptr64 const & __ptr64)>::Node_t,unsigned short,class CUtlMap<char const * __ptr64,int,unsigned short,bool (__cdecl*)(char const * __ptr64 const & __ptr64,char const * __ptr64 const & __ptr64)>::CKeyLess,class CUtlMemory<struct UtlRBTreeNode_t<struct CUtlMap<char const * __ptr64,int,unsigned short,bool (__cdecl*)(char const * __ptr64 const & __ptr64,char const * __ptr64 const & __ptr64)>::Node_t,unsigned short>,unsigned short> >::Find(struct CUtlMap<char const * __ptr64,int,unsigned short,bool (__cdecl*)(char const * __ptr64 const & __ptr64,char const * __ptr64 const & __ptr64)>::Node_t const & __ptr64)const __ptr64
+?FindInsertionPosition@?$CUtlRBTree@UNode_t@?$CUtlMap@PEBDHGP6A_NAEBQEBD0@Z@@GVCKeyLess@2@V?$CUtlMemory@U?$UtlRBTreeNode_t@UNode_t@?$CUtlMap@PEBDHGP6A_NAEBQEBD0@Z@@G@@G@@@@IEAAXAEBUNode_t@?$CUtlMap@PEBDHGP6A_NAEBQEBD0@Z@@AEAGAEA_N@Z	protected: void __cdecl CUtlRBTree<struct CUtlMap<char const * __ptr64,int,unsigned short,bool (__cdecl*)(char const * __ptr64 const & __ptr64,char const * __ptr64 const & __ptr64)>::Node_t,unsigned short,class CUtlMap<char const * __ptr64,int,unsigned short,bool (__cdecl*)(char const * __ptr64 const & __ptr64,char const * __ptr64 const & __ptr64)>::CKeyLess,class CUtlMemory<struct UtlRBTreeNode_t<struct CUtlMap<char const * __ptr64,int,unsigned short,bool (__cdecl*)(char const * __ptr64 const & __ptr64,char const * __ptr64 const & __ptr64)>::Node_t,unsigned short>,unsigned short> >::FindInsertionPosition(struct CUtlMap<char const * __ptr64,int,unsigned short,bool (__cdecl*)(char const * __ptr64 const & __ptr64,char const * __ptr64 const & __ptr64)>::Node_t const & __ptr64,unsigned short & __ptr64,bool & __ptr64) __ptr64
+?FindSystem@CAppSystemGroup@@IEAAPEAXPEBD@Z	protected: void * __ptr64 __cdecl CAppSystemGroup::FindSystem(char const * __ptr64) __ptr64
+?First@?$CUtlDict@HG@@QEBAGXZ	public: unsigned short __cdecl CUtlDict<int,unsigned short>::First(void)const __ptr64
+?FirstInorder@?$CUtlRBTree@UNode_t@?$CUtlMap@PEBDHGP6A_NAEBQEBD0@Z@@GVCKeyLess@2@V?$CUtlMemory@U?$UtlRBTreeNode_t@UNode_t@?$CUtlMap@PEBDHGP6A_NAEBQEBD0@Z@@G@@G@@@@QEBAGXZ	public: unsigned short __cdecl CUtlRBTree<struct CUtlMap<char const * __ptr64,int,unsigned short,bool (__cdecl*)(char const * __ptr64 const & __ptr64,char const * __ptr64 const & __ptr64)>::Node_t,unsigned short,class CUtlMap<char const * __ptr64,int,unsigned short,bool (__cdecl*)(char const * __ptr64 const & __ptr64,char const * __ptr64 const & __ptr64)>::CKeyLess,class CUtlMemory<struct UtlRBTreeNode_t<struct CUtlMap<char const * __ptr64,int,unsigned short,bool (__cdecl*)(char const * __ptr64 const & __ptr64,char const * __ptr64 const & __ptr64)>::Node_t,unsigned short>,unsigned short> >::FirstInorder(void)const __ptr64
+?GetAppInstance@@YAPEAXXZ	void * __ptr64 __cdecl GetAppInstance(void)
+?GetAppWindow@CVguiMatSysApp@@QEAAPEAXXZ	public: void * __ptr64 __cdecl CVguiMatSysApp::GetAppWindow(void) __ptr64
+?GetErrorStage@CAppSystemGroup@@QEBA?AW4AppSystemGroupStage_t@1@XZ	public: enum CAppSystemGroup::AppSystemGroupStage_t __cdecl CAppSystemGroup::GetErrorStage(void)const __ptr64
+?GetFactory@CAppSystemGroup@@KAP6APEAXPEBDPEAH@ZXZ	protected: static void * __ptr64 (__cdecl*__cdecl CAppSystemGroup::GetFactory(void))(char const * __ptr64,int * __ptr64)
+?GetGameInfoPath@CSteamAppSystemGroup@@IEBAPEBDXZ	protected: char const * __ptr64 __cdecl CSteamAppSystemGroup::GetGameInfoPath(void)const __ptr64
+?GetKnownAppidInfo@@YAPEBUSource1AppidInfo_t@@I@Z	struct Source1AppidInfo_t const * __ptr64 __cdecl GetKnownAppidInfo(unsigned int)
+?GetParent@CAppSystemGroup@@AEAAPEAV1@XZ	private: class CAppSystemGroup * __ptr64 __cdecl CAppSystemGroup::GetParent(void) __ptr64
+?GetSDKExecDir@@YAPEBDXZ	char const * __ptr64 __cdecl GetSDKExecDir(void)
+?GetSteamCfgPath@@YA?AW4FSReturnCode_t@@PEADH@Z	enum FSReturnCode_t __cdecl GetSteamCfgPath(char * __ptr64,int)
+?GetVProjectCmdLineValue@@YAPEBDXZ	char const * __ptr64 __cdecl GetVProjectCmdLineValue(void)
+?GetWindowHeight@CVguiMatSysApp@@QEBAHXZ	public: int __cdecl CVguiMatSysApp::GetWindowHeight(void)const __ptr64
+?GetWindowWidth@CVguiMatSysApp@@QEBAHXZ	public: int __cdecl CVguiMatSysApp::GetWindowWidth(void)const __ptr64
+?Grow@?$CUtlMemory@DH@@QEAAXH@Z	public: void __cdecl CUtlMemory<char,int>::Grow(int) __ptr64
+?Grow@?$CUtlMemory@PEADH@@QEAAXH@Z	public: void __cdecl CUtlMemory<char * __ptr64,int>::Grow(int) __ptr64
+?Grow@?$CUtlMemory@PEAVIAppSystem@@H@@QEAAXH@Z	public: void __cdecl CUtlMemory<class IAppSystem * __ptr64,int>::Grow(int) __ptr64
+?Grow@?$CUtlMemory@U?$UtlRBTreeNode_t@UNode_t@?$CUtlMap@PEBDHGP6A_NAEBQEBD0@Z@@G@@G@@QEAAXH@Z	public: void __cdecl CUtlMemory<struct UtlRBTreeNode_t<struct CUtlMap<char const * __ptr64,int,unsigned short,bool (__cdecl*)(char const * __ptr64 const & __ptr64,char const * __ptr64 const & __ptr64)>::Node_t,unsigned short>,unsigned short>::Grow(int) __ptr64
+?Grow@?$CUtlMemory@UModule_t@CAppSystemGroup@@H@@QEAAXH@Z	public: void __cdecl CUtlMemory<struct CAppSystemGroup::Module_t,int>::Grow(int) __ptr64
+?GrowVector@?$CUtlVector@DV?$CUtlMemory@DH@@@@IEAAXH@Z	protected: void __cdecl CUtlVector<char,class CUtlMemory<char,int> >::GrowVector(int) __ptr64
+?GrowVector@?$CUtlVector@PEADV?$CUtlMemory@PEADH@@@@IEAAXH@Z	protected: void __cdecl CUtlVector<char * __ptr64,class CUtlMemory<char * __ptr64,int> >::GrowVector(int) __ptr64
+?GrowVector@?$CUtlVector@PEAVIAppSystem@@V?$CUtlMemory@PEAVIAppSystem@@H@@@@IEAAXH@Z	protected: void __cdecl CUtlVector<class IAppSystem * __ptr64,class CUtlMemory<class IAppSystem * __ptr64,int> >::GrowVector(int) __ptr64
+?GrowVector@?$CUtlVector@UModule_t@CAppSystemGroup@@V?$CUtlMemory@UModule_t@CAppSystemGroup@@H@@@@IEAAXH@Z	protected: void __cdecl CUtlVector<struct CAppSystemGroup::Module_t,class CUtlMemory<struct CAppSystemGroup::Module_t,int> >::GrowVector(int) __ptr64
+?InitSystems@CAppSystemGroup@@AEAA?AW4InitReturnVal_t@@XZ	private: enum InitReturnVal_t __cdecl CAppSystemGroup::InitSystems(void) __ptr64
+?Insert@?$CUtlDict@HG@@QEAAGPEBDAEBH@Z	public: unsigned short __cdecl CUtlDict<int,unsigned short>::Insert(char const * __ptr64,int const & __ptr64) __ptr64
+?Insert@?$CUtlRBTree@UNode_t@?$CUtlMap@PEBDHGP6A_NAEBQEBD0@Z@@GVCKeyLess@2@V?$CUtlMemory@U?$UtlRBTreeNode_t@UNode_t@?$CUtlMap@PEBDHGP6A_NAEBQEBD0@Z@@G@@G@@@@QEAAGAEBUNode_t@?$CUtlMap@PEBDHGP6A_NAEBQEBD0@Z@@@Z	public: unsigned short __cdecl CUtlRBTree<struct CUtlMap<char const * __ptr64,int,unsigned short,bool (__cdecl*)(char const * __ptr64 const & __ptr64,char const * __ptr64 const & __ptr64)>::Node_t,unsigned short,class CUtlMap<char const * __ptr64,int,unsigned short,bool (__cdecl*)(char const * __ptr64 const & __ptr64,char const * __ptr64 const & __ptr64)>::CKeyLess,class CUtlMemory<struct UtlRBTreeNode_t<struct CUtlMap<char const * __ptr64,int,unsigned short,bool (__cdecl*)(char const * __ptr64 const & __ptr64,char const * __ptr64 const & __ptr64)>::Node_t,unsigned short>,unsigned short> >::Insert(struct CUtlMap<char const * __ptr64,int,unsigned short,bool (__cdecl*)(char const * __ptr64 const & __ptr64,char const * __ptr64 const & __ptr64)>::Node_t const & __ptr64) __ptr64
+?InsertAt@?$CUtlRBTree@UNode_t@?$CUtlMap@PEBDHGP6A_NAEBQEBD0@Z@@GVCKeyLess@2@V?$CUtlMemory@U?$UtlRBTreeNode_t@UNode_t@?$CUtlMap@PEBDHGP6A_NAEBQEBD0@Z@@G@@G@@@@IEAAGG_N@Z	protected: unsigned short __cdecl CUtlRBTree<struct CUtlMap<char const * __ptr64,int,unsigned short,bool (__cdecl*)(char const * __ptr64 const & __ptr64,char const * __ptr64 const & __ptr64)>::Node_t,unsigned short,class CUtlMap<char const * __ptr64,int,unsigned short,bool (__cdecl*)(char const * __ptr64 const & __ptr64,char const * __ptr64 const & __ptr64)>::CKeyLess,class CUtlMemory<struct UtlRBTreeNode_t<struct CUtlMap<char const * __ptr64,int,unsigned short,bool (__cdecl*)(char const * __ptr64 const & __ptr64,char const * __ptr64 const & __ptr64)>::Node_t,unsigned short>,unsigned short> >::InsertAt(unsigned short,bool) __ptr64
+?InsertBefore@?$CUtlVector@PEADV?$CUtlMemory@PEADH@@@@QEAAHHAEBQEAD@Z	public: int __cdecl CUtlVector<char * __ptr64,class CUtlMemory<char * __ptr64,int> >::InsertBefore(int,char * __ptr64 const & __ptr64) __ptr64
+?InsertBefore@?$CUtlVector@PEAVIAppSystem@@V?$CUtlMemory@PEAVIAppSystem@@H@@@@QEAAHHAEBQEAVIAppSystem@@@Z	public: int __cdecl CUtlVector<class IAppSystem * __ptr64,class CUtlMemory<class IAppSystem * __ptr64,int> >::InsertBefore(int,class IAppSystem * __ptr64 const & __ptr64) __ptr64
+?InsertBefore@?$CUtlVector@UModule_t@CAppSystemGroup@@V?$CUtlMemory@UModule_t@CAppSystemGroup@@H@@@@QEAAHH@Z	public: int __cdecl CUtlVector<struct CAppSystemGroup::Module_t,class CUtlMemory<struct CAppSystemGroup::Module_t,int> >::InsertBefore(int) __ptr64
+?InsertRebalance@?$CUtlRBTree@UNode_t@?$CUtlMap@PEBDHGP6A_NAEBQEBD0@Z@@GVCKeyLess@2@V?$CUtlMemory@U?$UtlRBTreeNode_t@UNode_t@?$CUtlMap@PEBDHGP6A_NAEBQEBD0@Z@@G@@G@@@@IEAAXG@Z	protected: void __cdecl CUtlRBTree<struct CUtlMap<char const * __ptr64,int,unsigned short,bool (__cdecl*)(char const * __ptr64 const & __ptr64,char const * __ptr64 const & __ptr64)>::Node_t,unsigned short,class CUtlMap<char const * __ptr64,int,unsigned short,bool (__cdecl*)(char const * __ptr64 const & __ptr64,char const * __ptr64 const & __ptr64)>::CKeyLess,class CUtlMemory<struct UtlRBTreeNode_t<struct CUtlMap<char const * __ptr64,int,unsigned short,bool (__cdecl*)(char const * __ptr64 const & __ptr64,char const * __ptr64 const & __ptr64)>::Node_t,unsigned short>,unsigned short> >::InsertRebalance(unsigned short) __ptr64
+?IsExternallyAllocated@?$CUtlMemory@DH@@QEBA_NXZ	public: bool __cdecl CUtlMemory<char,int>::IsExternallyAllocated(void)const __ptr64
+?IsExternallyAllocated@?$CUtlMemory@PEADH@@QEBA_NXZ	public: bool __cdecl CUtlMemory<char * __ptr64,int>::IsExternallyAllocated(void)const __ptr64
+?IsExternallyAllocated@?$CUtlMemory@PEAVIAppSystem@@H@@QEBA_NXZ	public: bool __cdecl CUtlMemory<class IAppSystem * __ptr64,int>::IsExternallyAllocated(void)const __ptr64
+?IsExternallyAllocated@?$CUtlMemory@U?$UtlRBTreeNode_t@UNode_t@?$CUtlMap@PEBDHGP6A_NAEBQEBD0@Z@@G@@G@@QEBA_NXZ	public: bool __cdecl CUtlMemory<struct UtlRBTreeNode_t<struct CUtlMap<char const * __ptr64,int,unsigned short,bool (__cdecl*)(char const * __ptr64 const & __ptr64,char const * __ptr64 const & __ptr64)>::Node_t,unsigned short>,unsigned short>::IsExternallyAllocated(void)const __ptr64
+?IsExternallyAllocated@?$CUtlMemory@UModule_t@CAppSystemGroup@@H@@QEBA_NXZ	public: bool __cdecl CUtlMemory<struct CAppSystemGroup::Module_t,int>::IsExternallyAllocated(void)const __ptr64
+?LaunchVConfig@@YAXXZ	void __cdecl LaunchVConfig(void)
+?LinkToParent@?$CUtlRBTree@UNode_t@?$CUtlMap@PEBDHGP6A_NAEBQEBD0@Z@@GVCKeyLess@2@V?$CUtlMemory@U?$UtlRBTreeNode_t@UNode_t@?$CUtlMap@PEBDHGP6A_NAEBQEBD0@Z@@G@@G@@@@IEAAXGG_N@Z	protected: void __cdecl CUtlRBTree<struct CUtlMap<char const * __ptr64,int,unsigned short,bool (__cdecl*)(char const * __ptr64 const & __ptr64,char const * __ptr64 const & __ptr64)>::Node_t,unsigned short,class CUtlMap<char const * __ptr64,int,unsigned short,bool (__cdecl*)(char const * __ptr64 const & __ptr64,char const * __ptr64 const & __ptr64)>::CKeyLess,class CUtlMemory<struct UtlRBTreeNode_t<struct CUtlMap<char const * __ptr64,int,unsigned short,bool (__cdecl*)(char const * __ptr64 const & __ptr64,char const * __ptr64 const & __ptr64)>::Node_t,unsigned short>,unsigned short> >::LinkToParent(unsigned short,unsigned short,bool) __ptr64
+?LoadGameInfoFile@@YA?AW4FSReturnCode_t@@PEBDAEAPEAVKeyValues@@11@Z	enum FSReturnCode_t __cdecl LoadGameInfoFile(char const * __ptr64,class KeyValues * __ptr64 & __ptr64,class KeyValues * __ptr64 & __ptr64,class KeyValues * __ptr64 & __ptr64)
+?LoadModule@CAppSystemGroup@@IEAAHP6APEAXPEBDPEAH@Z@Z	protected: int __cdecl CAppSystemGroup::LoadModule(void * __ptr64 (__cdecl*)(char const * __ptr64,int * __ptr64)) __ptr64
+?LoadModule@CAppSystemGroup@@IEAAHPEBD@Z	protected: int __cdecl CAppSystemGroup::LoadModule(char const * __ptr64) __ptr64
+?LoadModuleDLL@CAppSystemGroup@@EEAAPEAVCSysModule@@PEBD@Z	private: virtual class CSysModule * __ptr64 __cdecl CAppSystemGroup::LoadModuleDLL(char const * __ptr64) __ptr64
+?LoadModuleDLL@CSteamAppSystemGroup@@EEAAPEAVCSysModule@@PEBD@Z	private: virtual class CSysModule * __ptr64 __cdecl CSteamAppSystemGroup::LoadModuleDLL(char const * __ptr64) __ptr64
+?LocateGameInfoFile@@YA?AW4FSReturnCode_t@@AEBVCFSSteamSetupInfo@@PEADH@Z	enum FSReturnCode_t __cdecl LocateGameInfoFile(class CFSSteamSetupInfo const & __ptr64,char * __ptr64,int)
+?Main@CSteamApplication@@UEAAHXZ	public: virtual int __cdecl CSteamApplication::Main(void) __ptr64
+?NewNode@?$CUtlRBTree@UNode_t@?$CUtlMap@PEBDHGP6A_NAEBQEBD0@Z@@GVCKeyLess@2@V?$CUtlMemory@U?$UtlRBTreeNode_t@UNode_t@?$CUtlMap@PEBDHGP6A_NAEBQEBD0@Z@@G@@G@@@@QEAAGXZ	public: unsigned short __cdecl CUtlRBTree<struct CUtlMap<char const * __ptr64,int,unsigned short,bool (__cdecl*)(char const * __ptr64 const & __ptr64,char const * __ptr64 const & __ptr64)>::Node_t,unsigned short,class CUtlMap<char const * __ptr64,int,unsigned short,bool (__cdecl*)(char const * __ptr64 const & __ptr64,char const * __ptr64 const & __ptr64)>::CKeyLess,class CUtlMemory<struct UtlRBTreeNode_t<struct CUtlMap<char const * __ptr64,int,unsigned short,bool (__cdecl*)(char const * __ptr64 const & __ptr64,char const * __ptr64 const & __ptr64)>::Node_t,unsigned short>,unsigned short> >::NewNode(void) __ptr64
+?Next@?$CUtlDict@HG@@QEBAGG@Z	public: unsigned short __cdecl CUtlDict<int,unsigned short>::Next(unsigned short)const __ptr64
+?NextInorder@?$CUtlRBTree@UNode_t@?$CUtlMap@PEBDHGP6A_NAEBQEBD0@Z@@GVCKeyLess@2@V?$CUtlMemory@U?$UtlRBTreeNode_t@UNode_t@?$CUtlMap@PEBDHGP6A_NAEBQEBD0@Z@@G@@G@@@@QEBAGG@Z	public: unsigned short __cdecl CUtlRBTree<struct CUtlMap<char const * __ptr64,int,unsigned short,bool (__cdecl*)(char const * __ptr64 const & __ptr64,char const * __ptr64 const & __ptr64)>::Node_t,unsigned short,class CUtlMap<char const * __ptr64,int,unsigned short,bool (__cdecl*)(char const * __ptr64 const & __ptr64,char const * __ptr64 const & __ptr64)>::CKeyLess,class CUtlMemory<struct UtlRBTreeNode_t<struct CUtlMap<char const * __ptr64,int,unsigned short,bool (__cdecl*)(char const * __ptr64 const & __ptr64,char const * __ptr64 const & __ptr64)>::Node_t,unsigned short>,unsigned short> >::NextInorder(unsigned short)const __ptr64
+?OnShutdown@CAppSystemGroup@@AEAAXXZ	private: void __cdecl CAppSystemGroup::OnShutdown(void) __ptr64
+?OnStartup@CAppSystemGroup@@AEAAHXZ	private: int __cdecl CAppSystemGroup::OnStartup(void) __ptr64
+?PostShutdown@CSteamApplication@@UEAAXXZ	public: virtual void __cdecl CSteamApplication::PostShutdown(void) __ptr64
+?PostShutdown@CTier2SteamApp@@UEAAXXZ	public: virtual void __cdecl CTier2SteamApp::PostShutdown(void) __ptr64
+?PostShutdown@CTier3SteamApp@@UEAAXXZ	public: virtual void __cdecl CTier3SteamApp::PostShutdown(void) __ptr64
+?PostShutdown@CVguiMatSysApp@@UEAAXXZ	public: virtual void __cdecl CVguiMatSysApp::PostShutdown(void) __ptr64
+?PreInit@CSteamApplication@@UEAA_NXZ	public: virtual bool __cdecl CSteamApplication::PreInit(void) __ptr64
+?PreInit@CTier2SteamApp@@UEAA_NXZ	public: virtual bool __cdecl CTier2SteamApp::PreInit(void) __ptr64
+?PreInit@CTier3SteamApp@@UEAA_NXZ	public: virtual bool __cdecl CTier3SteamApp::PreInit(void) __ptr64
+?PreInit@CVguiMatSysApp@@UEAA_NXZ	public: virtual bool __cdecl CVguiMatSysApp::PreInit(void) __ptr64
+?PreInit@CVguiSteamApp@@UEAA_NXZ	public: virtual bool __cdecl CVguiSteamApp::PreInit(void) __ptr64
+?Purge@?$CUtlDict@HG@@QEAAXXZ	public: void __cdecl CUtlDict<int,unsigned short>::Purge(void) __ptr64
+?Purge@?$CUtlMemory@DH@@QEAAXXZ	public: void __cdecl CUtlMemory<char,int>::Purge(void) __ptr64
+?Purge@?$CUtlMemory@PEADH@@QEAAXXZ	public: void __cdecl CUtlMemory<char * __ptr64,int>::Purge(void) __ptr64
+?Purge@?$CUtlMemory@PEAVIAppSystem@@H@@QEAAXXZ	public: void __cdecl CUtlMemory<class IAppSystem * __ptr64,int>::Purge(void) __ptr64
+?Purge@?$CUtlMemory@U?$UtlRBTreeNode_t@UNode_t@?$CUtlMap@PEBDHGP6A_NAEBQEBD0@Z@@G@@G@@QEAAXXZ	public: void __cdecl CUtlMemory<struct UtlRBTreeNode_t<struct CUtlMap<char const * __ptr64,int,unsigned short,bool (__cdecl*)(char const * __ptr64 const & __ptr64,char const * __ptr64 const & __ptr64)>::Node_t,unsigned short>,unsigned short>::Purge(void) __ptr64
+?Purge@?$CUtlMemory@UModule_t@CAppSystemGroup@@H@@QEAAXXZ	public: void __cdecl CUtlMemory<struct CAppSystemGroup::Module_t,int>::Purge(void) __ptr64
+?Purge@?$CUtlRBTree@UNode_t@?$CUtlMap@PEBDHGP6A_NAEBQEBD0@Z@@GVCKeyLess@2@V?$CUtlMemory@U?$UtlRBTreeNode_t@UNode_t@?$CUtlMap@PEBDHGP6A_NAEBQEBD0@Z@@G@@G@@@@QEAAXXZ	public: void __cdecl CUtlRBTree<struct CUtlMap<char const * __ptr64,int,unsigned short,bool (__cdecl*)(char const * __ptr64 const & __ptr64,char const * __ptr64 const & __ptr64)>::Node_t,unsigned short,class CUtlMap<char const * __ptr64,int,unsigned short,bool (__cdecl*)(char const * __ptr64 const & __ptr64,char const * __ptr64 const & __ptr64)>::CKeyLess,class CUtlMemory<struct UtlRBTreeNode_t<struct CUtlMap<char const * __ptr64,int,unsigned short,bool (__cdecl*)(char const * __ptr64 const & __ptr64,char const * __ptr64 const & __ptr64)>::Node_t,unsigned short>,unsigned short> >::Purge(void) __ptr64
+?Q_getwd@@YAXPEADH@Z	void __cdecl Q_getwd(char * __ptr64,int)
+?ReadKeyValuesFile@@YAPEAVKeyValues@@PEBD@Z	class KeyValues * __ptr64 __cdecl ReadKeyValuesFile(char const * __ptr64)
+?Remove@?$CUtlVector@PEADV?$CUtlMemory@PEADH@@@@QEAAXH@Z	public: void __cdecl CUtlVector<char * __ptr64,class CUtlMemory<char * __ptr64,int> >::Remove(int) __ptr64
+?RemoveAll@?$CUtlDict@HG@@QEAAXXZ	public: void __cdecl CUtlDict<int,unsigned short>::RemoveAll(void) __ptr64
+?RemoveAll@?$CUtlRBTree@UNode_t@?$CUtlMap@PEBDHGP6A_NAEBQEBD0@Z@@GVCKeyLess@2@V?$CUtlMemory@U?$UtlRBTreeNode_t@UNode_t@?$CUtlMap@PEBDHGP6A_NAEBQEBD0@Z@@G@@G@@@@QEAAXXZ	public: void __cdecl CUtlRBTree<struct CUtlMap<char const * __ptr64,int,unsigned short,bool (__cdecl*)(char const * __ptr64 const & __ptr64,char const * __ptr64 const & __ptr64)>::Node_t,unsigned short,class CUtlMap<char const * __ptr64,int,unsigned short,bool (__cdecl*)(char const * __ptr64 const & __ptr64,char const * __ptr64 const & __ptr64)>::CKeyLess,class CUtlMemory<struct UtlRBTreeNode_t<struct CUtlMap<char const * __ptr64,int,unsigned short,bool (__cdecl*)(char const * __ptr64 const & __ptr64,char const * __ptr64 const & __ptr64)>::Node_t,unsigned short>,unsigned short> >::RemoveAll(void) __ptr64
+?RemoveAll@?$CUtlVector@DV?$CUtlMemory@DH@@@@QEAAXXZ	public: void __cdecl CUtlVector<char,class CUtlMemory<char,int> >::RemoveAll(void) __ptr64
+?RemoveAll@?$CUtlVector@PEADV?$CUtlMemory@PEADH@@@@QEAAXXZ	public: void __cdecl CUtlVector<char * __ptr64,class CUtlMemory<char * __ptr64,int> >::RemoveAll(void) __ptr64
+?RemoveAll@?$CUtlVector@PEAVIAppSystem@@V?$CUtlMemory@PEAVIAppSystem@@H@@@@QEAAXXZ	public: void __cdecl CUtlVector<class IAppSystem * __ptr64,class CUtlMemory<class IAppSystem * __ptr64,int> >::RemoveAll(void) __ptr64
+?RemoveAll@?$CUtlVector@UModule_t@CAppSystemGroup@@V?$CUtlMemory@UModule_t@CAppSystemGroup@@H@@@@QEAAXXZ	public: void __cdecl CUtlVector<struct CAppSystemGroup::Module_t,class CUtlMemory<struct CAppSystemGroup::Module_t,int> >::RemoveAll(void) __ptr64
+?RemoveAllSystems@CAppSystemGroup@@AEAAXXZ	private: void __cdecl CAppSystemGroup::RemoveAllSystems(void) __ptr64
+?ReportStartupFailure@CAppSystemGroup@@AEAAXHH@Z	private: void __cdecl CAppSystemGroup::ReportStartupFailure(int,int) __ptr64
+?RotateLeft@?$CUtlRBTree@UNode_t@?$CUtlMap@PEBDHGP6A_NAEBQEBD0@Z@@GVCKeyLess@2@V?$CUtlMemory@U?$UtlRBTreeNode_t@UNode_t@?$CUtlMap@PEBDHGP6A_NAEBQEBD0@Z@@G@@G@@@@IEAAXG@Z	protected: void __cdecl CUtlRBTree<struct CUtlMap<char const * __ptr64,int,unsigned short,bool (__cdecl*)(char const * __ptr64 const & __ptr64,char const * __ptr64 const & __ptr64)>::Node_t,unsigned short,class CUtlMap<char const * __ptr64,int,unsigned short,bool (__cdecl*)(char const * __ptr64 const & __ptr64,char const * __ptr64 const & __ptr64)>::CKeyLess,class CUtlMemory<struct UtlRBTreeNode_t<struct CUtlMap<char const * __ptr64,int,unsigned short,bool (__cdecl*)(char const * __ptr64 const & __ptr64,char const * __ptr64 const & __ptr64)>::Node_t,unsigned short>,unsigned short> >::RotateLeft(unsigned short) __ptr64
+?RotateRight@?$CUtlRBTree@UNode_t@?$CUtlMap@PEBDHGP6A_NAEBQEBD0@Z@@GVCKeyLess@2@V?$CUtlMemory@U?$UtlRBTreeNode_t@UNode_t@?$CUtlMap@PEBDHGP6A_NAEBQEBD0@Z@@G@@G@@@@IEAAXG@Z	protected: void __cdecl CUtlRBTree<struct CUtlMap<char const * __ptr64,int,unsigned short,bool (__cdecl*)(char const * __ptr64 const & __ptr64,char const * __ptr64 const & __ptr64)>::Node_t,unsigned short,class CUtlMap<char const * __ptr64,int,unsigned short,bool (__cdecl*)(char const * __ptr64 const & __ptr64,char const * __ptr64 const & __ptr64)>::CKeyLess,class CUtlMemory<struct UtlRBTreeNode_t<struct CUtlMap<char const * __ptr64,int,unsigned short,bool (__cdecl*)(char const * __ptr64 const & __ptr64,char const * __ptr64 const & __ptr64)>::Node_t,unsigned short>,unsigned short> >::RotateRight(unsigned short) __ptr64
+?Run@CAppSystemGroup@@QEAAHXZ	public: int __cdecl CAppSystemGroup::Run(void) __ptr64
+?SetAppInstance@@YAXPEAX@Z	void __cdecl SetAppInstance(void * __ptr64)
+?SetCount@?$CUtlVector@DV?$CUtlMemory@DH@@@@QEAAXH@Z	public: void __cdecl CUtlVector<char,class CUtlMemory<char,int> >::SetCount(int) __ptr64
+?SetLessFunc@?$CUtlRBTree@UNode_t@?$CUtlMap@PEBDHGP6A_NAEBQEBD0@Z@@GVCKeyLess@2@V?$CUtlMemory@U?$UtlRBTreeNode_t@UNode_t@?$CUtlMap@PEBDHGP6A_NAEBQEBD0@Z@@G@@G@@@@QEAAXAEBVCKeyLess@?$CUtlMap@PEBDHGP6A_NAEBQEBD0@Z@@@Z	public: void __cdecl CUtlRBTree<struct CUtlMap<char const * __ptr64,int,unsigned short,bool (__cdecl*)(char const * __ptr64 const & __ptr64,char const * __ptr64 const & __ptr64)>::Node_t,unsigned short,class CUtlMap<char const * __ptr64,int,unsigned short,bool (__cdecl*)(char const * __ptr64 const & __ptr64,char const * __ptr64 const & __ptr64)>::CKeyLess,class CUtlMemory<struct UtlRBTreeNode_t<struct CUtlMap<char const * __ptr64,int,unsigned short,bool (__cdecl*)(char const * __ptr64 const & __ptr64,char const * __ptr64 const & __ptr64)>::Node_t,unsigned short>,unsigned short> >::SetLessFunc(class CUtlMap<char const * __ptr64,int,unsigned short,bool (__cdecl*)(char const * __ptr64 const & __ptr64,char const * __ptr64 const & __ptr64)>::CKeyLess const & __ptr64) __ptr64
+?SetSize@?$CUtlVector@DV?$CUtlMemory@DH@@@@QEAAXH@Z	public: void __cdecl CUtlVector<char,class CUtlMemory<char,int> >::SetSize(int) __ptr64
+?SetSteamAppUser@@YAXPEAVKeyValues@@PEBDAEAVCSteamEnvVars@@@Z	void __cdecl SetSteamAppUser(class KeyValues * __ptr64,char const * __ptr64,class CSteamEnvVars & __ptr64)
+?SetSteamUserPassphrase@@YAXPEAVKeyValues@@AEAVCSteamEnvVars@@@Z	void __cdecl SetSteamUserPassphrase(class KeyValues * __ptr64,class CSteamEnvVars & __ptr64)
+?SetSuggestGameInfoDirFn@@YAP6A_NPEBVCFSSteamSetupInfo@@PEADHPEA_N@ZP6A_N01H2@Z@Z	bool (__cdecl*__cdecl SetSuggestGameInfoDirFn(bool (__cdecl*)(class CFSSteamSetupInfo const * __ptr64,char * __ptr64,int,bool * __ptr64)))(class CFSSteamSetupInfo const * __ptr64,char * __ptr64,int,bool * __ptr64)
+?SetValue@CTempEnvVar@@QEAAXPEBDZZ	public: void __cdecl CTempEnvVar::SetValue(char const * __ptr64,...) __ptr64
+?SetVideoMode@CVguiMatSysApp@@IEAA_NXZ	protected: bool __cdecl CVguiMatSysApp::SetVideoMode(void) __ptr64
+?Setup@CSteamAppSystemGroup@@QEAAXPEAVIFileSystem@@PEAVCAppSystemGroup@@@Z	public: void __cdecl CSteamAppSystemGroup::Setup(class IFileSystem * __ptr64,class CAppSystemGroup * __ptr64) __ptr64
+?SetupFileSystemError@@YA?AW4FSReturnCode_t@@_NW41@PEBDZZ	enum FSReturnCode_t __cdecl SetupFileSystemError(bool,enum FSReturnCode_t,char const * __ptr64,...)
+?SetupSearchPaths@CSteamAppSystemGroup@@IEAA_NPEBD_N1@Z	protected: bool __cdecl CSteamAppSystemGroup::SetupSearchPaths(char const * __ptr64,bool,bool) __ptr64
+?SetupSearchPaths@CVguiMatSysApp@@IEAA_NPEBD_N1@Z	protected: bool __cdecl CVguiMatSysApp::SetupSearchPaths(char const * __ptr64,bool,bool) __ptr64
+?ShiftElementsLeft@?$CUtlVector@PEADV?$CUtlMemory@PEADH@@@@IEAAXHH@Z	protected: void __cdecl CUtlVector<char * __ptr64,class CUtlMemory<char * __ptr64,int> >::ShiftElementsLeft(int,int) __ptr64
+?ShiftElementsRight@?$CUtlVector@DV?$CUtlMemory@DH@@@@IEAAXHH@Z	protected: void __cdecl CUtlVector<char,class CUtlMemory<char,int> >::ShiftElementsRight(int,int) __ptr64
+?ShiftElementsRight@?$CUtlVector@PEADV?$CUtlMemory@PEADH@@@@IEAAXHH@Z	protected: void __cdecl CUtlVector<char * __ptr64,class CUtlMemory<char * __ptr64,int> >::ShiftElementsRight(int,int) __ptr64
+?ShiftElementsRight@?$CUtlVector@PEAVIAppSystem@@V?$CUtlMemory@PEAVIAppSystem@@H@@@@IEAAXHH@Z	protected: void __cdecl CUtlVector<class IAppSystem * __ptr64,class CUtlMemory<class IAppSystem * __ptr64,int> >::ShiftElementsRight(int,int) __ptr64
+?ShiftElementsRight@?$CUtlVector@UModule_t@CAppSystemGroup@@V?$CUtlMemory@UModule_t@CAppSystemGroup@@H@@@@IEAAXHH@Z	protected: void __cdecl CUtlVector<struct CAppSystemGroup::Module_t,class CUtlMemory<struct CAppSystemGroup::Module_t,int> >::ShiftElementsRight(int,int) __ptr64
+?Shutdown@CAppSystemGroup@@UEAAXXZ	public: virtual void __cdecl CAppSystemGroup::Shutdown(void) __ptr64
+?Shutdown@CSteamApplication@@UEAAXXZ	public: virtual void __cdecl CSteamApplication::Shutdown(void) __ptr64
+?ShutdownSystems@CAppSystemGroup@@AEAAXXZ	private: void __cdecl CAppSystemGroup::ShutdownSystems(void) __ptr64
+?Sort@?$CUtlVector@PEADV?$CUtlMemory@PEADH@@@@QEAAXP6AHPEBQEAD0@Z@Z	public: void __cdecl CUtlVector<char * __ptr64,class CUtlMemory<char * __ptr64,int> >::Sort(int (__cdecl*)(char * __ptr64 const * __ptr64,char * __ptr64 const * __ptr64)) __ptr64
+?Startup@CAppSystemGroup@@UEAAHXZ	public: virtual int __cdecl CAppSystemGroup::Startup(void) __ptr64
+?Startup@CSteamApplication@@UEAAHXZ	public: virtual int __cdecl CSteamApplication::Startup(void) __ptr64
+?StringLessThan@@YA_NAEBQEBD0@Z	bool __cdecl StringLessThan(char const * __ptr64 const & __ptr64,char const * __ptr64 const & __ptr64)
+?UnloadAllModules@CAppSystemGroup@@AEAAXXZ	private: void __cdecl CAppSystemGroup::UnloadAllModules(void) __ptr64
+?_OptionsStorage@?1??__local_stdio_printf_options@@9@4_KA	unsigned __int64 `__local_stdio_printf_options'::`2'::_OptionsStorage
+?appframework_lib_is_a_release_build@@3HA	int appframework_lib_is_a_release_build
+?g_Source1Appids@@3PAUSource1AppidInfo_t@@A	struct Source1AppidInfo_t * g_Source1Appids
+?s_HInstance@@3PEAUHINSTANCE__@@EA	struct HINSTANCE__ * __ptr64 __ptr64 s_HInstance
+?s_pCurrentAppSystem@@3PEAVCAppSystemGroup@@EA	class CAppSystemGroup * __ptr64 __ptr64 s_pCurrentAppSystem
+__local_stdio_printf_options	__local_stdio_printf_options
+__xmm@40200000437f000041800000400ccccd	__xmm@40200000437f000041800000400ccccd
+__xmm@7fffffff7fffffff7fffffff7fffffff	__xmm@7fffffff7fffffff7fffffff7fffffff
+fabsf	fabsf
+sprintf	sprintf

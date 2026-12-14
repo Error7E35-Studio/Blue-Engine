@@ -1,0 +1,1211 @@
+{
+  "scope": "working tree excluding generated/download/staging directories; tracked fonts and native libraries separately",
+  "tracked_paths": 14663,
+  "notices": [
+    {
+      "path": "Blue Engine Core/OpenAL/openal-soft-1.25.2/COPYING",
+      "tracked": false,
+      "sha256": "d808ce217e5b611854da622b57ec29fe545584c48bc5352fae72a4b6e5074a15",
+      "opening": "                  GNU LIBRARY GENERAL PUBLIC LICENSE\n                       Version 2, June 1991\n\n Copyright (C) 1991 Free Software Foundation, Inc.\n 51 Franklin Street, Fifth Floor, Boston, MA  02110-1301  USA\n Everyone is permitted to copy and distribute verbatim copies\n of this license document, but changing it is not allowed.\n\n[This is the first released version of the library GPL.  It is\n numbered 2 because it goes with version 2 of the ordinary GPL.]\n\n                            Preamble\n\n  The licenses for most software are designed to take away your\nfreedom to share and change it.  By contrast, the GNU General Public\nLicenses are intended to guarantee your freedom to share and change\nfree software--to make sure the software is free for all its users.\n\n  This license, the Library General Public License, applies to some\nspecially designated Free Software Foundation software, and to"
+    },
+    {
+      "path": "Blue Engine Core/OpenAL/openal-soft-1.25.2/LICENSE-pffft",
+      "tracked": false,
+      "sha256": "64056328b3e7bc104e24ef96accc1a7abead156f0c02d1b87c97e3f3a28030de",
+      "opening": "A modified PFFFT is included, with the following license.\n\nCopyright (c) 2023  Christopher Robinson\n\nCopyright (c) 2013  Julien Pommier ( pommier@modartt.com )\n\nCopyright (c) 2004 the University Corporation for Atmospheric\nResearch (\"UCAR\"). All rights reserved. Developed by NCAR's\nComputational and Information Systems Laboratory, UCAR,\nwww.cisl.ucar.edu.\n\nRedistribution and use of the Software in source and binary forms,\nwith or without modification, is permitted provided that the\nfollowing conditions are met:\n\n- Neither the names of NCAR's Computational and Information Systems\nLaboratory, the University Corporation for Atmospheric Research,\nnor the names of its sponsors or contributors may be used to\nendorse or promote products derived from this Software without\nspecific prior written permission.\n\n- Redistributions of source code must retain the above copyright\nnotices, this list of co"
+    },
+    {
+      "path": "Blue Engine Core/OpenAL/openal-soft-1.25.2/fmt-11.2.0/LICENSE",
+      "tracked": false,
+      "sha256": "07580f2a3b35709ce703d523f447b242f6dfec7582a8c0df102c7fa2849375f8",
+      "opening": "Copyright (c) 2012 - present, Victor Zverovich and {fmt} contributors\n\nPermission is hereby granted, free of charge, to any person obtaining\na copy of this software and associated documentation files (the\n\"Software\"), to deal in the Software without restriction, including\nwithout limitation the rights to use, copy, modify, merge, publish,\ndistribute, sublicense, and/or sell copies of the Software, and to\npermit persons to whom the Software is furnished to do so, subject to\nthe following conditions:\n\nThe above copyright notice and this permission notice shall be\nincluded in all copies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND,\nEXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF\nMERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND\nNONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE\nLIABLE FOR "
+    },
+    {
+      "path": "Blue Engine Core/OpenAL/openal-soft-1.25.2/fmt-11.2.0/doc/python-license.txt",
+      "tracked": false,
+      "sha256": "dcc4d9738d3e8d3b9f51286f1dc90d0c49ea8325982008ced021932a0b0b0cda",
+      "opening": "A. HISTORY OF THE SOFTWARE\n==========================\n\nPython was created in the early 1990s by Guido van Rossum at Stichting\nMathematisch Centrum (CWI, see http://www.cwi.nl) in the Netherlands\nas a successor of a language called ABC.  Guido remains Python's\nprincipal author, although it includes many contributions from others.\n\nIn 1995, Guido continued his work on Python at the Corporation for\nNational Research Initiatives (CNRI, see http://www.cnri.reston.va.us)\nin Reston, Virginia where he released several versions of the\nsoftware.\n\nIn May 2000, Guido and the Python core development team moved to\nBeOpen.com to form the BeOpen PythonLabs team.  In October of the same\nyear, the PythonLabs team moved to Digital Creations (now Zope\nCorporation, see http://www.zope.com).  In 2001, the Python Software\nFoundation (PSF, see http://www.python.org/psf/) was formed, a\nnon-profit organization cr"
+    },
+    {
+      "path": "Blue Engine Core/OpenAL/openal-soft-1.25.2/gsl/LICENSE",
+      "tracked": false,
+      "sha256": "4c21dc82a1c7186ea754fd59d504c00947953a3401fe8e24eaa44109ef8e2555",
+      "opening": "Copyright (c) 2015 Microsoft Corporation. All rights reserved. \n \nThis code is licensed under the MIT License (MIT). \n\nPermission is hereby granted, free of charge, to any person obtaining a copy \nof this software and associated documentation files (the \"Software\"), to deal \nin the Software without restriction, including without limitation the rights \nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies \nof the Software, and to permit persons to whom the Software is furnished to do \nso, subject to the following conditions: \n\nThe above copyright notice and this permission notice shall be included in all \ncopies or substantial portions of the Software. \n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR \nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, \nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO E"
+    },
+    {
+      "path": "Blue Engine Core/VPhysics-Jolt-0.20/LICENSE",
+      "tracked": true,
+      "sha256": "ecc705e8b679676d964fbb647bc374df8d945b00476f3910703bb05ed2f9f6be",
+      "opening": "Copyright 2022 Joshua Ashton and Josh Dowell (Slartibarty)\n\nPermission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, "
+    },
+    {
+      "path": "Blue Engine Core/VPhysics-Jolt-0.20/joltphysics/src/Assets/LICENSE",
+      "tracked": false,
+      "sha256": "e4bb57ee302ffeb9c33e4dbdd947b77eaa94b7cadb62f1d185203a50414e51a2",
+      "opening": "The following assets were taken from Horizon Zero Dawn:\r\n\r\nterrain1.bof and terrain2.bof contain the 'Mothers Heart' scene\r\nconvex_hulls.bin contains point clouds used as the source for convex hulls\r\nheightfield1.bin contains a single 'tile' of terrain data\r\nHuman.tof and Human/*.tof contain the Aloy ragdoll setup and a couple of sample animations mapped onto the ragdoll\r\n\r\nPermission was granted by Guerrilla Games to release this under the same MIT license as the rest of the project."
+    },
+    {
+      "path": "Blue Engine Core/VPhysics-Jolt-0.20/joltphysics/src/Assets/Racetracks/LICENSE.txt",
+      "tracked": false,
+      "sha256": "7d3a95e5e06978064ed3f8e2b7c8f845e7fd8a405294727cc708f94cb83b8059",
+      "opening": "                   GNU LESSER GENERAL PUBLIC LICENSE\r\n                       Version 3, 29 June 2007\r\n\r\n Copyright (C) 2007 Free Software Foundation, Inc. <https://fsf.org/>\r\n Everyone is permitted to copy and distribute verbatim copies\r\n of this license document, but changing it is not allowed.\r\n\r\n\r\n  This version of the GNU Lesser General Public License incorporates\r\nthe terms and conditions of version 3 of the GNU General Public\r\nLicense, supplemented by the additional permissions listed below.\r\n\r\n  0. Additional Definitions.\r\n\r\n  As used herein, \"this License\" refers to version 3 of the GNU Lesser\r\nGeneral Public License, and the \"GNU GPL\" refers to version 3 of the GNU\r\nGeneral Public License.\r\n\r\n  \"The Library\" refers to a covered work governed by this License,\r\nother than an Application or a Combined Work as defined below.\r\n\r\n  An \"Application\" is any work that makes use of an int"
+    },
+    {
+      "path": "Blue Engine Core/VPhysics-Jolt-0.20/joltphysics/src/LICENSE",
+      "tracked": false,
+      "sha256": "8d1c7e0303333dfdafcc6583c620eb163e9c6c53c7cebcb53db78eaa9807e76c",
+      "opening": "Copyright 2021 Jorrit Rouwe\r\n\r\nPermission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:\r\n\r\nThe above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.\r\n\r\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILIT"
+    },
+    {
+      "path": "Blue Engine Core/bgfx/bgfx-master/3rdparty/cgltf/LICENSE",
+      "tracked": true,
+      "sha256": "26feef79aa035d996164250235b3d09d5e0ca171eb7ac97b7de47ef058aa5cfe",
+      "opening": "Copyright (c) 2018 Johannes Kuhlmann\n\nPermission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABI"
+    },
+    {
+      "path": "Blue Engine Core/bgfx/bgfx-master/3rdparty/dear-imgui/LICENSE.txt",
+      "tracked": true,
+      "sha256": "1b64b23b817e547982a86984685f5e9337695caa542753fb6f08d502d5208e38",
+      "opening": "The MIT License (MIT)\n\nCopyright (c) 2014-2022 Omar Cornut\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, "
+    },
+    {
+      "path": "Blue Engine Core/bgfx/bgfx-master/3rdparty/directx-headers/LICENSE",
+      "tracked": true,
+      "sha256": "903df5512f7d02609fed0c780a9b704f5a3eeb6e4d84ebe42a29845c81899a3c",
+      "opening": "Copyright (c) Microsoft Corporation.\r\n\r\nMIT License\r\n\r\nPermission is hereby granted, free of charge, to any person obtaining a copy\r\nof this software and associated documentation files (the \"Software\"), to deal\r\nin the Software without restriction, including without limitation the rights\r\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\r\ncopies of the Software, and to permit persons to whom the Software is\r\nfurnished to do so, subject to the following conditions:\r\n\r\nThe above copyright notice and this permission notice shall be included in all\r\ncopies or substantial portions of the Software.\r\n\r\nTHE SOFTWARE IS PROVIDED *AS IS*, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\r\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\r\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\r\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY"
+    },
+    {
+      "path": "Blue Engine Core/bgfx/bgfx-master/3rdparty/fcpp/COPYING",
+      "tracked": true,
+      "sha256": "6da95f4f6a07687794d4ac5dbaf6fb08055810ef75005619cd36f99be1b61193",
+      "opening": "/*\n * Copyright (c) 1993-2011 Daniel Stenberg\n * All rights reserved.\n *\n * Redistribution and use in source and binary forms,\n * with or without modification, are permitted provided\n * that the following conditions are met:\n *\n *   Redistributions of source code must retain the above\n *   copyright notice, this list of conditions and the\n *   following disclaimer.\n *\n *   Redistributions in binary form must reproduce the above\n *   copyright notice, this list of conditions and the following\n *   disclaimer in the documentation and/or other materials\n *   provided with the distribution.\n *\n *   Neither the name of the copyright holder nor the names\n *   of any other contributors may be used to endorse or\n *   promote products derived from this software without\n *   specific prior written permission.\n *\n * THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND\n * CONTRIBUTORS \"AS IS\" AND "
+    },
+    {
+      "path": "Blue Engine Core/bgfx/bgfx-master/3rdparty/glsl-optimizer/license.txt",
+      "tracked": true,
+      "sha256": "e26a745226f4a46b3ca00ffbe8be18507362189a2863d04b4f563ba176a9a836",
+      "opening": "GLSL Optimizer is licensed according to the terms of the MIT license:\n\nCopyright (C) 1999-2007  Brian Paul   All Rights Reserved.\nCopyright (C) 2010-2013  Unity Technologies All Rights Reserved.\n\nPermission is hereby granted, free of charge, to any person obtaining a\ncopy of this software and associated documentation files (the \"Software\"),\nto deal in the Software without restriction, including without limitation\nthe rights to use, copy, modify, merge, publish, distribute, sublicense,\nand/or sell copies of the Software, and to permit persons to whom the\nSoftware is furnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included\nin all copies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS\nOR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABI"
+    },
+    {
+      "path": "Blue Engine Core/bgfx/bgfx-master/3rdparty/glslang/LICENSE.txt",
+      "tracked": true,
+      "sha256": "17e70c676e1521ff3e4686f04a2053d93a7e28a33be8de7ec37ab0ff72feb677",
+      "opening": "Here, glslang proper means core GLSL parsing, HLSL parsing, and SPIR-V code\ngeneration. Glslang proper requires use of a number of licenses, one that covers\npreprocessing and others that covers non-preprocessing.\n\nBison was removed long ago. You can build glslang from the source grammar,\nusing tools of your choice, without using bison or any bison files.\n\nOther parts, outside of glslang proper, include:\n\n- gl_types.h, only needed for OpenGL-like reflection, and can be left out of\n  a parse and codegen project.  See it for its license.\n\n- update_glslang_sources.py, which is not part of the project proper and does\n  not need to be used.\n\n- Google tests and SPIR-V tools, and anything in the external subdirectory\n  are external and optional; see them for their respective licenses.\n\n--------------------------------------------------------------------------------\n\nThe core of glslang-proper, m"
+    },
+    {
+      "path": "Blue Engine Core/bgfx/bgfx-master/3rdparty/iconfontheaders/LICENSE",
+      "tracked": true,
+      "sha256": "692f993c67926145cbcea3c952ce131fae614cad9bb88be7ad6c2b2d844543c4",
+      "opening": "The MIT License (MIT)\n\nCopyright (c) 2015 Juliette Foucaut\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, "
+    },
+    {
+      "path": "Blue Engine Core/bgfx/bgfx-master/3rdparty/meshoptimizer/LICENSE.md",
+      "tracked": true,
+      "sha256": "e4a26033e3551fb2722888949fbb41e77aee628e8e8f04dcffeee301aa7e5634",
+      "opening": "MIT License\n\nCopyright (c) 2016-2025 Arseny Kapoulkine\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMA"
+    },
+    {
+      "path": "Blue Engine Core/bgfx/bgfx-master/3rdparty/native_app_glue/LICENSE",
+      "tracked": true,
+      "sha256": "396e2d75715e8b4d1029ded55ae92832c8ab9c58148969653d34931248739b95",
+      "opening": "Copyright (C) 2010 The Android Open Source Project\n\nLicensed under the Apache License, Version 2.0 (the \"License\");\nyou may not use this file except in compliance with the License.\nYou may obtain a copy of the License at\n\n     http://www.apache.org/licenses/LICENSE-2.0\n\nUnless required by applicable law or agreed to in writing, software\ndistributed under the License is distributed on an \"AS IS\" BASIS,\nWITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.\nSee the License for the specific language governing permissions and\nlimitations under the License.\n"
+    },
+    {
+      "path": "Blue Engine Core/bgfx/bgfx-master/3rdparty/sdf/LICENSE.txt",
+      "tracked": true,
+      "sha256": "a994f406e741c6a17981a7abe90e7eba772adca750270453eabd4ed92417c3dc",
+      "opening": "The MIT License (MIT)\n\nCopyright (C) 2014 Mikko Mononen (memon@inside.org)\nCopyright (C) 2009-2012 Stefan Gustavson (stefan.gustavson@gmail.com)\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in\nall copies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFR"
+    },
+    {
+      "path": "Blue Engine Core/bgfx/bgfx-master/3rdparty/spirv-cross/LICENSE",
+      "tracked": true,
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "opening": "\n                                 Apache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION\n\n   1. Definitions.\n\n      \"License\" shall mean the terms and conditions for use, reproduction,\n      and distribution as defined by Sections 1 through 9 of this document.\n\n      \"Licensor\" shall mean the copyright owner or entity authorized by\n      the copyright owner that is granting the License.\n\n      \"Legal Entity\" shall mean the union of the acting entity and all\n      other entities that control, are controlled by, or are under common\n      control with that entity. For the purposes of this definition,\n      \"control\" means (i) the power, direct or indirect, to cause the\n      direction or management of such entity, whether by contract or\n      otherwise, or (i"
+    },
+    {
+      "path": "Blue Engine Core/bgfx/bgfx-master/3rdparty/spirv-headers/LICENSE",
+      "tracked": true,
+      "sha256": "ea43b1de38a6f90c488800d66dec1ed671e68cda530266bc96951fb5b6307613",
+      "opening": "Files: All files except for those called out below.\nCopyright (c) 2015-2024 The Khronos Group Inc.\n\nPermission is hereby granted, free of charge, to any person obtaining a\ncopy of this software and/or associated documentation files (the\n\"Materials\"), to deal in the Materials without restriction, including\nwithout limitation the rights to use, copy, modify, merge, publish,\ndistribute, sublicense, and/or sell copies of the Materials, and to\npermit persons to whom the Materials are furnished to do so, subject to\nthe following conditions:\n\nThe above copyright notice and this permission notice shall be included\nin all copies or substantial portions of the Materials.\n\nMODIFICATIONS TO THIS FILE MAY MEAN IT NO LONGER ACCURATELY REFLECTS\nKHRONOS STANDARDS. THE UNMODIFIED, NORMATIVE VERSIONS OF KHRONOS\nSPECIFICATIONS AND HEADER INFORMATION ARE LOCATED AT\n   https://www.khronos.org/registry/\n\nTHE "
+    },
+    {
+      "path": "Blue Engine Core/bgfx/bgfx-master/3rdparty/spirv-tools/LICENSE",
+      "tracked": true,
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "opening": "\n                                 Apache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION\n\n   1. Definitions.\n\n      \"License\" shall mean the terms and conditions for use, reproduction,\n      and distribution as defined by Sections 1 through 9 of this document.\n\n      \"Licensor\" shall mean the copyright owner or entity authorized by\n      the copyright owner that is granting the License.\n\n      \"Legal Entity\" shall mean the union of the acting entity and all\n      other entities that control, are controlled by, or are under common\n      control with that entity. For the purposes of this definition,\n      \"control\" means (i) the power, direct or indirect, to cause the\n      direction or management of such entity, whether by contract or\n      otherwise, or (i"
+    },
+    {
+      "path": "Blue Engine Core/bgfx/bgfx-master/3rdparty/stb/LICENSE",
+      "tracked": true,
+      "sha256": "bebfe904b14301657e4e5d655c811d51fd31b97c455b9cc2d8600d6bac6cff63",
+      "opening": "This software is available under 2 licenses -- choose whichever you prefer.\n------------------------------------------------------------------------------\nALTERNATIVE A - MIT License\nCopyright (c) 2017 Sean Barrett\nPermission is hereby granted, free of charge, to any person obtaining a copy of\nthis software and associated documentation files (the \"Software\"), to deal in\nthe Software without restriction, including without limitation the rights to\nuse, copy, modify, merge, publish, distribute, sublicense, and/or sell copies\nof the Software, and to permit persons to whom the Software is furnished to do\nso, subject to the following conditions:\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTI"
+    },
+    {
+      "path": "Blue Engine Core/bgfx/bgfx-master/LICENSE",
+      "tracked": true,
+      "sha256": "1bee809a059b4c1d34e09338217eda8fc6e6b487719b2d63a45836e4d81bb0c0",
+      "opening": "Copyright 2010-2025 Branimir Karadzic\n\nRedistribution and use in source and binary forms, with or without modification,\nare permitted provided that the following conditions are met:\n\n   1. Redistributions of source code must retain the above copyright notice, this\n      list of conditions and the following disclaimer.\n\n   2. Redistributions in binary form must reproduce the above copyright notice,\n      this list of conditions and the following disclaimer in the documentation\n      and/or other materials provided with the distribution.\n\nTHIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS \"AS IS\" AND\nANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED\nWARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE DISCLAIMED.\nIN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT,\nINDIRECT, INCIDENTAL, SPECIAL, EXEM"
+    },
+    {
+      "path": "Blue Engine Core/bgfx/bgfx-master/docs/license.rst",
+      "tracked": true,
+      "sha256": "6f0a312fd17347e2df4e7488229e70d9ec6bd3d079451d111c2f142b86ffbb4e",
+      "opening": "License\n=======\n\n`License (BSD 2-clause) <https://github.com/bkaradzic/bgfx/blob/master/LICENSE>`__\n----------------------------------------------------------------------------------\n\n::\n\n    Copyright 2010-2025 Branimir Karadzic\n\n    Redistribution and use in source and binary forms, with or without modification,\n    are permitted provided that the following conditions are met:\n\n       1. Redistributions of source code must retain the above copyright notice, this\n          list of conditions and the following disclaimer.\n\n       2. Redistributions in binary form must reproduce the above copyright notice,\n          this list of conditions and the following disclaimer in the documentation\n          and/or other materials provided with the distribution.\n\n    THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS \"AS IS\" AND\n    ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT"
+    },
+    {
+      "path": "Blue Engine Core/bgfx/bgfx-master/examples/42-bunnylod/progmesh.c",
+      "tracked": true,
+      "sha256": "f8a30a0578b56c4fb29a67e0140294bb25c76596bfc9654c277410396a9dfc5f",
+      "opening": "/*\n *  Progressive Mesh type Polygon Reduction Algorithm\n *\n *    Original version by Stan Melax (c) 1998\n *    C version by Cloud Wu (c) 2020\n *\n *  The function ProgressiveMesh() takes a model in an \"indexed face\n *  set\" sort of way.  i.e. Array of vertices and Array of triangles.\n *  The function then does the polygon reduction algorithm\n *  internally and reduces the model all the way down to 0\n *  vertices and then returns the order in which the\n *  vertices are collapsed and to which neighbor each vertex\n *  is collapsed to.  More specifically the returned \"permutation\"\n *  indicates how to reorder your vertices so you can render\n *  an object by using the first n vertices (for the n\n *  vertex version).  After permuting your vertices, the\n *  map Array indicates to which vertex each vertex is collapsed to.\n */\n\n/*\n * The MIT License (MIT)\n *\n * Copyright (c) 2014 Stan Melax\n * Co",
+      "reviewed_summary": "MIT"
+    },
+    {
+      "path": "Blue Engine Core/bgfx/bgfx.cmake/include/bx/tinystl/LICENSE",
+      "tracked": true,
+      "sha256": "fe3d97eadde681e3e7f0b97987cbe6ddd4f0812f8e564335a08d58fd42e587e7",
+      "opening": " Copyright 2012-2018 Matthew Endsley\r\n All rights reserved\r\n\r\n Redistribution and use in source and binary forms, with or without\r\n modification, are permitted providing that the following conditions \r\n are met:\r\n 1. Redistributions of source code must retain the above copyright\r\n    notice, this list of conditions and the following disclaimer.\r\n 2. Redistributions in binary form must reproduce the above copyright\r\n    notice, this list of conditions and the following disclaimer in the\r\n    documentation and/or other materials provided with the distribution.\r\n\r\n THIS SOFTWARE IS PROVIDED BY THE AUTHOR ``AS IS'' AND ANY EXPRESS OR\r\n IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED\r\n WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE\r\n ARE DISCLAIMED.  IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY\r\n DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQU"
+    },
+    {
+      "path": "Blue Engine Core/bgfx/bgfx.cmake/share/licences/bgfx/LICENSE",
+      "tracked": true,
+      "sha256": "2791a69b0fc5337cd704ecffeba80d7ee080aa95cfde5255704365f26887f0f0",
+      "opening": "Copyright 2010-2026 Branimir Karadzic\r\n\r\nRedistribution and use in source and binary forms, with or without modification,\r\nare permitted provided that the following conditions are met:\r\n\r\n   1. Redistributions of source code must retain the above copyright notice, this\r\n      list of conditions and the following disclaimer.\r\n\r\n   2. Redistributions in binary form must reproduce the above copyright notice,\r\n      this list of conditions and the following disclaimer in the documentation\r\n      and/or other materials provided with the distribution.\r\n\r\nTHIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS \"AS IS\" AND\r\nANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED\r\nWARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE DISCLAIMED.\r\nIN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT,\r\nINDIRECT, INCIDENTA"
+    },
+    {
+      "path": "Blue Engine Core/bgfx/bimg-master/LICENSE",
+      "tracked": true,
+      "sha256": "845d055a78c4510145fd1e43a7e400b9ff93af07df38be5438a143551851a1f3",
+      "opening": "The MIT License\n\nCopyright (c) Tomas Aparicio and contributors\n\nPermission is hereby granted, free of charge, to any person\nobtaining a copy of this software and associated documentation\nfiles (the \"Software\"), to deal in the Software without\nrestriction, including without limitation the rights to use,\ncopy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the\nSoftware is furnished to do so, subject to the following\nconditions:\n\nThe above copyright notice and this permission notice shall be\nincluded in all copies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND,\nEXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES\nOF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND\nNONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT\nHOLDERS BE LIABLE FOR ANY CLA"
+    },
+    {
+      "path": "Blue Engine Core/bgfx/bx-master/LICENSE",
+      "tracked": true,
+      "sha256": "1bee809a059b4c1d34e09338217eda8fc6e6b487719b2d63a45836e4d81bb0c0",
+      "opening": "Copyright 2010-2025 Branimir Karadzic\n\nRedistribution and use in source and binary forms, with or without modification,\nare permitted provided that the following conditions are met:\n\n   1. Redistributions of source code must retain the above copyright notice, this\n      list of conditions and the following disclaimer.\n\n   2. Redistributions in binary form must reproduce the above copyright notice,\n      this list of conditions and the following disclaimer in the documentation\n      and/or other materials provided with the distribution.\n\nTHIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS \"AS IS\" AND\nANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED\nWARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE DISCLAIMED.\nIN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT,\nINDIRECT, INCIDENTAL, SPECIAL, EXEM"
+    },
+    {
+      "path": "Blue Engine Core/bgfx/bx-master/include/tinystl/LICENSE",
+      "tracked": true,
+      "sha256": "c35f32384edf1f9417c79b8cdb247d061104b5d3db6e664b74d3b90cc0f6ebc2",
+      "opening": " Copyright 2012-2018 Matthew Endsley\n All rights reserved\n\n Redistribution and use in source and binary forms, with or without\n modification, are permitted providing that the following conditions \n are met:\n 1. Redistributions of source code must retain the above copyright\n    notice, this list of conditions and the following disclaimer.\n 2. Redistributions in binary form must reproduce the above copyright\n    notice, this list of conditions and the following disclaimer in the\n    documentation and/or other materials provided with the distribution.\n\n THIS SOFTWARE IS PROVIDED BY THE AUTHOR ``AS IS'' AND ANY EXPRESS OR\n IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED\n WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE\n ARE DISCLAIMED.  IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY\n DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL\n DAMAGES "
+    },
+    {
+      "path": "Blue Engine Core/bgfx/source-build/tools/cmake-3.31.6-windows-x86_64/doc/cmake/Copyright.txt",
+      "tracked": false,
+      "sha256": "1fdeb38075c36e6c6f14c7c625a6e3b1bc111f08da58c0b7ae85084906eadd8e",
+      "opening": "CMake - Cross Platform Makefile Generator\r\nCopyright 2000-2024 Kitware, Inc. and Contributors\r\nAll rights reserved.\r\n\r\nRedistribution and use in source and binary forms, with or without\r\nmodification, are permitted provided that the following conditions\r\nare met:\r\n\r\n* Redistributions of source code must retain the above copyright\r\n  notice, this list of conditions and the following disclaimer.\r\n\r\n* Redistributions in binary form must reproduce the above copyright\r\n  notice, this list of conditions and the following disclaimer in the\r\n  documentation and/or other materials provided with the distribution.\r\n\r\n* Neither the name of Kitware, Inc. nor the names of Contributors\r\n  may be used to endorse or promote products derived from this\r\n  software without specific prior written permission.\r\n\r\nTHIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS\r\n\"AS IS\" AND ANY EXPRESS OR IM"
+    },
+    {
+      "path": "Blue Engine Core/bgfx/source-build/tools/cmake-3.31.6-windows-x86_64/doc/cmake/cmcppdap/NOTICE",
+      "tracked": false,
+      "sha256": "47bc4ee3ca11c006ac8b38d90d97455d18c0a0c3eafdf7f98c3623e4dada1f19",
+      "opening": "'cppdap' is a C++11 library implementation of the Debug Adapter Protocol.\r\nVersion as of 2023-01-06\r\nCopyright Google LLC\r\n\r\nThis product includes software developed at Google.\r\n"
+    },
+    {
+      "path": "Blue Engine Core/bgfx/source-build/tools/cmake-3.31.6-windows-x86_64/doc/cmake/cmcurl/COPYING",
+      "tracked": false,
+      "sha256": "1b3254d53d27ef613e4e1b85789f7a441dc431e26c8bec6f4ba8e68f401d1eda",
+      "opening": "COPYRIGHT AND PERMISSION NOTICE\r\n\r\nCopyright (c) 1996 - 2024, Daniel Stenberg, <daniel@haxx.se>, and many\r\ncontributors, see the THANKS file.\r\n\r\nAll rights reserved.\r\n\r\nPermission to use, copy, modify, and distribute this software for any purpose\r\nwith or without fee is hereby granted, provided that the above copyright\r\nnotice and this permission notice appear in all copies.\r\n\r\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\r\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\r\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT OF THIRD PARTY RIGHTS. IN\r\nNO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM,\r\nDAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR\r\nOTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE\r\nOR OTHER DEALINGS IN THE SOFTWARE.\r\n\r\nExcept as contained in this"
+    },
+    {
+      "path": "Blue Engine Core/bgfx/source-build/tools/cmake-3.31.6-windows-x86_64/doc/cmake/cmlibarchive/COPYING",
+      "tracked": false,
+      "sha256": "63fc0527f0f414cac078daaba199f872760372dd3fcb1f902f12fbcada51f98b",
+      "opening": "The libarchive distribution as a whole is Copyright by Tim Kientzle\r\nand is subject to the copyright notice reproduced at the bottom of\r\nthis file.\r\n\r\nEach individual file in this distribution should have a clear\r\ncopyright/licensing statement at the beginning of the file.  If any do\r\nnot, please let me know and I will rectify it.  The following is\r\nintended to summarize the copyright status of the individual files;\r\nthe actual statements in the files are controlling.\r\n\r\n* Except as listed below, all C sources (including .c and .h files)\r\n  and documentation files are subject to the copyright notice reproduced\r\n  at the bottom of this file.\r\n\r\n* The following source files are also subject in whole or in part to\r\n  a 3-clause UC Regents copyright; please read the individual source\r\n  files for details:\r\n   libarchive/archive_read_support_filter_compress.c\r\n   libarchive/archive_write_add_"
+    },
+    {
+      "path": "Blue Engine Core/bgfx/source-build/tools/cmake-3.31.6-windows-x86_64/doc/cmake/cmliblzma/COPYING",
+      "tracked": false,
+      "sha256": "ac024c350183a8253934be0145ae0fa1c567ab5b7d5a8e45bd644978e3651ea8",
+      "opening": "\r\nXZ Utils Licensing\r\n==================\r\n\r\n    Different licenses apply to different files in this package. Here\r\n    is a rough summary of which licenses apply to which parts of this\r\n    package (but check the individual files to be sure!):\r\n\r\n      - liblzma is in the public domain.\r\n\r\n      - xz, xzdec, and lzmadec command line tools are in the public\r\n        domain unless GNU getopt_long had to be compiled and linked\r\n        in from the lib directory. The getopt_long code is under\r\n        GNU LGPLv2.1+.\r\n\r\n      - The scripts to grep, diff, and view compressed files have been\r\n        adapted from gzip. These scripts and their documentation are\r\n        under GNU GPLv2+.\r\n\r\n      - All the documentation in the doc directory and most of the\r\n        XZ Utils specific documentation files in other directories\r\n        are in the public domain.\r\n\r\n      - Translated messages are in "
+    },
+    {
+      "path": "Blue Engine Core/bgfx/source-build/tools/cmake-3.31.6-windows-x86_64/doc/cmake/cmlibrhash/COPYING",
+      "tracked": false,
+      "sha256": "62fd8327a27a4170361e097fbbfafaf68cdacadfdcad993ca251238112947a8f",
+      "opening": "\r\n                           BSD Zero Clause License\r\n\r\nCopyright (c) 2005, Aleksey Kravchenko <rhash.admin@gmail.com>\r\n\r\nPermission to use, copy, modify, and/or distribute this software for any\r\npurpose with or without fee is hereby granted.\r\n\r\nTHE SOFTWARE IS PROVIDED \"AS IS\" AND THE AUTHOR DISCLAIMS ALL WARRANTIES WITH\r\nREGARD TO THIS SOFTWARE  INCLUDING ALL IMPLIED WARRANTIES OF  MERCHANTABILITY\r\nAND FITNESS.  IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY SPECIAL, DIRECT,\r\nINDIRECT,  OR CONSEQUENTIAL DAMAGES  OR ANY DAMAGES WHATSOEVER RESULTING FROM\r\nLOSS OF USE,  DATA OR PROFITS,  WHETHER IN AN ACTION OF CONTRACT,  NEGLIGENCE\r\nOR OTHER TORTIOUS ACTION,  ARISING OUT OF  OR IN CONNECTION  WITH THE USE  OR\r\nPERFORMANCE OF THIS SOFTWARE.\r\n"
+    },
+    {
+      "path": "Blue Engine Core/bgfx/source-build/tools/cmake-3.31.6-windows-x86_64/doc/cmake/cmlibuv/LICENSE",
+      "tracked": false,
+      "sha256": "d1e1ff2c19bae35cd337d7333a5cebf7ba3ab3d0d4250c76b8bd0cf12c081b43",
+      "opening": "libuv is licensed for use as follows:\r\n\r\n====\r\nCopyright (c) 2015-present libuv project contributors.\r\n\r\nPermission is hereby granted, free of charge, to any person obtaining a copy\r\nof this software and associated documentation files (the \"Software\"), to\r\ndeal in the Software without restriction, including without limitation the\r\nrights to use, copy, modify, merge, publish, distribute, sublicense, and/or\r\nsell copies of the Software, and to permit persons to whom the Software is\r\nfurnished to do so, subject to the following conditions:\r\n\r\nThe above copyright notice and this permission notice shall be included in\r\nall copies or substantial portions of the Software.\r\n\r\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\r\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\r\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL T"
+    },
+    {
+      "path": "Blue Engine Core/bgfx/source-build/tools/cmake-3.31.6-windows-x86_64/doc/cmake/cmnghttp2/COPYING",
+      "tracked": false,
+      "sha256": "296913fdae167d19f8c463622b7d4ce4012781b9a13d9dcf21a2c7541a96dc39",
+      "opening": "The MIT License\r\n\r\nCopyright (c) 2012, 2014, 2015, 2016 Tatsuhiro Tsujikawa\r\nCopyright (c) 2012, 2014, 2015, 2016 nghttp2 contributors\r\n\r\nPermission is hereby granted, free of charge, to any person obtaining\r\na copy of this software and associated documentation files (the\r\n\"Software\"), to deal in the Software without restriction, including\r\nwithout limitation the rights to use, copy, modify, merge, publish,\r\ndistribute, sublicense, and/or sell copies of the Software, and to\r\npermit persons to whom the Software is furnished to do so, subject to\r\nthe following conditions:\r\n\r\nThe above copyright notice and this permission notice shall be\r\nincluded in all copies or substantial portions of the Software.\r\n\r\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND,\r\nEXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF\r\nMERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND\r\nN"
+    },
+    {
+      "path": "Blue Engine Core/bgfx/source-build/tools/cmake-3.31.6-windows-x86_64/doc/cmake/cmsys/Copyright.txt",
+      "tracked": false,
+      "sha256": "0998690e8dc877e5d9d79d852f85630ba42b4061962baefc9651675ecf972082",
+      "opening": "KWSys - Kitware System Library\r\nCopyright 2000-2016 Kitware, Inc. and Contributors\r\nAll rights reserved.\r\n\r\nRedistribution and use in source and binary forms, with or without\r\nmodification, are permitted provided that the following conditions\r\nare met:\r\n\r\n* Redistributions of source code must retain the above copyright\r\n  notice, this list of conditions and the following disclaimer.\r\n\r\n* Redistributions in binary form must reproduce the above copyright\r\n  notice, this list of conditions and the following disclaimer in the\r\n  documentation and/or other materials provided with the distribution.\r\n\r\n* Neither the name of Kitware, Inc. nor the names of Contributors\r\n  may be used to endorse or promote products derived from this\r\n  software without specific prior written permission.\r\n\r\nTHIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS\r\n\"AS IS\" AND ANY EXPRESS OR IMPLIED WARRA"
+    },
+    {
+      "path": "Blue Engine Core/bgfx/source-build/tools/cmake-3.31.6-windows-x86_64/doc/cmake/cmzlib/Copyright.txt",
+      "tracked": false,
+      "sha256": "d5bbd7748a19e3fed6ea31242e8de9814e69a0125ae7758a7491057d5fe76f34",
+      "opening": "'zlib' general purpose compression library\r\nversion 1.3.1, January 22nd, 2024\r\n\r\nCopyright (C) 1995-2024 Jean-loup Gailly and Mark Adler\r\n\r\nThis software is provided 'as-is', without any express or implied\r\nwarranty.  In no event will the authors be held liable for any damages\r\narising from the use of this software.\r\n\r\nPermission is granted to anyone to use this software for any purpose,\r\nincluding commercial applications, and to alter it and redistribute it\r\nfreely, subject to the following restrictions:\r\n\r\n1. The origin of this software must not be misrepresented; you must not\r\n   claim that you wrote the original software. If you use this software\r\n   in a product, an acknowledgment in the product documentation would be\r\n   appreciated but is not required.\r\n2. Altered source versions must be plainly marked as such, and must not be\r\n   misrepresented as being the original software.\r\n3."
+    },
+    {
+      "path": "Blue Engine Core/bgfx/source-build/tools/cmake-3.31.6-windows-x86_64/doc/cmake/cmzstd/LICENSE",
+      "tracked": false,
+      "sha256": "d3baadc2e1dd7a7e0b483633e6b39743c16a16f28d696baff507fcd451f3d4ad",
+      "opening": "BSD License\r\n\r\nFor Zstandard software\r\n\r\nCopyright (c) Meta Platforms, Inc. and affiliates. All rights reserved.\r\n\r\nRedistribution and use in source and binary forms, with or without modification,\r\nare permitted provided that the following conditions are met:\r\n\r\n * Redistributions of source code must retain the above copyright notice, this\r\n   list of conditions and the following disclaimer.\r\n\r\n * Redistributions in binary form must reproduce the above copyright notice,\r\n   this list of conditions and the following disclaimer in the documentation\r\n   and/or other materials provided with the distribution.\r\n\r\n * Neither the name Facebook, nor Meta, nor the names of its contributors may\r\n   be used to endorse or promote products derived from this software without\r\n   specific prior written permission.\r\n\r\nTHIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS \"AS IS\" AND\r\nANY EX"
+    },
+    {
+      "path": "Blue Engine Core/bgfx/source-build/tools/cmake-3.31.6-windows-x86_64/share/cmake-3.31/Templates/CPack.GenericLicense.txt",
+      "tracked": false,
+      "sha256": "ac6898818b6dab01c9d551d15fa9d3ed7ba94958ef43bd52917a041fbc1f5605",
+      "opening": "LICENSE\r\n=======\r\n\r\nThis is an installer created using CPack (https://cmake.org). No license provided.\r\n\r\n"
+    },
+    {
+      "path": "Blue Engine Core/bgfx/source-build/upstream/LICENSE",
+      "tracked": false,
+      "sha256": "f4e7f373b9b996950337e8d41a4a2939c2d90b7725e9baf3d5084a22717ad328",
+      "opening": "Creative Commons Legal Code\r\n\r\nCC0 1.0 Universal\r\n\r\n    CREATIVE COMMONS CORPORATION IS NOT A LAW FIRM AND DOES NOT PROVIDE\r\n    LEGAL SERVICES. DISTRIBUTION OF THIS DOCUMENT DOES NOT CREATE AN\r\n    ATTORNEY-CLIENT RELATIONSHIP. CREATIVE COMMONS PROVIDES THIS\r\n    INFORMATION ON AN \"AS-IS\" BASIS. CREATIVE COMMONS MAKES NO WARRANTIES\r\n    REGARDING THE USE OF THIS DOCUMENT OR THE INFORMATION OR WORKS\r\n    PROVIDED HEREUNDER, AND DISCLAIMS LIABILITY FOR DAMAGES RESULTING FROM\r\n    THE USE OF THIS DOCUMENT OR THE INFORMATION OR WORKS PROVIDED\r\n    HEREUNDER.\r\n\r\nStatement of Purpose\r\n\r\nThe laws of most jurisdictions throughout the world automatically confer\r\nexclusive Copyright and Related Rights (defined below) upon the creator\r\nand subsequent owner(s) (each and all, an \"owner\") of an original work of\r\nauthorship and/or a database (each, a \"Work\").\r\n\r\nCertain owners wish to permanently reli"
+    },
+    {
+      "path": "Blue Engine Core/bgfx/source-build/upstream/bgfx/3rdparty/cgltf/LICENSE",
+      "tracked": false,
+      "sha256": "b4fce2d58d6716e4b5df1caa7217f761a3c62e0c82e23747d04ee5ca24d05adb",
+      "opening": "Copyright (c) 2018 Johannes Kuhlmann\r\n\r\nPermission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:\r\n\r\nThe above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.\r\n\r\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER"
+    },
+    {
+      "path": "Blue Engine Core/bgfx/source-build/upstream/bgfx/3rdparty/dawn/LICENSE",
+      "tracked": false,
+      "sha256": "8ff615170efab4e070afffa29b8e845bf42333b3330c3b1d438e5b33da0ce10a",
+      "opening": "// Copyright 2017-2023 The Dawn & Tint Authors\r\n//\r\n// Redistribution and use in source and binary forms, with or without\r\n// modification, are permitted provided that the following conditions are met:\r\n//\r\n// 1. Redistributions of source code must retain the above copyright notice, this\r\n//    list of conditions and the following disclaimer.\r\n//\r\n// 2. Redistributions in binary form must reproduce the above copyright notice,\r\n//    this list of conditions and the following disclaimer in the documentation\r\n//    and/or other materials provided with the distribution.\r\n//\r\n// 3. Neither the name of the copyright holder nor the names of its\r\n//    contributors may be used to endorse or promote products derived from\r\n//    this software without specific prior written permission.\r\n//\r\n// THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS \"AS IS\"\r\n// AND ANY EXPRESS OR IMPLIED"
+    },
+    {
+      "path": "Blue Engine Core/bgfx/source-build/upstream/bgfx/3rdparty/dear-imgui/LICENSE.txt",
+      "tracked": false,
+      "sha256": "4bcd88288bff9da26bf73f1c843a99bf71ede4e1e10561edb753cad1fcae59f3",
+      "opening": "The MIT License (MIT)\r\n\r\nCopyright (c) 2014-2022 Omar Cornut\r\n\r\nPermission is hereby granted, free of charge, to any person obtaining a copy\r\nof this software and associated documentation files (the \"Software\"), to deal\r\nin the Software without restriction, including without limitation the rights\r\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\r\ncopies of the Software, and to permit persons to whom the Software is\r\nfurnished to do so, subject to the following conditions:\r\n\r\nThe above copyright notice and this permission notice shall be included in all\r\ncopies or substantial portions of the Software.\r\n\r\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\r\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\r\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\r\nAUTHORS OR COPYRIGHT HOLDERS BE LIABL"
+    },
+    {
+      "path": "Blue Engine Core/bgfx/source-build/upstream/bgfx/3rdparty/directx-headers/LICENSE",
+      "tracked": false,
+      "sha256": "903df5512f7d02609fed0c780a9b704f5a3eeb6e4d84ebe42a29845c81899a3c",
+      "opening": "Copyright (c) Microsoft Corporation.\r\n\r\nMIT License\r\n\r\nPermission is hereby granted, free of charge, to any person obtaining a copy\r\nof this software and associated documentation files (the \"Software\"), to deal\r\nin the Software without restriction, including without limitation the rights\r\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\r\ncopies of the Software, and to permit persons to whom the Software is\r\nfurnished to do so, subject to the following conditions:\r\n\r\nThe above copyright notice and this permission notice shall be included in all\r\ncopies or substantial portions of the Software.\r\n\r\nTHE SOFTWARE IS PROVIDED *AS IS*, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\r\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\r\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\r\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY"
+    },
+    {
+      "path": "Blue Engine Core/bgfx/source-build/upstream/bgfx/3rdparty/fcpp/COPYING",
+      "tracked": false,
+      "sha256": "e05f320e58d11377084a550ba98c89b0217baf25f6763b14b51c9f280e58a640",
+      "opening": "/*\r\n * Copyright (c) 1993-2011 Daniel Stenberg\r\n * All rights reserved.\r\n *\r\n * Redistribution and use in source and binary forms,\r\n * with or without modification, are permitted provided\r\n * that the following conditions are met:\r\n *\r\n *   Redistributions of source code must retain the above\r\n *   copyright notice, this list of conditions and the\r\n *   following disclaimer.\r\n *\r\n *   Redistributions in binary form must reproduce the above\r\n *   copyright notice, this list of conditions and the following\r\n *   disclaimer in the documentation and/or other materials\r\n *   provided with the distribution.\r\n *\r\n *   Neither the name of the copyright holder nor the names\r\n *   of any other contributors may be used to endorse or\r\n *   promote products derived from this software without\r\n *   specific prior written permission.\r\n *\r\n * THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND\r\n * CO"
+    },
+    {
+      "path": "Blue Engine Core/bgfx/source-build/upstream/bgfx/3rdparty/glsl-optimizer/license.txt",
+      "tracked": false,
+      "sha256": "69a50bd4b96b7eb7813e1adf8629d16184014b949e9767f26c4799d262622279",
+      "opening": "GLSL Optimizer is licensed according to the terms of the MIT license:\r\n\r\nCopyright (C) 1999-2007  Brian Paul   All Rights Reserved.\r\nCopyright (C) 2010-2013  Unity Technologies All Rights Reserved.\r\n\r\nPermission is hereby granted, free of charge, to any person obtaining a\r\ncopy of this software and associated documentation files (the \"Software\"),\r\nto deal in the Software without restriction, including without limitation\r\nthe rights to use, copy, modify, merge, publish, distribute, sublicense,\r\nand/or sell copies of the Software, and to permit persons to whom the\r\nSoftware is furnished to do so, subject to the following conditions:\r\n\r\nThe above copyright notice and this permission notice shall be included\r\nin all copies or substantial portions of the Software.\r\n\r\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS\r\nOR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIE"
+    },
+    {
+      "path": "Blue Engine Core/bgfx/source-build/upstream/bgfx/3rdparty/glslang/LICENSE.txt",
+      "tracked": false,
+      "sha256": "7d4c1655be3a4d99e8a4859335e28c8950f2e7f72dcf3eed3379846120f5bf47",
+      "opening": "Here, glslang proper means core GLSL parsing, HLSL parsing, and SPIR-V code\r\ngeneration. Glslang proper requires use of a number of licenses, one that covers\r\npreprocessing and others that covers non-preprocessing.\r\n\r\nBison was removed long ago. You can build glslang from the source grammar,\r\nusing tools of your choice, without using bison or any bison files.\r\n\r\nOther parts, outside of glslang proper, include:\r\n\r\n- gl_types.h, only needed for OpenGL-like reflection, and can be left out of\r\n  a parse and codegen project.  See it for its license.\r\n\r\n- update_glslang_sources.py, which is not part of the project proper and does\r\n  not need to be used.\r\n\r\n- Google tests and SPIR-V tools, and anything in the external subdirectory\r\n  are external and optional; see them for their respective licenses.\r\n\r\n--------------------------------------------------------------------------------\r\n\r\nThe core "
+    },
+    {
+      "path": "Blue Engine Core/bgfx/source-build/upstream/bgfx/3rdparty/iconfontheaders/LICENSE",
+      "tracked": false,
+      "sha256": "0eaacdebbf6c73a96b7666e269c498fd3e268097b4e7b5eac3eb3108dfca2add",
+      "opening": "The MIT License (MIT)\r\n\r\nCopyright (c) 2015 Juliette Foucaut\r\n\r\nPermission is hereby granted, free of charge, to any person obtaining a copy\r\nof this software and associated documentation files (the \"Software\"), to deal\r\nin the Software without restriction, including without limitation the rights\r\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\r\ncopies of the Software, and to permit persons to whom the Software is\r\nfurnished to do so, subject to the following conditions:\r\n\r\nThe above copyright notice and this permission notice shall be included in all\r\ncopies or substantial portions of the Software.\r\n\r\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\r\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\r\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\r\nAUTHORS OR COPYRIGHT HOLDERS BE LIABL"
+    },
+    {
+      "path": "Blue Engine Core/bgfx/source-build/upstream/bgfx/3rdparty/meshoptimizer/LICENSE.md",
+      "tracked": false,
+      "sha256": "e4a26033e3551fb2722888949fbb41e77aee628e8e8f04dcffeee301aa7e5634",
+      "opening": "MIT License\n\nCopyright (c) 2016-2025 Arseny Kapoulkine\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMA"
+    },
+    {
+      "path": "Blue Engine Core/bgfx/source-build/upstream/bgfx/3rdparty/metal-cpp/LICENSE.txt",
+      "tracked": false,
+      "sha256": "0ac5f3eac17ae6f50f03ce73a49c2381dfea5e7abf22bbc454d63ca9219bbeb0",
+      "opening": "\r\n                                 Apache License\r\n                           Version 2.0, January 2004\r\n                        http://www.apache.org/licenses/\r\n\r\n   TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION\r\n\r\n   1. Definitions.\r\n\r\n      \"License\" shall mean the terms and conditions for use, reproduction,\r\n      and distribution as defined by Sections 1 through 9 of this document.\r\n\r\n      \"Licensor\" shall mean the copyright owner or entity authorized by\r\n      the copyright owner that is granting the License.\r\n\r\n      \"Legal Entity\" shall mean the union of the acting entity and all\r\n      other entities that control, are controlled by, or are under common\r\n      control with that entity. For the purposes of this definition,\r\n      \"control\" means (i) the power, direct or indirect, to cause the\r\n      direction or management of such entity, whether by contract or\r\n  "
+    },
+    {
+      "path": "Blue Engine Core/bgfx/source-build/upstream/bgfx/3rdparty/native_app_glue/LICENSE",
+      "tracked": false,
+      "sha256": "e563c261ce8979229c4e0bf74fbf24e30b9c50188529cd4fddd6a9745ffe1618",
+      "opening": "Copyright (C) 2010 The Android Open Source Project\r\n\r\nLicensed under the Apache License, Version 2.0 (the \"License\");\r\nyou may not use this file except in compliance with the License.\r\nYou may obtain a copy of the License at\r\n\r\n     http://www.apache.org/licenses/LICENSE-2.0\r\n\r\nUnless required by applicable law or agreed to in writing, software\r\ndistributed under the License is distributed on an \"AS IS\" BASIS,\r\nWITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.\r\nSee the License for the specific language governing permissions and\r\nlimitations under the License.\r\n"
+    },
+    {
+      "path": "Blue Engine Core/bgfx/source-build/upstream/bgfx/3rdparty/sdf/LICENSE.txt",
+      "tracked": false,
+      "sha256": "6e3e281cea2f39eaee07b3844d53d08271d36c3faf7a0ab0c07723e5c775b991",
+      "opening": "The MIT License (MIT)\r\n\r\nCopyright (C) 2014 Mikko Mononen (memon@inside.org)\r\nCopyright (C) 2009-2012 Stefan Gustavson (stefan.gustavson@gmail.com)\r\n\r\nPermission is hereby granted, free of charge, to any person obtaining a copy\r\nof this software and associated documentation files (the \"Software\"), to deal\r\nin the Software without restriction, including without limitation the rights\r\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\r\ncopies of the Software, and to permit persons to whom the Software is\r\nfurnished to do so, subject to the following conditions:\r\n\r\nThe above copyright notice and this permission notice shall be included in\r\nall copies or substantial portions of the Software.\r\n\r\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\r\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\r\nFITNESS FOR A PARTICULAR PU"
+    },
+    {
+      "path": "Blue Engine Core/bgfx/source-build/upstream/bgfx/3rdparty/spirv-cross/LICENSE",
+      "tracked": false,
+      "sha256": "3ddf9be5c28fe27dad143a5dc76eea25222ad1dd68934a047064e56ed2fa40c5",
+      "opening": "\r\n                                 Apache License\r\n                           Version 2.0, January 2004\r\n                        http://www.apache.org/licenses/\r\n\r\n   TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION\r\n\r\n   1. Definitions.\r\n\r\n      \"License\" shall mean the terms and conditions for use, reproduction,\r\n      and distribution as defined by Sections 1 through 9 of this document.\r\n\r\n      \"Licensor\" shall mean the copyright owner or entity authorized by\r\n      the copyright owner that is granting the License.\r\n\r\n      \"Legal Entity\" shall mean the union of the acting entity and all\r\n      other entities that control, are controlled by, or are under common\r\n      control with that entity. For the purposes of this definition,\r\n      \"control\" means (i) the power, direct or indirect, to cause the\r\n      direction or management of such entity, whether by contract or\r\n  "
+    },
+    {
+      "path": "Blue Engine Core/bgfx/source-build/upstream/bgfx/3rdparty/spirv-headers/LICENSE",
+      "tracked": false,
+      "sha256": "841a6e68e16bfc98db8eca98d7002d4f2b508c56ce865fd6f1726be30ed489eb",
+      "opening": "Files: All files except for those called out below.\r\nCopyright (c) 2015-2024 The Khronos Group Inc.\r\n\r\nPermission is hereby granted, free of charge, to any person obtaining a\r\ncopy of this software and/or associated documentation files (the\r\n\"Materials\"), to deal in the Materials without restriction, including\r\nwithout limitation the rights to use, copy, modify, merge, publish,\r\ndistribute, sublicense, and/or sell copies of the Materials, and to\r\npermit persons to whom the Materials are furnished to do so, subject to\r\nthe following conditions:\r\n\r\nThe above copyright notice and this permission notice shall be included\r\nin all copies or substantial portions of the Materials.\r\n\r\nMODIFICATIONS TO THIS FILE MAY MEAN IT NO LONGER ACCURATELY REFLECTS\r\nKHRONOS STANDARDS. THE UNMODIFIED, NORMATIVE VERSIONS OF KHRONOS\r\nSPECIFICATIONS AND HEADER INFORMATION ARE LOCATED AT\r\n   https://www.khronos.or"
+    },
+    {
+      "path": "Blue Engine Core/bgfx/source-build/upstream/bgfx/3rdparty/spirv-tools/LICENSE",
+      "tracked": false,
+      "sha256": "3ddf9be5c28fe27dad143a5dc76eea25222ad1dd68934a047064e56ed2fa40c5",
+      "opening": "\r\n                                 Apache License\r\n                           Version 2.0, January 2004\r\n                        http://www.apache.org/licenses/\r\n\r\n   TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION\r\n\r\n   1. Definitions.\r\n\r\n      \"License\" shall mean the terms and conditions for use, reproduction,\r\n      and distribution as defined by Sections 1 through 9 of this document.\r\n\r\n      \"Licensor\" shall mean the copyright owner or entity authorized by\r\n      the copyright owner that is granting the License.\r\n\r\n      \"Legal Entity\" shall mean the union of the acting entity and all\r\n      other entities that control, are controlled by, or are under common\r\n      control with that entity. For the purposes of this definition,\r\n      \"control\" means (i) the power, direct or indirect, to cause the\r\n      direction or management of such entity, whether by contract or\r\n  "
+    },
+    {
+      "path": "Blue Engine Core/bgfx/source-build/upstream/bgfx/3rdparty/stb/LICENSE",
+      "tracked": false,
+      "sha256": "11dd149dbc50748419a22fcec275b5bcfb4c2d86d9fba8802e5c4ffd40c94609",
+      "opening": "This software is available under 2 licenses -- choose whichever you prefer.\r\n------------------------------------------------------------------------------\r\nALTERNATIVE A - MIT License\r\nCopyright (c) 2017 Sean Barrett\r\nPermission is hereby granted, free of charge, to any person obtaining a copy of\r\nthis software and associated documentation files (the \"Software\"), to deal in\r\nthe Software without restriction, including without limitation the rights to\r\nuse, copy, modify, merge, publish, distribute, sublicense, and/or sell copies\r\nof the Software, and to permit persons to whom the Software is furnished to do\r\nso, subject to the following conditions:\r\nThe above copyright notice and this permission notice shall be included in all\r\ncopies or substantial portions of the Software.\r\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\r\nIMPLIED, INCLUDING BUT NOT LIMITED TO"
+    },
+    {
+      "path": "Blue Engine Core/bgfx/source-build/upstream/bgfx/LICENSE",
+      "tracked": false,
+      "sha256": "2791a69b0fc5337cd704ecffeba80d7ee080aa95cfde5255704365f26887f0f0",
+      "opening": "Copyright 2010-2026 Branimir Karadzic\r\n\r\nRedistribution and use in source and binary forms, with or without modification,\r\nare permitted provided that the following conditions are met:\r\n\r\n   1. Redistributions of source code must retain the above copyright notice, this\r\n      list of conditions and the following disclaimer.\r\n\r\n   2. Redistributions in binary form must reproduce the above copyright notice,\r\n      this list of conditions and the following disclaimer in the documentation\r\n      and/or other materials provided with the distribution.\r\n\r\nTHIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS \"AS IS\" AND\r\nANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED\r\nWARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE DISCLAIMED.\r\nIN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT,\r\nINDIRECT, INCIDENTA"
+    },
+    {
+      "path": "Blue Engine Core/bgfx/source-build/upstream/bgfx/docs/license.rst",
+      "tracked": false,
+      "sha256": "e345d4f75635fb5da44917d2f7c3a5c3156a9637e2bc7631646fb53cc11d6180",
+      "opening": "License\r\n=======\r\n\r\n`License (BSD 2-clause) <https://github.com/bkaradzic/bgfx/blob/master/LICENSE>`__\r\n----------------------------------------------------------------------------------\r\n\r\n::\r\n\r\n    Copyright 2010-2026 Branimir Karadzic\r\n\r\n    Redistribution and use in source and binary forms, with or without modification,\r\n    are permitted provided that the following conditions are met:\r\n\r\n       1. Redistributions of source code must retain the above copyright notice, this\r\n          list of conditions and the following disclaimer.\r\n\r\n       2. Redistributions in binary form must reproduce the above copyright notice,\r\n          this list of conditions and the following disclaimer in the documentation\r\n          and/or other materials provided with the distribution.\r\n\r\n    THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS \"AS IS\" AND\r\n    ANY EXPRESS OR IMPLIED WARRA"
+    },
+    {
+      "path": "Blue Engine Core/bgfx/source-build/upstream/bimg/3rdparty/astc-encoder/LICENSE.txt",
+      "tracked": false,
+      "sha256": "a2aea85fac9ba9ed4985fe513d2b0d321c87a02c2a447c65f8e59dcfe79f55ed",
+      "opening": "\r\n                                 Apache License\r\n                           Version 2.0, January 2004\r\n                        http://www.apache.org/licenses/\r\n\r\nTERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION\r\n\r\n   1. Definitions.\r\n\r\n      \"License\" shall mean the terms and conditions for use, reproduction,\r\n      and distribution as defined by Sections 1 through 9 of this document.\r\n\r\n      \"Licensor\" shall mean the copyright owner or entity authorized by\r\n      the copyright owner that is granting the License.\r\n\r\n      \"Legal Entity\" shall mean the union of the acting entity and all\r\n      other entities that control, are controlled by, or are under common\r\n      control with that entity. For the purposes of this definition,\r\n      \"control\" means (i) the power, direct or indirect, to cause the\r\n      direction or management of such entity, whether by contract or\r\n     "
+    },
+    {
+      "path": "Blue Engine Core/bgfx/source-build/upstream/bimg/3rdparty/edtaa3/LICENSE.md",
+      "tracked": false,
+      "sha256": "ec25a5869c228ab4cf7eb9dee26bdad3ed922b4d32e903ba864e815117501b7c",
+      "opening": "https://github.com/OpenGLInsights/OpenGLInsightsCode/blob/master/Chapter%2012%202D%20Shape%20Rendering%20by%20Distance%20Fields/LICENSE.txt\n\nThe C code and the GLSL code for the OpenGL demo is public\ndomain code. The distance transform code in the console\napplication to create distance field textures, located in\nthe file \"edtaa3func.c\", is MIT licensed, and free to use\nunder the following conditions.\n\nhttps://github.com/OpenGLInsights/OpenGLInsightsCode/issues/6#issuecomment-67829157\n\n----\n\nCopyright (C) 2011 by Stefan Gustavson\n(stefan.gustavson@liu.se)\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to p"
+    },
+    {
+      "path": "Blue Engine Core/bgfx/source-build/upstream/bimg/3rdparty/etc1/LICENSE",
+      "tracked": false,
+      "sha256": "9c85803f15b94b4d4000674ae433c885e27f0d6ee8533c4252e1cdf74d1ca9cc",
+      "opening": "Apache License\r\n\r\nVersion 2.0, January 2004\r\n\r\nhttp://www.apache.org/licenses/\r\n\r\nTERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION\r\n\r\n1. Definitions.\r\n\r\n\"License\" shall mean the terms and conditions for use, reproduction, and\r\ndistribution as defined by Sections 1 through 9 of this document.\r\n\r\n\"Licensor\" shall mean the copyright owner or entity authorized by the\r\ncopyright owner that is granting the License.\r\n\r\n\"Legal Entity\" shall mean the union of the acting entity and all other\r\nentities that control, are controlled by, or are under common control with\r\nthat entity. For the purposes of this definition, \"control\" means (i) the\r\npower, direct or indirect, to cause the direction or management of such \r\nentity, whether by contract or otherwise, or (ii) ownership of fifty \r\npercent (50%) or more of the outstanding shares, or (iii) beneficial \r\nownership of such entity.\r\n\r\n\"You"
+    },
+    {
+      "path": "Blue Engine Core/bgfx/source-build/upstream/bimg/3rdparty/etc2/LICENSE.txt",
+      "tracked": false,
+      "sha256": "a818276da4d9ac6c2c1804c4df3f9eb42b4ae58800fc6d9ff24ee73b408e7609",
+      "opening": "Copyright (c) 2013, Bartosz Taudul <wolf.pld@gmail.com>\r\nAll rights reserved.\r\n\r\nRedistribution and use in source and binary forms, with or without\r\nmodification, are permitted provided that the following conditions are met:\r\n    * Redistributions of source code must retain the above copyright\r\n      notice, this list of conditions and the following disclaimer.\r\n    * Redistributions in binary form must reproduce the above copyright\r\n      notice, this list of conditions and the following disclaimer in the\r\n      documentation and/or other materials provided with the distribution.\r\n    * Neither the name of the <organization> nor the\r\n      names of its contributors may be used to endorse or promote products\r\n      derived from this software without specific prior written permission.\r\n\r\nTHIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS \"AS IS\" AND\r\nANY EXPRESS OR IMPLIE"
+    },
+    {
+      "path": "Blue Engine Core/bgfx/source-build/upstream/bimg/3rdparty/iqa/LICENSE",
+      "tracked": false,
+      "sha256": "d8b9bc2dd1421d57ec935360896daee46a9b41e788de178abf0ad3f0499313b8",
+      "opening": "/*\r\n * Copyright (c) 2011, Tom Distler (http://tdistler.com)\r\n * All rights reserved.\r\n *\r\n * The BSD License\r\n *\r\n * Redistribution and use in source and binary forms, with or without\r\n * modification, are permitted provided that the following conditions are met:\r\n *\r\n * - Redistributions of source code must retain the above copyright notice, \r\n *   this list of conditions and the following disclaimer.\r\n *\r\n * - Redistributions in binary form must reproduce the above copyright notice,\r\n *   this list of conditions and the following disclaimer in the documentation\r\n *   and/or other materials provided with the distribution.\r\n *\r\n * - Neither the name of the tdistler.com nor the names of its contributors may\r\n *   be used to endorse or promote products derived from this software without\r\n *   specific prior written permission.\r\n *\r\n * THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND"
+    },
+    {
+      "path": "Blue Engine Core/bgfx/source-build/upstream/bimg/3rdparty/libsquish/LICENSE",
+      "tracked": false,
+      "sha256": "29816bc6758b136bfc629eec69038a4000dcdfe63e9f8f2409c4c939cea5e3b3",
+      "opening": "\tCopyright (c) 2006 Simon Brown                          si@sjbrown.co.uk\r\n\r\n\tPermission is hereby granted, free of charge, to any person obtaining\r\n\ta copy of this software and associated documentation files (the \r\n\t\"Software\"), to\tdeal in the Software without restriction, including\r\n\twithout limitation the rights to use, copy, modify, merge, publish,\r\n\tdistribute, sublicense, and/or sell copies of the Software, and to \r\n\tpermit persons to whom the Software is furnished to do so, subject to \r\n\tthe following conditions:\r\n\r\n\tThe above copyright notice and this permission notice shall be included\r\n\tin all copies or substantial portions of the Software.\r\n\r\n\tTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS\r\n\tOR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF \r\n\tMERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.\r\n\tIN NO EVENT SHALL THE AUTHOR"
+    },
+    {
+      "path": "Blue Engine Core/bgfx/source-build/upstream/bimg/3rdparty/lodepng/LICENSE",
+      "tracked": false,
+      "sha256": "a035922e0bb0c8d6738a4a677c40a0e8471036e91bd510786802736d0959493b",
+      "opening": "Copyright (c) 2005-2018 Lode Vandevenne\r\n\r\nThis software is provided 'as-is', without any express or implied\r\nwarranty. In no event will the authors be held liable for any damages\r\narising from the use of this software.\r\n\r\nPermission is granted to anyone to use this software for any purpose,\r\nincluding commercial applications, and to alter it and redistribute it\r\nfreely, subject to the following restrictions:\r\n\r\n    1. The origin of this software must not be misrepresented; you must not\r\n    claim that you wrote the original software. If you use this software\r\n    in a product, an acknowledgment in the product documentation would be\r\n    appreciated but is not required.\r\n\r\n    2. Altered source versions must be plainly marked as such, and must not be\r\n    misrepresented as being the original software.\r\n\r\n    3. This notice may not be removed or altered from any source\r\n    distribution.\r"
+    },
+    {
+      "path": "Blue Engine Core/bgfx/source-build/upstream/bimg/3rdparty/nvtt/NVIDIA_Texture_Tools_LICENSE.txt",
+      "tracked": false,
+      "sha256": "389b74f951d6f0147d369b5e6dd3129be68bb5c477f73f195a20a5b450b97b6d",
+      "opening": "NVIDIA Texture Tools 2.0 is licensed under the MIT license.\r\n\r\nCopyright (c) 2007 NVIDIA Corporation\r\n\r\nPermission is hereby granted, free of charge, to any person\r\nobtaining a copy of this software and associated documentation\r\nfiles (the \"Software\"), to deal in the Software without\r\nrestriction, including without limitation the rights to use,\r\ncopy, modify, merge, publish, distribute, sublicense, and/or sell\r\ncopies of the Software, and to permit persons to whom the\r\nSoftware is furnished to do so, subject to the following\r\nconditions:\r\n\r\nThe above copyright notice and this permission notice shall be\r\nincluded in all copies or substantial portions of the Software.\r\n\r\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND,\r\nEXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES\r\nOF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND\r\nNONINFRINGEMENT. IN NO EVENT SHALL"
+    },
+    {
+      "path": "Blue Engine Core/bgfx/source-build/upstream/bimg/3rdparty/pvrtc/LICENSE.TXT",
+      "tracked": false,
+      "sha256": "15992b47bb9a87dfe2b876378b56c59fe66bb57096093cdfbc4d13d8b375e400",
+      "opening": "Copyright © 2014, Jeffrey Lim. All Rights Reserved.\r\n\r\nRedistribution and use in source and binary forms, with or without \r\nmodification, are permitted provided that the following conditions are met:\r\n\r\n1. Redistributions of source code must retain the above copyright notice, \r\n   this list of conditions and the following disclaimer.\r\n\r\n2. Redistributions in binary form must reproduce the above copyright notice, \r\n   this list of conditions and the following disclaimer in the documentation\r\n   and/or other materials provided with the distribution.\r\n\r\n3. The name of the author may not be used to endorse or promote products\r\n   derived from this software without specific prior written permission.\r\n\r\nTHIS SOFTWARE IS PROVIDED \"AS IS\" AND ANY EXPRESS OR IMPLIED WARRANTIES, \r\nINCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND \r\nFITNESS FOR A PARTICULAR PURPOSE ARE DI"
+    },
+    {
+      "path": "Blue Engine Core/bgfx/source-build/upstream/bimg/3rdparty/tinyexr/deps/miniz/LICENSE",
+      "tracked": false,
+      "sha256": "0115478d567121238cf6cc1c0c361926cf07a49d9e4c9e66da97fac6a01646b3",
+      "opening": "Copyright 2013-2014 RAD Game Tools and Valve Software\r\nCopyright 2010-2014 Rich Geldreich and Tenacious Software LLC\r\n\r\nAll Rights Reserved.\r\n\r\nPermission is hereby granted, free of charge, to any person obtaining a copy\r\nof this software and associated documentation files (the \"Software\"), to deal\r\nin the Software without restriction, including without limitation the rights\r\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\r\ncopies of the Software, and to permit persons to whom the Software is\r\nfurnished to do so, subject to the following conditions:\r\n\r\nThe above copyright notice and this permission notice shall be included in\r\nall copies or substantial portions of the Software.\r\n\r\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\r\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\r\nFITNESS FOR A PARTICULAR PURPOSE A"
+    },
+    {
+      "path": "Blue Engine Core/bgfx/source-build/upstream/bimg/LICENSE",
+      "tracked": false,
+      "sha256": "2791a69b0fc5337cd704ecffeba80d7ee080aa95cfde5255704365f26887f0f0",
+      "opening": "Copyright 2010-2026 Branimir Karadzic\r\n\r\nRedistribution and use in source and binary forms, with or without modification,\r\nare permitted provided that the following conditions are met:\r\n\r\n   1. Redistributions of source code must retain the above copyright notice, this\r\n      list of conditions and the following disclaimer.\r\n\r\n   2. Redistributions in binary form must reproduce the above copyright notice,\r\n      this list of conditions and the following disclaimer in the documentation\r\n      and/or other materials provided with the distribution.\r\n\r\nTHIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS \"AS IS\" AND\r\nANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED\r\nWARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE DISCLAIMED.\r\nIN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT,\r\nINDIRECT, INCIDENTA"
+    },
+    {
+      "path": "Blue Engine Core/bgfx/source-build/upstream/bx/LICENSE",
+      "tracked": false,
+      "sha256": "2791a69b0fc5337cd704ecffeba80d7ee080aa95cfde5255704365f26887f0f0",
+      "opening": "Copyright 2010-2026 Branimir Karadzic\r\n\r\nRedistribution and use in source and binary forms, with or without modification,\r\nare permitted provided that the following conditions are met:\r\n\r\n   1. Redistributions of source code must retain the above copyright notice, this\r\n      list of conditions and the following disclaimer.\r\n\r\n   2. Redistributions in binary form must reproduce the above copyright notice,\r\n      this list of conditions and the following disclaimer in the documentation\r\n      and/or other materials provided with the distribution.\r\n\r\nTHIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS \"AS IS\" AND\r\nANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED\r\nWARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE DISCLAIMED.\r\nIN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT,\r\nINDIRECT, INCIDENTA"
+    },
+    {
+      "path": "Blue Engine Core/bgfx/source-build/upstream/bx/include/tinystl/LICENSE",
+      "tracked": false,
+      "sha256": "fe3d97eadde681e3e7f0b97987cbe6ddd4f0812f8e564335a08d58fd42e587e7",
+      "opening": " Copyright 2012-2018 Matthew Endsley\r\n All rights reserved\r\n\r\n Redistribution and use in source and binary forms, with or without\r\n modification, are permitted providing that the following conditions \r\n are met:\r\n 1. Redistributions of source code must retain the above copyright\r\n    notice, this list of conditions and the following disclaimer.\r\n 2. Redistributions in binary form must reproduce the above copyright\r\n    notice, this list of conditions and the following disclaimer in the\r\n    documentation and/or other materials provided with the distribution.\r\n\r\n THIS SOFTWARE IS PROVIDED BY THE AUTHOR ``AS IS'' AND ANY EXPRESS OR\r\n IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED\r\n WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE\r\n ARE DISCLAIMED.  IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY\r\n DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQU"
+    },
+    {
+      "path": "Blue Engine Core/thirdparty/entt-3.16.0/LICENSE",
+      "tracked": true,
+      "sha256": "0785027ce472d7c61f05fba664a1d3ba6639c1593ced351ad9e4bed868765d99",
+      "opening": "The MIT License (MIT)\n\nCopyright (c) 2017-2025 Michele Caini, author of EnTT\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopy of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopy or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE F"
+    },
+    {
+      "path": "Blue Engine Core/thirdparty/glfw-3.4/LICENSE.md",
+      "tracked": true,
+      "sha256": "149704059b5d0bf551637e50042dd4de9c2cae921021f6636298911e3a5f9462",
+      "opening": "Copyright (c) 2002-2006 Marcus Geelnard\n\nCopyright (c) 2006-2019 Camilla Löwy\n\nThis software is provided 'as-is', without any express or implied\nwarranty. In no event will the authors be held liable for any damages\narising from the use of this software.\n\nPermission is granted to anyone to use this software for any purpose,\nincluding commercial applications, and to alter it and redistribute it\nfreely, subject to the following restrictions:\n\n1. The origin of this software must not be misrepresented; you must not\n   claim that you wrote the original software. If you use this software\n   in a product, an acknowledgment in the product documentation would\n   be appreciated but is not required.\n\n2. Altered source versions must be plainly marked as such, and must not\n   be misrepresented as being the original software.\n\n3. This notice may not be removed or altered from any source\n   distribution"
+    },
+    {
+      "path": "Blue Engine Core/thirdparty/stb/stb-master/LICENSE",
+      "tracked": true,
+      "sha256": "bebfe904b14301657e4e5d655c811d51fd31b97c455b9cc2d8600d6bac6cff63",
+      "opening": "This software is available under 2 licenses -- choose whichever you prefer.\n------------------------------------------------------------------------------\nALTERNATIVE A - MIT License\nCopyright (c) 2017 Sean Barrett\nPermission is hereby granted, free of charge, to any person obtaining a copy of\nthis software and associated documentation files (the \"Software\"), to deal in\nthe Software without restriction, including without limitation the rights to\nuse, copy, modify, merge, publish, distribute, sublicense, and/or sell copies\nof the Software, and to permit persons to whom the Software is furnished to do\nso, subject to the following conditions:\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTI"
+    },
+    {
+      "path": "Blue Engine Core/thirdparty/stb/stb-master/data/herringbone/license.txt",
+      "tracked": true,
+      "sha256": "100868556be0b9e6df6593886e9e1f7746cac63e1ad6b3a655e36bd23ad4f4fd",
+      "opening": "All files in this directory are in the public domain. Where\na public domain declaration is not recognized, you are granted\na license to freely use, modify, and redistribute them in\nany way you choose."
+    },
+    {
+      "path": "Blue Engine Core/thirdparty/stb/stb-master/tests/pngsuite/PngSuite.LICENSE",
+      "tracked": true,
+      "sha256": "71e1f5bf865131b5d9996e76a78372146283e5089e50f900ae927a6458b62101",
+      "opening": "PngSuite\n--------\n\nPermission to use, copy, modify and distribute these images for any\npurpose and without fee is hereby granted.\n\n\n(c) Willem van Schaik, 1996, 2011\n\n"
+    },
+    {
+      "path": "LICENSE.txt",
+      "tracked": true,
+      "sha256": "637eea428ddc68513c0faac3e6837f5d5c89533f12a7266af40325e673b840e0",
+      "opening": "Blue Engine Licensing Policy\n\nBlue Engine 目前仍处于开发阶段，尚未达到正式商业授权所要求的成熟度与稳定性。\n\n在遵守本项目正式许可证的前提下，任何个人或组织均可免费进行非商业性质的学习、研究、开发、修改及源码再分发。\n\n基于本项目受该许可证约束的代码所制作并分发的衍生作品，必须保持源码公开、免费分发，并保留原始版权及许可证声明。\n\n商业使用、商业分发及闭源授权原则上需要取得 Error7E35 Studio 的单独书面许可。\n\n鉴于当前引擎仍处于大规模架构重构阶段，Error7E35 Studio 暂不接受商业授权及闭源授权申请。相关授权业务将在引擎达到适当的成熟度后另行开放。\n\n第三方组件继续遵循其各自的原始许可证，本政策不限制第三方许可证已经授予的权利。\n\nSource SDK、桥接层所引用或包含的第三方代码，以及引擎和开发工具使用的第三方库，均须分别遵守其原始许可证。具体组件、许可名称、原文位置及待核实事项见 THIRD_PARTY_NOTICES.md 和 THIRD_PARTY_LICENSE_INDEX.md；本政策不替代这些第三方授权。\n"
+    },
+    {
+      "path": "LICENSES/Apache-2.0.txt",
+      "tracked": false,
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "opening": "\n                                 Apache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION\n\n   1. Definitions.\n\n      \"License\" shall mean the terms and conditions for use, reproduction,\n      and distribution as defined by Sections 1 through 9 of this document.\n\n      \"Licensor\" shall mean the copyright owner or entity authorized by\n      the copyright owner that is granting the License.\n\n      \"Legal Entity\" shall mean the union of the acting entity and all\n      other entities that control, are controlled by, or are under common\n      control with that entity. For the purposes of this definition,\n      \"control\" means (i) the power, direct or indirect, to cause the\n      direction or management of such entity, whether by contract or\n      otherwise, or (i"
+    },
+    {
+      "path": "LICENSES/OFL-1.1.txt",
+      "tracked": false,
+      "sha256": "6863ff4dc820f24756b6acfb38a2c6bc19d5b8d71b17030330a6f16eb4cee348",
+      "opening": "SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007\n-----------------------------------------------------------\n\nPREAMBLE\nThe goals of the Open Font License (OFL) are to stimulate worldwide\ndevelopment of collaborative font projects, to support the font creation\nefforts of academic and linguistic communities, and to provide a free and\nopen framework in which fonts may be shared and improved in partnership\nwith others.\n\nThe OFL allows the licensed fonts to be used, studied, modified and\nredistributed freely as long as they are not sold by themselves. The\nfonts, including any derivative works, can be bundled, embedded,\nredistributed and/or sold with any software provided that any reserved\nnames are not used by derivative works. The fonts and derivatives,\nhowever, cannot be released under any other type of license. The\nrequirement for fonts to remain under this license does not apply\nto an"
+    },
+    {
+      "path": "LICENSES/assets/CC-BY-4.0.txt",
+      "tracked": false,
+      "sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+      "opening": "Attribution 4.0 International\n\n=======================================================================\n\nCreative Commons Corporation (\"Creative Commons\") is not a law firm and\ndoes not provide legal services or legal advice. Distribution of\nCreative Commons public licenses does not create a lawyer-client or\nother relationship. Creative Commons makes its licenses and related\ninformation available on an \"as-is\" basis. Creative Commons gives no\nwarranties regarding its licenses, any material licensed under their\nterms and conditions, or any related information. Creative Commons\ndisclaims all liability for damages resulting from their use to the\nfullest extent possible.\n\nUsing Creative Commons Public Licenses\n\nCreative Commons public licenses provide a standard set of terms and\nconditions that creators and other rights holders may use to share\noriginal works of authorship and other material "
+    },
+    {
+      "path": "LICENSES/fonts/chp-fire.txt",
+      "tracked": false,
+      "sha256": "d64850d4d08787c674a8e4538b2166597fe78a93b675bb4f31c87f4f4257fdb7",
+      "opening": "Cheap Fire 1.0\r\nTruetype font by Cheap Type.\r\nCopyright,1998 - Richard D. Collins\r\nEmail: delevan@iland.net\r\n\r\nYou are free to use this font providing the following:\r\n\r\nThis text file is included in the archive.\r\nThis font is not to be included in any CD collection without my permission.\r\nNo modifications to this font without my permisson.\r\nIf this font is to be included on any online, or Web collections, please contact me first.\r\n\r\nRick Collins - May,1998\r\nCheap Type\r\nhttp://www.iland.net/~delevan/\r\ndelevan@iland.net"
+    },
+    {
+      "path": "LICENSES/fonts/mias-scribblings-license.txt",
+      "tracked": false,
+      "sha256": "b702fcf058dc6ab5b31112af62598ab092e98343c792b6f9b33cd9637c56e897",
+      "opening": "Mia's Scribblings ~\r\nTrue Type Font for Windows\r\n\r\nThis font is free for all, but if used for commercial purposes, I would appreciate it if I could receive a copy of whatever it is used for. Or at the very least be acknowledged. Coz it is my font, y'know?\r\n\r\nAnyways, enjoy!\r\n\r\nAmelia McVinnie\r\nprincessmia89@gmail.com\r\n\r\np.s. If you are unsure how to install the font after unzipping this file, please go to this website http://support.microsoft.com/kb/314960.  It explains the steps much better than I ever could!"
+    },
+    {
+      "path": "LICENSES/fonts/visitor.txt",
+      "tracked": false,
+      "sha256": "6e049d20264b5ff2ad8da63f5c3569d7dc40a9c564f2e24d4401add23926d900",
+      "opening": "______________________________\r\nVisitor  Created by Brian Kent\r\n¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯\r\n\r\nThanks for Downloading Visitor.\r\n\r\n-Visitor TT1   [.ttf]\r\n-Visitor TT2   [.ttf]\r\n-Visitor [7pt] [.fon]\r\n\r\n  'Visitor.fon' is a Windows Bitmap Font (.fon).  This font is best\r\nused at 7pt.  To use it at larger point sizes (for images), try using\r\na graphics program like Photo Shop, Paint Shop Pro, or the Paint\r\nprogram that comes with Windows.  Type out your text at the recommended\r\npoint size [7pt], then resize the image.   Set the color mode to 256\r\nor 2 colors so the edges don't get blured when resizing, then after you\r\nhave the text to the size that you want, then change back to a higher\r\ncolor mode and edit the image.\r\n\r\n  For programs that don't show Bitmap Fonts in the Font Selector, you\r\nmay be able to get the font to work by typing in:\r\nvisitor -brk-\r\n\r\n  The TTF versions were create"
+    },
+    {
+      "path": "game/Windows/platform/resource/linux_fonts/notosanscjk-regular_license.txt",
+      "tracked": false,
+      "sha256": "88f117575237307bdd86a17ef15e21790fc9a662fe4dfb103ca1ca077f0d9982",
+      "opening": "This Font Software is licensed under the SIL Open Font License,\r\nVersion 1.1.\r\n\r\nThis license is copied below, and is also available with a FAQ at:\r\nhttp://scripts.sil.org/OFL\r\n\r\n-----------------------------------------------------------\r\nSIL OPEN FONT LICENSE Version 1.1 - 26 February 2007\r\n-----------------------------------------------------------\r\n\r\nPREAMBLE\r\nThe goals of the Open Font License (OFL) are to stimulate worldwide\r\ndevelopment of collaborative font projects, to support the font\r\ncreation efforts of academic and linguistic communities, and to\r\nprovide a free and open framework in which fonts may be shared and\r\nimproved in partnership with others.\r\n\r\nThe OFL allows the licensed fonts to be used, studied, modified and\r\nredistributed freely as long as they are not sold by themselves. The\r\nfonts, including any derivative works, can be bundled, embedded,\r\nredistributed and/or "
+    },
+    {
+      "path": "game/Windows/platform/resource/linux_fonts/notosansthai_license.txt",
+      "tracked": false,
+      "sha256": "88f117575237307bdd86a17ef15e21790fc9a662fe4dfb103ca1ca077f0d9982",
+      "opening": "This Font Software is licensed under the SIL Open Font License,\r\nVersion 1.1.\r\n\r\nThis license is copied below, and is also available with a FAQ at:\r\nhttp://scripts.sil.org/OFL\r\n\r\n-----------------------------------------------------------\r\nSIL OPEN FONT LICENSE Version 1.1 - 26 February 2007\r\n-----------------------------------------------------------\r\n\r\nPREAMBLE\r\nThe goals of the Open Font License (OFL) are to stimulate worldwide\r\ndevelopment of collaborative font projects, to support the font\r\ncreation efforts of academic and linguistic communities, and to\r\nprovide a free and open framework in which fonts may be shared and\r\nimproved in partnership with others.\r\n\r\nThe OFL allows the licensed fonts to be used, studied, modified and\r\nredistributed freely as long as they are not sold by themselves. The\r\nfonts, including any derivative works, can be bundled, embedded,\r\nredistributed and/or "
+    },
+    {
+      "path": "source-sdk-2013-master/LICENSE",
+      "tracked": true,
+      "sha256": "0b5e31e476514bed810d04e5a79d2e7f4e17e7e99f4f4f1a8fe7d7505c6da4af",
+      "opening": "               SOURCE 1 SDK LICENSE\n\nCopyright(c) Valve Corporation. All rights reserved\n\nTHESE LICENSE TERMS ARE AN AGREEMENT BETWEEN YOU AND VALVE CORPORATION (\"VALVE\") FOR THE SOURCE 1 SDK (“SDK”). \nPLEASE READ THEM BEFORE DOWNLOADING OR USING THE SDK.  BY USING THE SDK, YOU ACKNOWLEDGE THAT YOU HAVE READ AND AGREE \nTO BE BOUND BY THESE LICENSE TERMS. IF YOU DO NOT AGREE TO THESE TERMS, YOU MAY NOT USE THE SDK.\n\nYou may, free of charge, use, copy, and modify the SDK to develop a modified Valve game running on Valve's Source 1 engine, \nwhich game can be distributed in source and object code form if it is free and meets the terms of use for Valve games in the \nSteam Subscriber Agreement located here: http://store.steampowered.com/subscriber_agreement/. You may also distribute the SDK \n(or any substantial portions of the SDK) and any modifications you make to the SDK in both source code "
+    },
+    {
+      "path": "source-sdk-2013-master/game/platform/resource/linux_fonts/notosanscjk-regular_license.txt",
+      "tracked": true,
+      "sha256": "88f117575237307bdd86a17ef15e21790fc9a662fe4dfb103ca1ca077f0d9982",
+      "opening": "This Font Software is licensed under the SIL Open Font License,\r\nVersion 1.1.\r\n\r\nThis license is copied below, and is also available with a FAQ at:\r\nhttp://scripts.sil.org/OFL\r\n\r\n-----------------------------------------------------------\r\nSIL OPEN FONT LICENSE Version 1.1 - 26 February 2007\r\n-----------------------------------------------------------\r\n\r\nPREAMBLE\r\nThe goals of the Open Font License (OFL) are to stimulate worldwide\r\ndevelopment of collaborative font projects, to support the font\r\ncreation efforts of academic and linguistic communities, and to\r\nprovide a free and open framework in which fonts may be shared and\r\nimproved in partnership with others.\r\n\r\nThe OFL allows the licensed fonts to be used, studied, modified and\r\nredistributed freely as long as they are not sold by themselves. The\r\nfonts, including any derivative works, can be bundled, embedded,\r\nredistributed and/or "
+    },
+    {
+      "path": "source-sdk-2013-master/game/platform/resource/linux_fonts/notosansthai_license.txt",
+      "tracked": true,
+      "sha256": "88f117575237307bdd86a17ef15e21790fc9a662fe4dfb103ca1ca077f0d9982",
+      "opening": "This Font Software is licensed under the SIL Open Font License,\r\nVersion 1.1.\r\n\r\nThis license is copied below, and is also available with a FAQ at:\r\nhttp://scripts.sil.org/OFL\r\n\r\n-----------------------------------------------------------\r\nSIL OPEN FONT LICENSE Version 1.1 - 26 February 2007\r\n-----------------------------------------------------------\r\n\r\nPREAMBLE\r\nThe goals of the Open Font License (OFL) are to stimulate worldwide\r\ndevelopment of collaborative font projects, to support the font\r\ncreation efforts of academic and linguistic communities, and to\r\nprovide a free and open framework in which fonts may be shared and\r\nimproved in partnership with others.\r\n\r\nThe OFL allows the licensed fonts to be used, studied, modified and\r\nredistributed freely as long as they are not sold by themselves. The\r\nfonts, including any derivative works, can be bundled, embedded,\r\nredistributed and/or "
+    },
+    {
+      "path": "source-sdk-2013-master/src/gcsdk/steamextra/rtime.cpp",
+      "tracked": true,
+      "sha256": "af2f0ad88950bc5076f1eac265fdc18d5ca0ae7cdf95bfd20ad236ffb7521a21",
+      "opening": "//========= Copyright Valve Corporation, All rights reserved. ============//\n//\n// Purpose: Encapsulates real world (wall clock) time\n//\n//=============================================================================\n\n#include \"stdafx.h\"\n#ifdef POSIX\n#include <sys/time.h>\n#else\n#include \"winlite.h\"\n#endif\n#include \"rtime.h\"\n#include <time.h>\n\n// memdbgon must be the last include file in a .cpp file!!!\n#include \"tier0/memdbgon.h\"\n\n#if defined( WIN32 ) || defined( _PS3 )\n// This strptime implementation is taken from the Goolge Site Map Generator project:\n\n// Copyright 2009 Google Inc.\n//\n// Licensed under the Apache License, Version 2.0 (the \"License\");\n// you may not use this file except in compliance with the License.\n// You may obtain a copy of the License at\n//\n//      http://www.apache.org/licenses/LICENSE-2.0\n//\n// Unless required by applicable law or agreed to in writing, software\n/",
+      "reviewed_summary": "Apache-2.0 for the identified Google portion; other code separate"
+    },
+    {
+      "path": "source-sdk-2013-master/src/mathlib/IceKey.cpp",
+      "tracked": true,
+      "sha256": "22870272504b2a7db72f4138401f68717c2b273d1b514a7e81e97d4581cf8e00",
+      "opening": "// Purpose: C++ implementation of the ICE encryption algorithm.\n//\t\t\tTaken from public domain code, as written by Matthew Kwan - July 1996\n//\t\t\thttp://www.darkside.com.au/ice/\n\n#if !defined(_STATIC_LINKED) || defined(_SHARED_LIB)\n\n#include \"mathlib/IceKey.H\"\n#include \"tier0/memdbgon.h\"\n#pragma warning(disable: 4244)\n\n\n\t/* Structure of a single round subkey */\nclass IceSubkey {\n    public:\n\tunsigned long\tval[3];\n};\n\n\n\t/* The S-boxes */\nstatic unsigned long\tice_sbox[4][1024];\nstatic int\t\tice_sboxes_initialised = 0;\n\n\n\t/* Modulo values for the S-boxes */\nstatic const int\tice_smod[4][4] = {\n\t\t\t\t{333, 313, 505, 369},\n\t\t\t\t{379, 375, 319, 391},\n\t\t\t\t{361, 445, 451, 397},\n\t\t\t\t{397, 425, 395, 505}};\n\n\t/* XOR values for the S-boxes */\nstatic const int\tice_sxor[4][4] = {\n\t\t\t\t{0x83, 0x85, 0x9b, 0xcd},\n\t\t\t\t{0xcc, 0xa7, 0xad, 0x41},\n\t\t\t\t{0x4b, 0x2e, 0xd4, 0x33},\n\t\t\t\t{0xea, 0xcb, 0x2e, 0x04}};\n\n\t/* Perm",
+      "reviewed_summary": "public-domain origin per source header"
+    },
+    {
+      "path": "source-sdk-2013-master/src/public/XZip.cpp",
+      "tracked": true,
+      "sha256": "47183143a4a8178cd65f5955f9589b7912c149c099690a00c9e6e425047716c1",
+      "opening": "//========= Copyright Valve Corporation, All rights reserved. ============//\n//\n// Purpose: \n//\n// $NoKeywords: $\n//\n//=============================================================================//\n// XZip.cpp  Version 1.1\n//\n// Authors:      Mark Adler et al. (see below)\n//\n// Modified by:  Lucian Wischik\n//               lu@wischik.com\n//\n// Version 1.0   - Turned C files into just a single CPP file\n//               - Made them compile cleanly as C++ files\n//               - Gave them simpler APIs\n//               - Added the ability to zip/unzip directly in memory without \n//                 any intermediate files\n// \n// Modified by:  Hans Dietrich\n//               hdietrich2@hotmail.com\n//\n// Version 1.1:  - Added Unicode support to CreateZip() and ZipAdd()\n//               - Changed file names to avoid conflicts with Lucian's files\n//\n///////////////////////////////////////////////",
+      "reviewed_summary": "Info-ZIP and modification notices"
+    },
+    {
+      "path": "source-sdk-2013-master/src/public/togl/rendermechanism.h",
+      "tracked": true,
+      "sha256": "4ec464c57e0c8ec22fac33d377bfe3ce02f819cbd0695eac0e13654f6217e94a",
+      "opening": "//========= Copyright Valve Corporation, All rights reserved. ============//\n//                       TOGL CODE LICENSE\n//\n//  Copyright 2011-2014 Valve Corporation\n//  All Rights Reserved.\n//\n//  Permission is hereby granted, free of charge, to any person obtaining a copy\n//  of this software and associated documentation files (the \"Software\"), to deal\n//  in the Software without restriction, including without limitation the rights\n//  to use, copy, modify, merge, publish, distribute, sublicense, and/or sell\n//  copies of the Software, and to permit persons to whom the Software is\n//  furnished to do so, subject to the following conditions:\n//\n//  The above copyright notice and this permission notice shall be included in\n//  all copies or substantial portions of the Software.\n//\n//  THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\n//  IMPLIED, INCLUDING BUT NOT",
+      "reviewed_summary": "MIT-like TOGL CODE LICENSE; per-file scope"
+    },
+    {
+      "path": "source-sdk-2013-master/src/public/zlib/zlib.h",
+      "tracked": true,
+      "sha256": "8d9049f1317cbb45e7da3a19752dd01e8c03561637b70afc0b2da9aabc5f12d5",
+      "opening": "/* zlib.h -- interface of the 'zlib' general purpose compression library\n  version 1.2.5, April 19th, 2010\n\n  Copyright (C) 1995-2010 Jean-loup Gailly and Mark Adler\n\n  This software is provided 'as-is', without any express or implied\n  warranty.  In no event will the authors be held liable for any damages\n  arising from the use of this software.\n\n  Permission is granted to anyone to use this software for any purpose,\n  including commercial applications, and to alter it and redistribute it\n  freely, subject to the following restrictions:\n\n  1. The origin of this software must not be misrepresented; you must not\n     claim that you wrote the original software. If you use this software\n     in a product, an acknowledgment in the product documentation would be\n     appreciated but is not required.\n  2. Altered source versions must be plainly marked as such, and must not be\n     misrepresent",
+      "reviewed_summary": "Zlib; 1.2.5 header"
+    },
+    {
+      "path": "source-sdk-2013-master/src/thirdparty/libspng/LICENSE",
+      "tracked": true,
+      "sha256": "1b7df383405df965cd47fcdaa0fe272a4dd974ff92860d342eccc52abce83d5a",
+      "opening": "BSD 2-Clause License\n\nCopyright (c) 2018-2022, Randy <randy408@protonmail.com>\nAll rights reserved.\n\nRedistribution and use in source and binary forms, with or without\nmodification, are permitted provided that the following conditions are met:\n\n* Redistributions of source code must retain the above copyright notice, this\n  list of conditions and the following disclaimer.\n\n* Redistributions in binary form must reproduce the above copyright notice,\n  this list of conditions and the following disclaimer in the documentation\n  and/or other materials provided with the distribution.\n\nTHIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS \"AS IS\"\nAND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE\nIMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE\nDISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE\nFOR ANY D"
+    },
+    {
+      "path": "source-sdk-2013-master/src/thirdparty/libspng/debian/copyright",
+      "tracked": true,
+      "sha256": "a7e116b23a48dd4876be9e3a565c442201deee880d33d5aee3923bc6a1534437",
+      "opening": "Format: http://www.debian.org/doc/packaging-manuals/copyright-format/1.0/\nUpstream-Name: libspng\nSource: https://gitlab.com/randy408/libspng\n\nFiles: *\nCopyright: 2018-2020 Randy <randy408@protonmail.com>\nLicense: BSD-2-Clause\nRedistribution and use in source and binary forms, with or without\nmodification, are permitted provided that the following conditions are met:\n.\n* Redistributions of source code must retain the above copyright notice, this\n  list of conditions and the following disclaimer.\n.\n* Redistributions in binary form must reproduce the above copyright notice,\n  this list of conditions and the following disclaimer in the documentation\n  and/or other materials provided with the distribution.\n.\nTHIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS \"AS IS\"\nAND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE\nIMPLIED WARRANTIES OF MERCHANTABILITY"
+    },
+    {
+      "path": "source-sdk-2013-master/src/thirdparty/libspng/tests/images/PngSuite.LICENSE",
+      "tracked": true,
+      "sha256": "71e1f5bf865131b5d9996e76a78372146283e5089e50f900ae927a6458b62101",
+      "opening": "PngSuite\n--------\n\nPermission to use, copy, modify and distribute these images for any\npurpose and without fee is hereby granted.\n\n\n(c) Willem van Schaik, 1996, 2011\n\n"
+    },
+    {
+      "path": "source-sdk-2013-master/src/thirdparty/protobuf-2.6.1/LICENSE",
+      "tracked": true,
+      "sha256": "31c7505c31a1ea8557a5362cd69946dc9f5ee80fac8fa1d1b1531c08530497b0",
+      "opening": "Copyright 2008, Google Inc.\nAll rights reserved.\n\nRedistribution and use in source and binary forms, with or without\nmodification, are permitted provided that the following conditions are\nmet:\n\n    * Redistributions of source code must retain the above copyright\nnotice, this list of conditions and the following disclaimer.\n    * Redistributions in binary form must reproduce the above\ncopyright notice, this list of conditions and the following disclaimer\nin the documentation and/or other materials provided with the\ndistribution.\n    * Neither the name of Google Inc. nor the names of its\ncontributors may be used to endorse or promote products derived from\nthis software without specific prior written permission.\n\nTHIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS\n\"AS IS\" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT\nLIMITED TO, THE IMPLIED WARRANTIES OF MERCHANT"
+    },
+    {
+      "path": "source-sdk-2013-master/src/thirdparty/protobuf-2.6.1/gtest/LICENSE",
+      "tracked": true,
+      "sha256": "9702de7e4117a8e2b20dafab11ffda58c198aede066406496bef670d40a22138",
+      "opening": "Copyright 2008, Google Inc.\nAll rights reserved.\n\nRedistribution and use in source and binary forms, with or without\nmodification, are permitted provided that the following conditions are\nmet:\n\n    * Redistributions of source code must retain the above copyright\nnotice, this list of conditions and the following disclaimer.\n    * Redistributions in binary form must reproduce the above\ncopyright notice, this list of conditions and the following disclaimer\nin the documentation and/or other materials provided with the\ndistribution.\n    * Neither the name of Google Inc. nor the names of its\ncontributors may be used to endorse or promote products derived from\nthis software without specific prior written permission.\n\nTHIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS\n\"AS IS\" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT\nLIMITED TO, THE IMPLIED WARRANTIES OF MERCHANT"
+    },
+    {
+      "path": "source-sdk-2013-master/src/tier1/checksum_sha1.cpp",
+      "tracked": true,
+      "sha256": "eee65bbb562041bfbe1c4e02af998ac31ac5aea62771a01867d0ffe0854f1e44",
+      "opening": "//========= Copyright Valve Corporation, All rights reserved. ============//\n//\n// Purpose: Implementation of SHA-1\n//\n//=============================================================================\n\n/*\n\t100% free public domain implementation of the SHA-1\n\talgorithm by Dominik Reichl <dominik.reichl@t-online.de>\n\n\n\t=== Test Vectors (from FIPS PUB 180-1) ===\n\n\tSHA1(\"abc\") =\n\t\tA9993E36 4706816A BA3E2571 7850C26C 9CD0D89D\n\n\tSHA1(\"abcdbcdecdefdefgefghfghighijhijkijkljklmklmnlmnomnopnopq\") =\n\t\t84983E44 1C3BD26E BAAE4AA1 F95129E5 E54670F1\n\n\tSHA1(A million repetitions of \"a\") =\n\t\t34AA973C D4C4DAA4 F61EEB2B DBAD2731 6534016F\n*/\n\n#if !defined(_MINIMUM_BUILD_)\n#include \"checksum_sha1.h\"\n#else\n//\n//\tThis path is build in the CEG/DRM projects where we require that no CRT references are made !\n//\n#include <intrin.h>\t\t\t\t// memcpy, memset etc... will be inlined.\n#include \"tier1/checksum_sha1.h\"\n#endif\n",
+      "reviewed_summary": "public-domain origin; Valve wrapper notice retained"
+    },
+    {
+      "path": "source-sdk-2013-master/src/tier1/lzmaDecoder.cpp",
+      "tracked": true,
+      "sha256": "b6069575a3033e530094c0837d046ae6d04b548f968cf64205a5a77cc530958a",
+      "opening": "//========= Copyright Valve Corporation, All rights reserved. ============//\n//\n//  LZMA Codec interface for engine.\n//\n//  LZMA SDK 9.38 beta\n//  2015-01-03 : Igor Pavlov : Public domain\n//  http://www.7-zip.org/\n//\n//========================================================================//\n\n#define _LZMADECODER_CPP\n\n#include \"tier0/platform.h\"\n#include \"tier0/basetypes.h\"\n#include \"tier0/dbg.h\"\n\n#include \"../utils/lzma/C/7zTypes.h\"\n#include \"../utils/lzma/C/LzmaEnc.h\"\n#include \"../utils/lzma/C/LzmaDec.h\"\n\n// Ugly define to let us forward declare the anonymous-struct-typedef that is CLzmaDec in the header.\n#define CLzmaDec_t CLzmaDec\n#include \"tier1/lzmaDecoder.h\"\n#include \"tier1/convar.h\"\n\n// memdbgon must be the last include file in a .cpp file!!!\n#include \"tier0/memdbgon.h\"\n\n#ifdef OSX\n// OS X is having fragmentation issues, and I suspect this 16meg buffer being recreated many times",
+      "reviewed_summary": "public-domain origin; Valve wrapper notice retained"
+    },
+    {
+      "path": "source-sdk-2013-master/src/tier1/qsort_s.cpp",
+      "tracked": true,
+      "sha256": "e41cff5b2543adc722638933eb790091f609864628a4bf1690fde94389a9075b",
+      "opening": "//========= Copyright Valve Corporation, All rights reserved. ============//\n/******************************************************************/\n/* qsort.c  --  Non-Recursive ANSI Quicksort function             */\n/*                                                                */\n/* Public domain by Raymond Gardner, Englewood CO  February 1991  */\n/*                                                                */\n/* Usage:                                                         */\n/*     qsort(base, nbr_elements, width_bytes, compare_function);  */\n/*        void *base;                                             */\n/*        size_t nbr_elements, width_bytes;                       */\n/*        int (*compare_function)(const void *, const void *);    */\n/*                                                                */\n/* Sorts an array starting at base, of length nbr_elements, each",
+      "reviewed_summary": "public-domain origin per source header"
+    },
+    {
+      "path": "source-sdk-2013-master/src/tier1/snappy.cpp",
+      "tracked": true,
+      "sha256": "049820ed9d85ff677e4bdf87411b560c4837e52c567b227f5eff0603d13123fe",
+      "opening": "// Copyright 2005 Google Inc. All Rights Reserved.\n//\n// Redistribution and use in source and binary forms, with or without\n// modification, are permitted provided that the following conditions are\n// met:\n//\n//     * Redistributions of source code must retain the above copyright\n// notice, this list of conditions and the following disclaimer.\n//     * Redistributions in binary form must reproduce the above\n// copyright notice, this list of conditions and the following disclaimer\n// in the documentation and/or other materials provided with the\n// distribution.\n//     * Neither the name of Google Inc. nor the names of its\n// contributors may be used to endorse or promote products derived from\n// this software without specific prior written permission.\n//\n// THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS\n// \"AS IS\" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT ",
+      "reviewed_summary": "BSD-3-Clause"
+    },
+    {
+      "path": "source-sdk-2013-master/src/utils/nvtristriplib/readme.txt",
+      "tracked": true,
+      "sha256": "a6a874819badebb6f3f70174afbf48935f7c0e454e15295adae298d2e0542b4f",
+      "opening": "README for NvTriStrip, library version\n~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\n\nTo use: \n-#include \"NvTriStrip.h\"\n-put nvtristrip.lib in your library path (the pragma in nvtristrip.h will automatically look for the library).\n\nCheck out NvTriStrip.h for the interface.\n\nSee the StripTest source code (in function LoadXFileStripped) for an example of using the library.\n\nFeatures:\n-generates strips from arbitrary geometry.\n-flexibly optimizes for post TnL vertex caches (16 on GeForce1/2, 24 on GeForce3).\n-can stitch together strips using degenerate triangles, or not.\n-can output lists instead of strips.\n-can optionally throw excessively small strips into a list instead.\n-can remap indices to improve spatial locality in your vertex buffers.\n\nOn cache sizes:\nNote that it's better to UNDERESTIMATE the cache size instead of OVERESTIMATING.\nSo, if you're targetting GeForce1, 2, and 3, be conservat",
+      "reviewed_summary": "no complete grant located in this local component; not assumed unrestricted"
+    },
+    {
+      "path": "source-sdk-2013-master/src/utils/vmpi/ZLib/zlib.h",
+      "tracked": true,
+      "sha256": "56ff7663df8470fddf2e64a4a57da1d4e17d041f0b895a53ae5fab0d492d7e0b",
+      "opening": "/* zlib.h -- interface of the 'zlib' general purpose compression library\n  version 1.1.3, July 9th, 1998\n\n  Copyright (C) 1995-1998 Jean-loup Gailly and Mark Adler\n\n  This software is provided 'as-is', without any express or implied\n  warranty.  In no event will the authors be held liable for any damages\n  arising from the use of this software.\n\n  Permission is granted to anyone to use this software for any purpose,\n  including commercial applications, and to alter it and redistribute it\n  freely, subject to the following restrictions:\n\n  1. The origin of this software must not be misrepresented; you must not\n     claim that you wrote the original software. If you use this software\n     in a product, an acknowledgment in the product documentation would be\n     appreciated but is not required.\n  2. Altered source versions must be plainly marked as such, and must not be\n     misrepresented",
+      "reviewed_summary": "Zlib; separate older copy"
+    },
+    {
+      "path": "source-sdk-2013-master/src/vphysics_jolt/LICENSE",
+      "tracked": true,
+      "sha256": "ecc705e8b679676d964fbb647bc374df8d945b00476f3910703bb05ed2f9f6be",
+      "opening": "Copyright 2022 Joshua Ashton and Josh Dowell (Slartibarty)\n\nPermission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, "
+    },
+    {
+      "path": "source-sdk-2013-master/src/vphysics_jolt/joltphysics/src/Assets/LICENSE",
+      "tracked": true,
+      "sha256": "e4bb57ee302ffeb9c33e4dbdd947b77eaa94b7cadb62f1d185203a50414e51a2",
+      "opening": "The following assets were taken from Horizon Zero Dawn:\r\n\r\nterrain1.bof and terrain2.bof contain the 'Mothers Heart' scene\r\nconvex_hulls.bin contains point clouds used as the source for convex hulls\r\nheightfield1.bin contains a single 'tile' of terrain data\r\nHuman.tof and Human/*.tof contain the Aloy ragdoll setup and a couple of sample animations mapped onto the ragdoll\r\n\r\nPermission was granted by Guerrilla Games to release this under the same MIT license as the rest of the project."
+    },
+    {
+      "path": "source-sdk-2013-master/src/vphysics_jolt/joltphysics/src/Assets/Racetracks/LICENSE.txt",
+      "tracked": true,
+      "sha256": "7d3a95e5e06978064ed3f8e2b7c8f845e7fd8a405294727cc708f94cb83b8059",
+      "opening": "                   GNU LESSER GENERAL PUBLIC LICENSE\r\n                       Version 3, 29 June 2007\r\n\r\n Copyright (C) 2007 Free Software Foundation, Inc. <https://fsf.org/>\r\n Everyone is permitted to copy and distribute verbatim copies\r\n of this license document, but changing it is not allowed.\r\n\r\n\r\n  This version of the GNU Lesser General Public License incorporates\r\nthe terms and conditions of version 3 of the GNU General Public\r\nLicense, supplemented by the additional permissions listed below.\r\n\r\n  0. Additional Definitions.\r\n\r\n  As used herein, \"this License\" refers to version 3 of the GNU Lesser\r\nGeneral Public License, and the \"GNU GPL\" refers to version 3 of the GNU\r\nGeneral Public License.\r\n\r\n  \"The Library\" refers to a covered work governed by this License,\r\nother than an Application or a Combined Work as defined below.\r\n\r\n  An \"Application\" is any work that makes use of an int"
+    },
+    {
+      "path": "source-sdk-2013-master/src/vphysics_jolt/joltphysics/src/LICENSE",
+      "tracked": true,
+      "sha256": "8d1c7e0303333dfdafcc6583c620eb163e9c6c53c7cebcb53db78eaa9807e76c",
+      "opening": "Copyright 2021 Jorrit Rouwe\r\n\r\nPermission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:\r\n\r\nThe above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.\r\n\r\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILIT"
+    },
+    {
+      "path": "source-sdk-2013-master/thirdpartylegalnotices.txt",
+      "tracked": true,
+      "sha256": "21319cf7b185d8676801680bc394655a028bc84e257ed844023c8bbed66d3a9e",
+      "opening": "The Source engine and Valve games use Third Party code for certain functions.  The \nrequired legal notices for using such code are reproduced below in accordance with \nValve�s obligations to provide such notices:\n\n************************************************************************************\nXzip/Xunzip:\n************************************************************************************\n\n\t// This is version 2002-Feb-16 of the Info-ZIP copyright and license. The \n\t// definitive version of this document should be available at \n\t// ftp://ftp.info-zip.org/pub/infozip/license.html indefinitely.\n\t// \n\t// Copyright (c) 1990-2002 Info-ZIP.  All rights reserved.\n\t//\n\t// For the purposes of this copyright and license, \"Info-ZIP\" is defined as\n\t// the following set of individuals:\n\t//\n\t//   Mark Adler, John Bush, Karl Davis, Harald Denker, Jean-Michel Dubois,\n\t//   Jean-loup Gailly, Hunter G"
+    }
+  ],
+  "tracked_native_binaries": [],
+  "tracked_fonts": [
+    {
+      "path": "Blue Engine Core/bgfx/bgfx-master/examples/runtime/font/NotoEmoji-Regular.ttf",
+      "names": {
+        "0": [
+          "Copyright 2013 Google Inc. All Rights Reserved."
+        ],
+        "1": [
+          "Noto Emoji"
+        ],
+        "8": [
+          "Monotype Imaging Inc."
+        ],
+        "13": [
+          "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software."
+        ],
+        "14": [
+          "http://scripts.sil.org/OFL"
+        ]
+      }
+    },
+    {
+      "path": "Blue Engine Core/bgfx/bgfx-master/examples/runtime/font/bleeding_cowboys.ttf",
+      "names": {
+        "0": [
+          "Typeface © (your company). 2007. All Rights Reserved",
+          "Bleeding Cowboys © Last Soundtrack (Gyom.Typo) 2007. All Rights Reserved"
+        ],
+        "1": [
+          "Bleeding Cowboys"
+        ]
+      }
+    },
+    {
+      "path": "Blue Engine Core/bgfx/bgfx-master/examples/runtime/font/chp-fire.ttf",
+      "names": {
+        "0": [
+          "Richard D. Collins, 1998",
+          "Generated by Fontographer 4.1"
+        ],
+        "1": [
+          "Cheap Fire"
+        ]
+      }
+    },
+    {
+      "path": "Blue Engine Core/bgfx/bgfx-master/examples/runtime/font/droidsans.ttf",
+      "names": {
+        "0": [
+          "Digitized data copyright © 2007, Google Corporation."
+        ],
+        "1": [
+          "Droid Sans"
+        ],
+        "8": [
+          "Ascender Corporation"
+        ],
+        "13": [
+          "Licensed under the Apache License, Version 2.0"
+        ],
+        "14": [
+          "http://www.apache.org/licenses/LICENSE-2.0"
+        ]
+      }
+    },
+    {
+      "path": "Blue Engine Core/bgfx/bgfx-master/examples/runtime/font/droidsansmono.ttf",
+      "names": {
+        "0": [
+          "Digitized data copyright © 2007, Google Corporation."
+        ],
+        "1": [
+          "Droid Sans Mono"
+        ],
+        "8": [
+          "Ascender Corporation"
+        ],
+        "13": [
+          "Licensed under the Apache License, Version 2.0"
+        ],
+        "14": [
+          "http://www.apache.org/licenses/LICENSE-2.0"
+        ]
+      }
+    },
+    {
+      "path": "Blue Engine Core/bgfx/bgfx-master/examples/runtime/font/entypo.ttf",
+      "names": {
+        "0": [
+          "Creative Commons CC BY-SA 2012"
+        ],
+        "1": [
+          "Entypo"
+        ],
+        "8": [
+          "Daniel Bruce"
+        ]
+      }
+    },
+    {
+      "path": "Blue Engine Core/bgfx/bgfx-master/examples/runtime/font/five_minutes.otf",
+      "names": {
+        "0": [
+          "Copyright (c) 2011 by Oleg Zhuravlev. All rights reserved."
+        ],
+        "1": [
+          "Five Minutes"
+        ],
+        "8": [
+          "Oleg Zhuravlev"
+        ],
+        "13": [
+          "Free for all"
+        ],
+        "14": [
+          "www.goldcrap.ru"
+        ]
+      }
+    },
+    {
+      "path": "Blue Engine Core/bgfx/bgfx-master/examples/runtime/font/fontawesome-webfont.ttf",
+      "names": {
+        "0": [
+          "Copyright Dave Gandy 2016. All rights reserved."
+        ],
+        "1": [
+          "FontAwesome"
+        ],
+        "8": [
+          "Fort Awesome"
+        ],
+        "14": [
+          "http://fontawesome.io/license/"
+        ]
+      }
+    },
+    {
+      "path": "Blue Engine Core/bgfx/bgfx-master/examples/runtime/font/kenney-icon-font.ttf",
+      "names": {
+        "0": [
+          "Kenney.nl and SamBrishes"
+        ],
+        "1": [
+          "Kenney-Icon-Font"
+        ],
+        "13": [
+          "CC0 License"
+        ],
+        "14": [
+          "https://creativecommons.org/publicdomain/zero/1.0/"
+        ]
+      }
+    },
+    {
+      "path": "Blue Engine Core/bgfx/bgfx-master/examples/runtime/font/mias_scribblings.ttf",
+      "names": {
+        "0": [
+          "Typeface © (your company). 2007. All Rights Reserved"
+        ],
+        "1": [
+          "Mia's Scribblings ~"
+        ]
+      }
+    },
+    {
+      "path": "Blue Engine Core/bgfx/bgfx-master/examples/runtime/font/roboto-bold.ttf",
+      "names": {
+        "0": [
+          "Font data copyright Google 2012"
+        ],
+        "1": [
+          "Roboto"
+        ],
+        "13": [
+          "Licensed under the Apache License, Version 2.0"
+        ],
+        "14": [
+          "http://www.apache.org/licenses/LICENSE-2.0"
+        ]
+      }
+    },
+    {
+      "path": "Blue Engine Core/bgfx/bgfx-master/examples/runtime/font/roboto-regular.ttf",
+      "names": {
+        "0": [
+          "Font data copyright Google 2012"
+        ],
+        "1": [
+          "Roboto"
+        ],
+        "13": [
+          "Licensed under the Apache License, Version 2.0"
+        ],
+        "14": [
+          "http://www.apache.org/licenses/LICENSE-2.0"
+        ]
+      }
+    },
+    {
+      "path": "Blue Engine Core/bgfx/bgfx-master/examples/runtime/font/robotomono-regular.ttf",
+      "names": {
+        "0": [
+          "Copyright 2015 Google Inc. All Rights Reserved."
+        ],
+        "1": [
+          "Roboto Mono"
+        ],
+        "13": [
+          "Licensed under the Apache License, Version 2.0"
+        ],
+        "14": [
+          "http://www.apache.org/licenses/LICENSE-2.0"
+        ]
+      }
+    },
+    {
+      "path": "Blue Engine Core/bgfx/bgfx-master/examples/runtime/font/ruritania.ttf",
+      "names": {
+        "0": [
+          "Ruritania - Copyright PJL '97"
+        ],
+        "1": [
+          "Ruritania"
+        ]
+      }
+    },
+    {
+      "path": "Blue Engine Core/bgfx/bgfx-master/examples/runtime/font/signika-regular.ttf",
+      "names": {
+        "0": [
+          "Copyright (c) 2011 by Anna Giedrys (http://ancymonic.com), with Reserved Font Names \"Signika\"."
+        ],
+        "1": [
+          "Signika"
+        ],
+        "8": [
+          "Anna Giedrys"
+        ],
+        "13": [
+          "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: http://scripts.sil.org/OFL"
+        ],
+        "14": [
+          "http://scripts.sil.org/OFL"
+        ]
+      }
+    },
+    {
+      "path": "Blue Engine Core/bgfx/bgfx-master/examples/runtime/font/special_elite.ttf",
+      "names": {
+        "0": [
+          "Copyright (c) 2010 by Brian J. Bonislawsky DBA Astigmatic (AOETI). All rights reserved. Available under the Apache 2.0 licence.\rhttp://www.apache.org/licenses/LICENSE-2.0.html"
+        ],
+        "1": [
+          "Special Elite"
+        ],
+        "8": [
+          "Astigmatic (AOETI)"
+        ],
+        "13": [
+          "Licensed under the Apache License, Version 2.0"
+        ],
+        "14": [
+          "http://www.apache.org/licenses/LICENSE-2.0"
+        ]
+      }
+    },
+    {
+      "path": "Blue Engine Core/bgfx/bgfx-master/examples/runtime/font/visitor1.ttf",
+      "names": {
+        "0": [
+          "∆NIGMA FONTS   [e-mail]  kentpw@norwich.net",
+          "ÆNIGMA FONTS   [e-mail]  kentpw@norwich.net"
+        ],
+        "1": [
+          "Visitor TT1 BRK"
+        ]
+      }
+    },
+    {
+      "path": "source-sdk-2013-master/game/hl2/resource/boxrocket.ttf",
+      "names": {
+        "0": [
+          "Copyright (c) 2004 Valve Corporation, All Rights Reserved"
+        ],
+        "1": [
+          "BoxRocket"
+        ]
+      }
+    },
+    {
+      "path": "source-sdk-2013-master/game/hl2/resource/halflife2.ttf",
+      "names": {
+        "0": [
+          "Copyright (c) 2004 Valve Corporation, All Rights Reserved"
+        ],
+        "1": [
+          "HalfLife2"
+        ]
+      }
+    },
+    {
+      "path": "source-sdk-2013-master/game/hl2/resource/hl2crosshairs.ttf",
+      "names": {
+        "1": [
+          "HL2cross"
+        ]
+      }
+    },
+    {
+      "path": "source-sdk-2013-master/game/hl2/resource/hl2ep2.ttf",
+      "names": {
+        "1": [
+          "HL2EP2"
+        ]
+      }
+    },
+    {
+      "path": "source-sdk-2013-master/game/hl2/resource/marlett.ttf",
+      "names": {
+        "0": [
+          "Copyright (C) TransGaming Technologies. All rights reserved."
+        ],
+        "1": [
+          "Marlett"
+        ],
+        "13": [
+          "This library is free software; you can redistribute it and/or modify it under the terms of the GNU Lesser General Public License as published by the Free Software Foundation; either version 2.1 of the License, or (at your option) any later version.\n\nThis library is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU Lesser General Public License for more details.\n\nYou should have received a copy of the GNU Lesser General Public License along with this library; if not, write to the Free Software Foundation, Inc., 51 Franklin St, Fifth Floor, Boston, MA 02110-1301, USA\n"
+        ],
+        "14": [
+          "http://www.gnu.org/licenses/lgpl.html"
+        ]
+      }
+    },
+    {
+      "path": "source-sdk-2013-master/game/platform/resource/linux_fonts/dejavusans-bold.ttf",
+      "names": {
+        "0": [
+          "Copyright (c) 2003 by Bitstream, Inc. All Rights Reserved.\nCopyright (c) 2006 by Tavmjong Bah. All Rights Reserved.\nDejaVu changes are in public domain\n"
+        ],
+        "1": [
+          "DejaVu Sans"
+        ],
+        "8": [
+          "DejaVu fonts team"
+        ],
+        "13": [
+          "Fonts are (c) Bitstream (see below). DejaVu changes are in public domain. Glyphs imported from Arev fonts are (c) Tavmjung Bah (see below)\n\nBitstream Vera Fonts Copyright\n------------------------------\n\nCopyright (c) 2003 by Bitstream, Inc. All Rights Reserved. Bitstream Vera is\na trademark of Bitstream, Inc.\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof the fonts accompanying this license (\"Fonts\") and associated\ndocumentation files (the \"Font Software\"), to reproduce and distribute the\nFont Software, including without limitation the rights to use, copy, merge,\npublish, distribute, and/or sell copies of the Font Software, and to permit\npersons to whom the Font Software is furnished to do so, subject to the\nfollowing conditions:\n\nThe above copyright and trademark notices and this permission notice shall\nbe included in all copies of one or more of the Font Software typefaces.\n\nThe Font Software may be modified, altered, or added to, and in particular\nthe designs of glyphs or characters in the Fonts may be modified and\nadditional glyphs or characters may be added to the Fonts, only if the fonts\nare renamed to names not containing either the words \"Bitstream\" or the word\n\"Vera\".\n\nThis License becomes null and void to the extent applicable to Fonts or Font\nSoftware that has been modified and is distributed under the \"Bitstream\nVera\" names.\n\nThe Font Software may be sold as part of a larger software package but no\ncopy of one or more of the Font Software typefaces may be sold by itself.\n\nTHE FONT SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS\nOR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT OF COPYRIGHT, PATENT,\nTRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL BITSTREAM OR THE GNOME\nFOUNDATION BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, INCLUDING\nANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL DAMAGES,\nWHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF\nTHE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM OTHER DEALINGS IN THE\nFONT SOFTWARE.\n\nExcept as contained in this notice, the names of Gnome, the Gnome\nFoundation, and Bitstream Inc., shall not be used in advertising or\notherwise to promote the sale, use or other dealings in this Font Software\nwithout prior written authorization from the Gnome Foundation or Bitstream\nInc., respectively. For further information, contact: fonts at gnome dot\norg. \n\nArev Fonts Copyright\n------------------------------\n\nCopyright (c) 2006 by Tavmjong Bah. All Rights Reserved.\n\nPermission is hereby granted, free of charge, to any person obtaining\na copy of the fonts accompanying this license (\"Fonts\") and\nassociated documentation files (the \"Font Software\"), to reproduce\nand distribute the modifications to the Bitstream Vera Font Software,\nincluding without limitation the rights to use, copy, merge, publish,\ndistribute, and/or sell copies of the Font Software, and to permit\npersons to whom the Font Software is furnished to do so, subject to\nthe following conditions:\n\nThe above copyright and trademark notices and this permission notice\nshall be included in all copies of one or more of the Font Software\ntypefaces.\n\nThe Font Software may be modified, altered, or added to, and in\nparticular the designs of glyphs or characters in the Fonts may be\nmodified and additional glyphs or characters may be added to the\nFonts, only if the fonts are renamed to names not containing either\nthe words \"Tavmjong Bah\" or the word \"Arev\".\n\nThis License becomes null and void to the extent applicable to Fonts\nor Font Software that has been modified and is distributed under the \n\"Tavmjong Bah Arev\" names.\n\nThe Font Software may be sold as part of a larger software package but\nno copy of one or more of the Font Software typefaces may be sold by\nitself.\n\nTHE FONT SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND,\nEXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF\nMERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT\nOF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL\nTAVMJONG BAH BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,\nINCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL\nDAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING\nFROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM\nOTHER DEALINGS IN THE FONT SOFTWARE.\n\nExcept as contained in this notice, the name of Tavmjong Bah shall not\nbe used in advertising or otherwise to promote the sale, use or other\ndealings in this Font Software without prior written authorization\nfrom Tavmjong Bah. For further information, contact: tavmjong @ free\n. fr."
+        ],
+        "14": [
+          "http://dejavu.sourceforge.net/wiki/index.php/License"
+        ]
+      }
+    },
+    {
+      "path": "source-sdk-2013-master/game/platform/resource/linux_fonts/dejavusans-boldoblique.ttf",
+      "names": {
+        "0": [
+          "Copyright (c) 2003 by Bitstream, Inc. All Rights Reserved.\nCopyright (c) 2006 by Tavmjong Bah. All Rights Reserved.\nDejaVu changes are in public domain\n"
+        ],
+        "1": [
+          "DejaVu Sans"
+        ],
+        "8": [
+          "DejaVu fonts team"
+        ],
+        "13": [
+          "Fonts are (c) Bitstream (see below). DejaVu changes are in public domain. Glyphs imported from Arev fonts are (c) Tavmjung Bah (see below)\n\nBitstream Vera Fonts Copyright\n------------------------------\n\nCopyright (c) 2003 by Bitstream, Inc. All Rights Reserved. Bitstream Vera is\na trademark of Bitstream, Inc.\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof the fonts accompanying this license (\"Fonts\") and associated\ndocumentation files (the \"Font Software\"), to reproduce and distribute the\nFont Software, including without limitation the rights to use, copy, merge,\npublish, distribute, and/or sell copies of the Font Software, and to permit\npersons to whom the Font Software is furnished to do so, subject to the\nfollowing conditions:\n\nThe above copyright and trademark notices and this permission notice shall\nbe included in all copies of one or more of the Font Software typefaces.\n\nThe Font Software may be modified, altered, or added to, and in particular\nthe designs of glyphs or characters in the Fonts may be modified and\nadditional glyphs or characters may be added to the Fonts, only if the fonts\nare renamed to names not containing either the words \"Bitstream\" or the word\n\"Vera\".\n\nThis License becomes null and void to the extent applicable to Fonts or Font\nSoftware that has been modified and is distributed under the \"Bitstream\nVera\" names.\n\nThe Font Software may be sold as part of a larger software package but no\ncopy of one or more of the Font Software typefaces may be sold by itself.\n\nTHE FONT SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS\nOR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT OF COPYRIGHT, PATENT,\nTRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL BITSTREAM OR THE GNOME\nFOUNDATION BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, INCLUDING\nANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL DAMAGES,\nWHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF\nTHE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM OTHER DEALINGS IN THE\nFONT SOFTWARE.\n\nExcept as contained in this notice, the names of Gnome, the Gnome\nFoundation, and Bitstream Inc., shall not be used in advertising or\notherwise to promote the sale, use or other dealings in this Font Software\nwithout prior written authorization from the Gnome Foundation or Bitstream\nInc., respectively. For further information, contact: fonts at gnome dot\norg. \n\nArev Fonts Copyright\n------------------------------\n\nCopyright (c) 2006 by Tavmjong Bah. All Rights Reserved.\n\nPermission is hereby granted, free of charge, to any person obtaining\na copy of the fonts accompanying this license (\"Fonts\") and\nassociated documentation files (the \"Font Software\"), to reproduce\nand distribute the modifications to the Bitstream Vera Font Software,\nincluding without limitation the rights to use, copy, merge, publish,\ndistribute, and/or sell copies of the Font Software, and to permit\npersons to whom the Font Software is furnished to do so, subject to\nthe following conditions:\n\nThe above copyright and trademark notices and this permission notice\nshall be included in all copies of one or more of the Font Software\ntypefaces.\n\nThe Font Software may be modified, altered, or added to, and in\nparticular the designs of glyphs or characters in the Fonts may be\nmodified and additional glyphs or characters may be added to the\nFonts, only if the fonts are renamed to names not containing either\nthe words \"Tavmjong Bah\" or the word \"Arev\".\n\nThis License becomes null and void to the extent applicable to Fonts\nor Font Software that has been modified and is distributed under the \n\"Tavmjong Bah Arev\" names.\n\nThe Font Software may be sold as part of a larger software package but\nno copy of one or more of the Font Software typefaces may be sold by\nitself.\n\nTHE FONT SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND,\nEXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF\nMERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT\nOF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL\nTAVMJONG BAH BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,\nINCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL\nDAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING\nFROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM\nOTHER DEALINGS IN THE FONT SOFTWARE.\n\nExcept as contained in this notice, the name of Tavmjong Bah shall not\nbe used in advertising or otherwise to promote the sale, use or other\ndealings in this Font Software without prior written authorization\nfrom Tavmjong Bah. For further information, contact: tavmjong @ free\n. fr."
+        ],
+        "14": [
+          "http://dejavu.sourceforge.net/wiki/index.php/License"
+        ]
+      }
+    },
+    {
+      "path": "source-sdk-2013-master/game/platform/resource/linux_fonts/dejavusans-oblique.ttf",
+      "names": {
+        "0": [
+          "Copyright (c) 2003 by Bitstream, Inc. All Rights Reserved.\nCopyright (c) 2006 by Tavmjong Bah. All Rights Reserved.\nDejaVu changes are in public domain\n"
+        ],
+        "1": [
+          "DejaVu Sans"
+        ],
+        "8": [
+          "DejaVu fonts team"
+        ],
+        "13": [
+          "Fonts are (c) Bitstream (see below). DejaVu changes are in public domain. Glyphs imported from Arev fonts are (c) Tavmjung Bah (see below)\n\nBitstream Vera Fonts Copyright\n------------------------------\n\nCopyright (c) 2003 by Bitstream, Inc. All Rights Reserved. Bitstream Vera is\na trademark of Bitstream, Inc.\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof the fonts accompanying this license (\"Fonts\") and associated\ndocumentation files (the \"Font Software\"), to reproduce and distribute the\nFont Software, including without limitation the rights to use, copy, merge,\npublish, distribute, and/or sell copies of the Font Software, and to permit\npersons to whom the Font Software is furnished to do so, subject to the\nfollowing conditions:\n\nThe above copyright and trademark notices and this permission notice shall\nbe included in all copies of one or more of the Font Software typefaces.\n\nThe Font Software may be modified, altered, or added to, and in particular\nthe designs of glyphs or characters in the Fonts may be modified and\nadditional glyphs or characters may be added to the Fonts, only if the fonts\nare renamed to names not containing either the words \"Bitstream\" or the word\n\"Vera\".\n\nThis License becomes null and void to the extent applicable to Fonts or Font\nSoftware that has been modified and is distributed under the \"Bitstream\nVera\" names.\n\nThe Font Software may be sold as part of a larger software package but no\ncopy of one or more of the Font Software typefaces may be sold by itself.\n\nTHE FONT SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS\nOR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT OF COPYRIGHT, PATENT,\nTRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL BITSTREAM OR THE GNOME\nFOUNDATION BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, INCLUDING\nANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL DAMAGES,\nWHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF\nTHE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM OTHER DEALINGS IN THE\nFONT SOFTWARE.\n\nExcept as contained in this notice, the names of Gnome, the Gnome\nFoundation, and Bitstream Inc., shall not be used in advertising or\notherwise to promote the sale, use or other dealings in this Font Software\nwithout prior written authorization from the Gnome Foundation or Bitstream\nInc., respectively. For further information, contact: fonts at gnome dot\norg. \n\nArev Fonts Copyright\n------------------------------\n\nCopyright (c) 2006 by Tavmjong Bah. All Rights Reserved.\n\nPermission is hereby granted, free of charge, to any person obtaining\na copy of the fonts accompanying this license (\"Fonts\") and\nassociated documentation files (the \"Font Software\"), to reproduce\nand distribute the modifications to the Bitstream Vera Font Software,\nincluding without limitation the rights to use, copy, merge, publish,\ndistribute, and/or sell copies of the Font Software, and to permit\npersons to whom the Font Software is furnished to do so, subject to\nthe following conditions:\n\nThe above copyright and trademark notices and this permission notice\nshall be included in all copies of one or more of the Font Software\ntypefaces.\n\nThe Font Software may be modified, altered, or added to, and in\nparticular the designs of glyphs or characters in the Fonts may be\nmodified and additional glyphs or characters may be added to the\nFonts, only if the fonts are renamed to names not containing either\nthe words \"Tavmjong Bah\" or the word \"Arev\".\n\nThis License becomes null and void to the extent applicable to Fonts\nor Font Software that has been modified and is distributed under the \n\"Tavmjong Bah Arev\" names.\n\nThe Font Software may be sold as part of a larger software package but\nno copy of one or more of the Font Software typefaces may be sold by\nitself.\n\nTHE FONT SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND,\nEXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF\nMERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT\nOF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL\nTAVMJONG BAH BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,\nINCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL\nDAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING\nFROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM\nOTHER DEALINGS IN THE FONT SOFTWARE.\n\nExcept as contained in this notice, the name of Tavmjong Bah shall not\nbe used in advertising or otherwise to promote the sale, use or other\ndealings in this Font Software without prior written authorization\nfrom Tavmjong Bah. For further information, contact: tavmjong @ free\n. fr."
+        ],
+        "14": [
+          "http://dejavu.sourceforge.net/wiki/index.php/License"
+        ]
+      }
+    },
+    {
+      "path": "source-sdk-2013-master/game/platform/resource/linux_fonts/dejavusans.ttf",
+      "names": {
+        "0": [
+          "Copyright (c) 2003 by Bitstream, Inc. All Rights Reserved.\nCopyright (c) 2006 by Tavmjong Bah. All Rights Reserved.\nDejaVu changes are in public domain\n"
+        ],
+        "1": [
+          "DejaVu Sans"
+        ],
+        "8": [
+          "DejaVu fonts team"
+        ],
+        "13": [
+          "Fonts are (c) Bitstream (see below). DejaVu changes are in public domain. Glyphs imported from Arev fonts are (c) Tavmjung Bah (see below)\n\nBitstream Vera Fonts Copyright\n------------------------------\n\nCopyright (c) 2003 by Bitstream, Inc. All Rights Reserved. Bitstream Vera is\na trademark of Bitstream, Inc.\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof the fonts accompanying this license (\"Fonts\") and associated\ndocumentation files (the \"Font Software\"), to reproduce and distribute the\nFont Software, including without limitation the rights to use, copy, merge,\npublish, distribute, and/or sell copies of the Font Software, and to permit\npersons to whom the Font Software is furnished to do so, subject to the\nfollowing conditions:\n\nThe above copyright and trademark notices and this permission notice shall\nbe included in all copies of one or more of the Font Software typefaces.\n\nThe Font Software may be modified, altered, or added to, and in particular\nthe designs of glyphs or characters in the Fonts may be modified and\nadditional glyphs or characters may be added to the Fonts, only if the fonts\nare renamed to names not containing either the words \"Bitstream\" or the word\n\"Vera\".\n\nThis License becomes null and void to the extent applicable to Fonts or Font\nSoftware that has been modified and is distributed under the \"Bitstream\nVera\" names.\n\nThe Font Software may be sold as part of a larger software package but no\ncopy of one or more of the Font Software typefaces may be sold by itself.\n\nTHE FONT SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS\nOR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT OF COPYRIGHT, PATENT,\nTRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL BITSTREAM OR THE GNOME\nFOUNDATION BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, INCLUDING\nANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL DAMAGES,\nWHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF\nTHE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM OTHER DEALINGS IN THE\nFONT SOFTWARE.\n\nExcept as contained in this notice, the names of Gnome, the Gnome\nFoundation, and Bitstream Inc., shall not be used in advertising or\notherwise to promote the sale, use or other dealings in this Font Software\nwithout prior written authorization from the Gnome Foundation or Bitstream\nInc., respectively. For further information, contact: fonts at gnome dot\norg. \n\nArev Fonts Copyright\n------------------------------\n\nCopyright (c) 2006 by Tavmjong Bah. All Rights Reserved.\n\nPermission is hereby granted, free of charge, to any person obtaining\na copy of the fonts accompanying this license (\"Fonts\") and\nassociated documentation files (the \"Font Software\"), to reproduce\nand distribute the modifications to the Bitstream Vera Font Software,\nincluding without limitation the rights to use, copy, merge, publish,\ndistribute, and/or sell copies of the Font Software, and to permit\npersons to whom the Font Software is furnished to do so, subject to\nthe following conditions:\n\nThe above copyright and trademark notices and this permission notice\nshall be included in all copies of one or more of the Font Software\ntypefaces.\n\nThe Font Software may be modified, altered, or added to, and in\nparticular the designs of glyphs or characters in the Fonts may be\nmodified and additional glyphs or characters may be added to the\nFonts, only if the fonts are renamed to names not containing either\nthe words \"Tavmjong Bah\" or the word \"Arev\".\n\nThis License becomes null and void to the extent applicable to Fonts\nor Font Software that has been modified and is distributed under the \n\"Tavmjong Bah Arev\" names.\n\nThe Font Software may be sold as part of a larger software package but\nno copy of one or more of the Font Software typefaces may be sold by\nitself.\n\nTHE FONT SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND,\nEXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF\nMERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT\nOF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL\nTAVMJONG BAH BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,\nINCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL\nDAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING\nFROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM\nOTHER DEALINGS IN THE FONT SOFTWARE.\n\nExcept as contained in this notice, the name of Tavmjong Bah shall not\nbe used in advertising or otherwise to promote the sale, use or other\ndealings in this Font Software without prior written authorization\nfrom Tavmjong Bah. For further information, contact: tavmjong @ free\n. fr."
+        ],
+        "14": [
+          "http://dejavu.sourceforge.net/wiki/index.php/License"
+        ]
+      }
+    },
+    {
+      "path": "source-sdk-2013-master/game/platform/resource/linux_fonts/firasans-regular.ttf",
+      "names": {
+        "0": [
+          "Digitized data copyright 2012-2016, The Mozilla Foundation and Telefonica S.A."
+        ],
+        "1": [
+          "Fira Sans"
+        ],
+        "8": [
+          "Carrois Corporate GbR & Edenspiekermann AG"
+        ],
+        "13": [
+          "Licensed under the Open Font License, version 1.1 or later"
+        ],
+        "14": [
+          "http://scripts.sil.org/OFL"
+        ]
+      }
+    },
+    {
+      "path": "source-sdk-2013-master/game/platform/resource/linux_fonts/liberationmono-regular.ttf",
+      "names": {
+        "0": [
+          "Digitized data copyright (c) 2010 Google Corporation.\nCopyright (c) 2012 Red Hat, Inc."
+        ],
+        "1": [
+          "Liberation Mono"
+        ],
+        "8": [
+          "Ascender Corporation"
+        ],
+        "13": [
+          "Licensed under the SIL Open Font License, Version 1.1"
+        ],
+        "14": [
+          "http://scripts.sil.org/OFL"
+        ]
+      }
+    },
+    {
+      "path": "source-sdk-2013-master/game/platform/resource/linux_fonts/liberationsans-bold.ttf",
+      "names": {
+        "0": [
+          "Digitized data copyright (c) 2010 Google Corporation.\nCopyright (c) 2012 Red Hat, Inc."
+        ],
+        "1": [
+          "Liberation Sans"
+        ],
+        "8": [
+          "Ascender Corporation"
+        ],
+        "13": [
+          "Licensed under the SIL Open Font License, Version 1.1"
+        ],
+        "14": [
+          "http://scripts.sil.org/OFL"
+        ]
+      }
+    },
+    {
+      "path": "source-sdk-2013-master/game/platform/resource/linux_fonts/liberationsans-regular.ttf",
+      "names": {
+        "0": [
+          "Digitized data copyright (c) 2010 Google Corporation. \nCopyright (c) 2012 Red Hat, Inc."
+        ],
+        "1": [
+          "Liberation Sans"
+        ],
+        "8": [
+          "Ascender Corporation"
+        ],
+        "13": [
+          "Licensed under the SIL Open Font License, Version 1.1"
+        ],
+        "14": [
+          "http://scripts.sil.org/OFL"
+        ]
+      }
+    },
+    {
+      "path": "source-sdk-2013-master/game/platform/resource/linux_fonts/notosansthai.ttf",
+      "names": {
+        "0": [
+          "Copyright 2022 The Noto Project Authors (https://github.com/notofonts/thai)"
+        ],
+        "1": [
+          "Noto Sans Thai"
+        ],
+        "8": [
+          "Monotype Imaging Inc."
+        ],
+        "13": [
+          "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://scripts.sil.org/OFL"
+        ],
+        "14": [
+          "https://scripts.sil.org/OFL"
+        ]
+      }
+    }
+  ]
+}

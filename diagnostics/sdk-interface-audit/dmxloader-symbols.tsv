@@ -1,0 +1,550 @@
+decorated	demangled
+??$Destruct@VCUtlBinaryBlock@@@@YAXPEAVCUtlBinaryBlock@@@Z	void __cdecl Destruct<class CUtlBinaryBlock>(class CUtlBinaryBlock * __ptr64)
+??$Find@PEAVCDmxAttribute@@@?$CUtlSortVector@PEAVCDmxAttribute@@VCDmxAttributeLess@@V?$CUtlVector@PEAVCDmxAttribute@@V?$CUtlMemory@PEAVCDmxAttribute@@H@@@@@@QEBAHAEBQEAVCDmxAttribute@@@Z	public: int __cdecl CUtlSortVector<class CDmxAttribute * __ptr64,class CDmxAttributeLess,class CUtlVector<class CDmxAttribute * __ptr64,class CUtlMemory<class CDmxAttribute * __ptr64,int> > >::Find<class CDmxAttribute * __ptr64>(class CDmxAttribute * __ptr64 const & __ptr64)const __ptr64
+??$GetArray@PEAVCDmxElement@@@CDmxAttribute@@QEBAAEBV?$CUtlVector@PEAVCDmxElement@@V?$CUtlMemory@PEAVCDmxElement@@H@@@@XZ	public: class CUtlVector<class CDmxElement * __ptr64,class CUtlMemory<class CDmxElement * __ptr64,int> > const & __ptr64 __cdecl CDmxAttribute::GetArray<class CDmxElement * __ptr64>(void)const __ptr64
+??$GetArrayForEdit@H@CDmxAttribute@@QEAAAEAV?$CUtlVector@HV?$CUtlMemory@HH@@@@XZ	public: class CUtlVector<int,class CUtlMemory<int,int> > & __ptr64 __cdecl CDmxAttribute::GetArrayForEdit<int>(void) __ptr64
+??$GetArrayForEdit@M@CDmxAttribute@@QEAAAEAV?$CUtlVector@MV?$CUtlMemory@MH@@@@XZ	public: class CUtlVector<float,class CUtlMemory<float,int> > & __ptr64 __cdecl CDmxAttribute::GetArrayForEdit<float>(void) __ptr64
+??$GetArrayForEdit@PEAVCDmxElement@@@CDmxAttribute@@QEAAAEAV?$CUtlVector@PEAVCDmxElement@@V?$CUtlMemory@PEAVCDmxElement@@H@@@@XZ	public: class CUtlVector<class CDmxElement * __ptr64,class CUtlMemory<class CDmxElement * __ptr64,int> > & __ptr64 __cdecl CDmxAttribute::GetArrayForEdit<class CDmxElement * __ptr64>(void) __ptr64
+??$GetArrayForEdit@UUniqueId_t@@@CDmxAttribute@@QEAAAEAV?$CUtlVector@UUniqueId_t@@V?$CUtlMemory@UUniqueId_t@@H@@@@XZ	public: class CUtlVector<struct UniqueId_t,class CUtlMemory<struct UniqueId_t,int> > & __ptr64 __cdecl CDmxAttribute::GetArrayForEdit<struct UniqueId_t>(void) __ptr64
+??$GetArrayForEdit@VCUtlBinaryBlock@@@CDmxAttribute@@QEAAAEAV?$CUtlVector@VCUtlBinaryBlock@@V?$CUtlMemory@VCUtlBinaryBlock@@H@@@@XZ	public: class CUtlVector<class CUtlBinaryBlock,class CUtlMemory<class CUtlBinaryBlock,int> > & __ptr64 __cdecl CDmxAttribute::GetArrayForEdit<class CUtlBinaryBlock>(void) __ptr64
+??$GetArrayForEdit@VCUtlString@@@CDmxAttribute@@QEAAAEAV?$CUtlVector@VCUtlString@@V?$CUtlMemory@VCUtlString@@H@@@@XZ	public: class CUtlVector<class CUtlString,class CUtlMemory<class CUtlString,int> > & __ptr64 __cdecl CDmxAttribute::GetArrayForEdit<class CUtlString>(void) __ptr64
+??$GetArrayForEdit@VColor@@@CDmxAttribute@@QEAAAEAV?$CUtlVector@VColor@@V?$CUtlMemory@VColor@@H@@@@XZ	public: class CUtlVector<class Color,class CUtlMemory<class Color,int> > & __ptr64 __cdecl CDmxAttribute::GetArrayForEdit<class Color>(void) __ptr64
+??$GetArrayForEdit@VQAngle@@@CDmxAttribute@@QEAAAEAV?$CUtlVector@VQAngle@@V?$CUtlMemory@VQAngle@@H@@@@XZ	public: class CUtlVector<class QAngle,class CUtlMemory<class QAngle,int> > & __ptr64 __cdecl CDmxAttribute::GetArrayForEdit<class QAngle>(void) __ptr64
+??$GetArrayForEdit@VQuaternion@@@CDmxAttribute@@QEAAAEAV?$CUtlVector@VQuaternion@@V?$CUtlMemory@VQuaternion@@H@@@@XZ	public: class CUtlVector<class Quaternion,class CUtlMemory<class Quaternion,int> > & __ptr64 __cdecl CDmxAttribute::GetArrayForEdit<class Quaternion>(void) __ptr64
+??$GetArrayForEdit@VVMatrix@@@CDmxAttribute@@QEAAAEAV?$CUtlVector@VVMatrix@@V?$CUtlMemory@VVMatrix@@H@@@@XZ	public: class CUtlVector<class VMatrix,class CUtlMemory<class VMatrix,int> > & __ptr64 __cdecl CDmxAttribute::GetArrayForEdit<class VMatrix>(void) __ptr64
+??$GetArrayForEdit@VVector2D@@@CDmxAttribute@@QEAAAEAV?$CUtlVector@VVector2D@@V?$CUtlMemory@VVector2D@@H@@@@XZ	public: class CUtlVector<class Vector2D,class CUtlMemory<class Vector2D,int> > & __ptr64 __cdecl CDmxAttribute::GetArrayForEdit<class Vector2D>(void) __ptr64
+??$GetArrayForEdit@VVector4D@@@CDmxAttribute@@QEAAAEAV?$CUtlVector@VVector4D@@V?$CUtlMemory@VVector4D@@H@@@@XZ	public: class CUtlVector<class Vector4D,class CUtlMemory<class Vector4D,int> > & __ptr64 __cdecl CDmxAttribute::GetArrayForEdit<class Vector4D>(void) __ptr64
+??$GetArrayForEdit@VVector@@@CDmxAttribute@@QEAAAEAV?$CUtlVector@VVector@@V?$CUtlMemory@VVector@@H@@@@XZ	public: class CUtlVector<class Vector,class CUtlMemory<class Vector,int> > & __ptr64 __cdecl CDmxAttribute::GetArrayForEdit<class Vector>(void) __ptr64
+??$GetArrayForEdit@_N@CDmxAttribute@@QEAAAEAV?$CUtlVector@_NV?$CUtlMemory@_NH@@@@XZ	public: class CUtlVector<bool,class CUtlMemory<bool,int> > & __ptr64 __cdecl CDmxAttribute::GetArrayForEdit<bool>(void) __ptr64
+??$GetType@D@CUtlBuffer@@IEAAXAEADPEBD@Z	protected: void __cdecl CUtlBuffer::GetType<char>(char & __ptr64,char const * __ptr64) __ptr64
+??$GetType@F@CUtlBuffer@@IEAAXAEAFPEBD@Z	protected: void __cdecl CUtlBuffer::GetType<short>(short & __ptr64,char const * __ptr64) __ptr64
+??$GetType@H@CUtlBuffer@@IEAAXAEAHPEBD@Z	protected: void __cdecl CUtlBuffer::GetType<int>(int & __ptr64,char const * __ptr64) __ptr64
+??$GetTypeBin@D@CUtlBuffer@@IEAAXAEAD@Z	protected: void __cdecl CUtlBuffer::GetTypeBin<char>(char & __ptr64) __ptr64
+??$GetTypeBin@F@CUtlBuffer@@IEAAXAEAF@Z	protected: void __cdecl CUtlBuffer::GetTypeBin<short>(short & __ptr64) __ptr64
+??$GetTypeBin@H@CUtlBuffer@@IEAAXAEAH@Z	protected: void __cdecl CUtlBuffer::GetTypeBin<int>(int & __ptr64) __ptr64
+??$GetValue@PEAVCDmxElement@@@CDmxAttribute@@QEBAAEBQEAVCDmxElement@@XZ	public: class CDmxElement * __ptr64 const & __ptr64 __cdecl CDmxAttribute::GetValue<class CDmxElement * __ptr64>(void)const __ptr64
+??$GetValue@VCUtlString@@@CDmxAttribute@@QEBAAEBVCUtlString@@XZ	public: class CUtlString const & __ptr64 __cdecl CDmxAttribute::GetValue<class CUtlString>(void)const __ptr64
+??$GetValue@VCUtlString@@@CDmxElement@@QEBAAEBVCUtlString@@PEBD@Z	public: class CUtlString const & __ptr64 __cdecl CDmxElement::GetValue<class CUtlString>(char const * __ptr64)const __ptr64
+??$PutType@F@CUtlBuffer@@IEAAXFPEBD@Z	protected: void __cdecl CUtlBuffer::PutType<short>(short,char const * __ptr64) __ptr64
+??$PutType@H@CUtlBuffer@@IEAAXHPEBD@Z	protected: void __cdecl CUtlBuffer::PutType<int>(int,char const * __ptr64) __ptr64
+??$PutTypeBin@D@CUtlBuffer@@IEAAXD@Z	protected: void __cdecl CUtlBuffer::PutTypeBin<char>(char) __ptr64
+??$PutTypeBin@F@CUtlBuffer@@IEAAXF@Z	protected: void __cdecl CUtlBuffer::PutTypeBin<short>(short) __ptr64
+??$PutTypeBin@H@CUtlBuffer@@IEAAXH@Z	protected: void __cdecl CUtlBuffer::PutTypeBin<int>(int) __ptr64
+??$Serialize@H@@YA_NAEAVCUtlBuffer@@AEBV?$CUtlVector@HV?$CUtlMemory@HH@@@@@Z	bool __cdecl Serialize<int>(class CUtlBuffer & __ptr64,class CUtlVector<int,class CUtlMemory<int,int> > const & __ptr64)
+??$Serialize@M@@YA_NAEAVCUtlBuffer@@AEBV?$CUtlVector@MV?$CUtlMemory@MH@@@@@Z	bool __cdecl Serialize<float>(class CUtlBuffer & __ptr64,class CUtlVector<float,class CUtlMemory<float,int> > const & __ptr64)
+??$Serialize@UUniqueId_t@@@@YA_NAEAVCUtlBuffer@@AEBV?$CUtlVector@UUniqueId_t@@V?$CUtlMemory@UUniqueId_t@@H@@@@@Z	bool __cdecl Serialize<struct UniqueId_t>(class CUtlBuffer & __ptr64,class CUtlVector<struct UniqueId_t,class CUtlMemory<struct UniqueId_t,int> > const & __ptr64)
+??$Serialize@VCUtlBinaryBlock@@@@YA_NAEAVCUtlBuffer@@AEBV?$CUtlVector@VCUtlBinaryBlock@@V?$CUtlMemory@VCUtlBinaryBlock@@H@@@@@Z	bool __cdecl Serialize<class CUtlBinaryBlock>(class CUtlBuffer & __ptr64,class CUtlVector<class CUtlBinaryBlock,class CUtlMemory<class CUtlBinaryBlock,int> > const & __ptr64)
+??$Serialize@VCUtlString@@@@YA_NAEAVCUtlBuffer@@AEBV?$CUtlVector@VCUtlString@@V?$CUtlMemory@VCUtlString@@H@@@@@Z	bool __cdecl Serialize<class CUtlString>(class CUtlBuffer & __ptr64,class CUtlVector<class CUtlString,class CUtlMemory<class CUtlString,int> > const & __ptr64)
+??$Serialize@VColor@@@@YA_NAEAVCUtlBuffer@@AEBV?$CUtlVector@VColor@@V?$CUtlMemory@VColor@@H@@@@@Z	bool __cdecl Serialize<class Color>(class CUtlBuffer & __ptr64,class CUtlVector<class Color,class CUtlMemory<class Color,int> > const & __ptr64)
+??$Serialize@VQAngle@@@@YA_NAEAVCUtlBuffer@@AEBV?$CUtlVector@VQAngle@@V?$CUtlMemory@VQAngle@@H@@@@@Z	bool __cdecl Serialize<class QAngle>(class CUtlBuffer & __ptr64,class CUtlVector<class QAngle,class CUtlMemory<class QAngle,int> > const & __ptr64)
+??$Serialize@VQuaternion@@@@YA_NAEAVCUtlBuffer@@AEBV?$CUtlVector@VQuaternion@@V?$CUtlMemory@VQuaternion@@H@@@@@Z	bool __cdecl Serialize<class Quaternion>(class CUtlBuffer & __ptr64,class CUtlVector<class Quaternion,class CUtlMemory<class Quaternion,int> > const & __ptr64)
+??$Serialize@VVMatrix@@@@YA_NAEAVCUtlBuffer@@AEBV?$CUtlVector@VVMatrix@@V?$CUtlMemory@VVMatrix@@H@@@@@Z	bool __cdecl Serialize<class VMatrix>(class CUtlBuffer & __ptr64,class CUtlVector<class VMatrix,class CUtlMemory<class VMatrix,int> > const & __ptr64)
+??$Serialize@VVector2D@@@@YA_NAEAVCUtlBuffer@@AEBV?$CUtlVector@VVector2D@@V?$CUtlMemory@VVector2D@@H@@@@@Z	bool __cdecl Serialize<class Vector2D>(class CUtlBuffer & __ptr64,class CUtlVector<class Vector2D,class CUtlMemory<class Vector2D,int> > const & __ptr64)
+??$Serialize@VVector4D@@@@YA_NAEAVCUtlBuffer@@AEBV?$CUtlVector@VVector4D@@V?$CUtlMemory@VVector4D@@H@@@@@Z	bool __cdecl Serialize<class Vector4D>(class CUtlBuffer & __ptr64,class CUtlVector<class Vector4D,class CUtlMemory<class Vector4D,int> > const & __ptr64)
+??$Serialize@VVector@@@@YA_NAEAVCUtlBuffer@@AEBV?$CUtlVector@VVector@@V?$CUtlMemory@VVector@@H@@@@@Z	bool __cdecl Serialize<class Vector>(class CUtlBuffer & __ptr64,class CUtlVector<class Vector,class CUtlMemory<class Vector,int> > const & __ptr64)
+??$Serialize@_N@@YA_NAEAVCUtlBuffer@@AEBV?$CUtlVector@_NV?$CUtlMemory@_NH@@@@@Z	bool __cdecl Serialize<bool>(class CUtlBuffer & __ptr64,class CUtlVector<bool,class CUtlMemory<bool,int> > const & __ptr64)
+??$SetValue@PEAVCDmxElement@@@CDmxAttribute@@QEAAXAEBQEAVCDmxElement@@@Z	public: void __cdecl CDmxAttribute::SetValue<class CDmxElement * __ptr64>(class CDmxElement * __ptr64 const & __ptr64) __ptr64
+??$Unserialize@H@@YA_NAEAVCUtlBuffer@@AEAV?$CUtlVector@HV?$CUtlMemory@HH@@@@@Z	bool __cdecl Unserialize<int>(class CUtlBuffer & __ptr64,class CUtlVector<int,class CUtlMemory<int,int> > & __ptr64)
+??$Unserialize@M@@YA_NAEAVCUtlBuffer@@AEAV?$CUtlVector@MV?$CUtlMemory@MH@@@@@Z	bool __cdecl Unserialize<float>(class CUtlBuffer & __ptr64,class CUtlVector<float,class CUtlMemory<float,int> > & __ptr64)
+??$Unserialize@UUniqueId_t@@@@YA_NAEAVCUtlBuffer@@AEAV?$CUtlVector@UUniqueId_t@@V?$CUtlMemory@UUniqueId_t@@H@@@@@Z	bool __cdecl Unserialize<struct UniqueId_t>(class CUtlBuffer & __ptr64,class CUtlVector<struct UniqueId_t,class CUtlMemory<struct UniqueId_t,int> > & __ptr64)
+??$Unserialize@VCUtlBinaryBlock@@@@YA_NAEAVCUtlBuffer@@AEAV?$CUtlVector@VCUtlBinaryBlock@@V?$CUtlMemory@VCUtlBinaryBlock@@H@@@@@Z	bool __cdecl Unserialize<class CUtlBinaryBlock>(class CUtlBuffer & __ptr64,class CUtlVector<class CUtlBinaryBlock,class CUtlMemory<class CUtlBinaryBlock,int> > & __ptr64)
+??$Unserialize@VCUtlString@@@@YA_NAEAVCUtlBuffer@@AEAV?$CUtlVector@VCUtlString@@V?$CUtlMemory@VCUtlString@@H@@@@@Z	bool __cdecl Unserialize<class CUtlString>(class CUtlBuffer & __ptr64,class CUtlVector<class CUtlString,class CUtlMemory<class CUtlString,int> > & __ptr64)
+??$Unserialize@VColor@@@@YA_NAEAVCUtlBuffer@@AEAV?$CUtlVector@VColor@@V?$CUtlMemory@VColor@@H@@@@@Z	bool __cdecl Unserialize<class Color>(class CUtlBuffer & __ptr64,class CUtlVector<class Color,class CUtlMemory<class Color,int> > & __ptr64)
+??$Unserialize@VQAngle@@@@YA_NAEAVCUtlBuffer@@AEAV?$CUtlVector@VQAngle@@V?$CUtlMemory@VQAngle@@H@@@@@Z	bool __cdecl Unserialize<class QAngle>(class CUtlBuffer & __ptr64,class CUtlVector<class QAngle,class CUtlMemory<class QAngle,int> > & __ptr64)
+??$Unserialize@VQuaternion@@@@YA_NAEAVCUtlBuffer@@AEAV?$CUtlVector@VQuaternion@@V?$CUtlMemory@VQuaternion@@H@@@@@Z	bool __cdecl Unserialize<class Quaternion>(class CUtlBuffer & __ptr64,class CUtlVector<class Quaternion,class CUtlMemory<class Quaternion,int> > & __ptr64)
+??$Unserialize@VVMatrix@@@@YA_NAEAVCUtlBuffer@@AEAV?$CUtlVector@VVMatrix@@V?$CUtlMemory@VVMatrix@@H@@@@@Z	bool __cdecl Unserialize<class VMatrix>(class CUtlBuffer & __ptr64,class CUtlVector<class VMatrix,class CUtlMemory<class VMatrix,int> > & __ptr64)
+??$Unserialize@VVector2D@@@@YA_NAEAVCUtlBuffer@@AEAV?$CUtlVector@VVector2D@@V?$CUtlMemory@VVector2D@@H@@@@@Z	bool __cdecl Unserialize<class Vector2D>(class CUtlBuffer & __ptr64,class CUtlVector<class Vector2D,class CUtlMemory<class Vector2D,int> > & __ptr64)
+??$Unserialize@VVector4D@@@@YA_NAEAVCUtlBuffer@@AEAV?$CUtlVector@VVector4D@@V?$CUtlMemory@VVector4D@@H@@@@@Z	bool __cdecl Unserialize<class Vector4D>(class CUtlBuffer & __ptr64,class CUtlVector<class Vector4D,class CUtlMemory<class Vector4D,int> > & __ptr64)
+??$Unserialize@VVector@@@@YA_NAEAVCUtlBuffer@@AEAV?$CUtlVector@VVector@@V?$CUtlMemory@VVector@@H@@@@@Z	bool __cdecl Unserialize<class Vector>(class CUtlBuffer & __ptr64,class CUtlVector<class Vector,class CUtlMemory<class Vector,int> > & __ptr64)
+??$Unserialize@_N@@YA_NAEAVCUtlBuffer@@AEAV?$CUtlVector@_NV?$CUtlMemory@_NH@@@@@Z	bool __cdecl Unserialize<bool>(class CUtlBuffer & __ptr64,class CUtlVector<bool,class CUtlMemory<bool,int> > & __ptr64)
+??$max@H@@YAAEBHAEBH0@Z	int const & __ptr64 __cdecl max<int>(int const & __ptr64,int const & __ptr64)
+??0?$CUtlMemory@HH@@QEAA@HH@Z	public: __cdecl CUtlMemory<int,int>::CUtlMemory<int,int>(int,int) __ptr64
+??0?$CUtlMemory@MH@@QEAA@HH@Z	public: __cdecl CUtlMemory<float,int>::CUtlMemory<float,int>(int,int) __ptr64
+??0?$CUtlMemory@PEAVCDmxAttribute@@H@@QEAA@HH@Z	public: __cdecl CUtlMemory<class CDmxAttribute * __ptr64,int>::CUtlMemory<class CDmxAttribute * __ptr64,int>(int,int) __ptr64
+??0?$CUtlMemory@PEAVCDmxElement@@H@@QEAA@HH@Z	public: __cdecl CUtlMemory<class CDmxElement * __ptr64,int>::CUtlMemory<class CDmxElement * __ptr64,int>(int,int) __ptr64
+??0?$CUtlMemory@U?$UtlRBTreeNode_t@PEBDG@@G@@QEAA@HH@Z	public: __cdecl CUtlMemory<struct UtlRBTreeNode_t<char const * __ptr64,unsigned short>,unsigned short>::CUtlMemory<struct UtlRBTreeNode_t<char const * __ptr64,unsigned short>,unsigned short>(int,int) __ptr64
+??0?$CUtlMemory@U?$UtlRBTreeNode_t@UDmxElementInfo_t@CDmxSerializationDictionary@@H@@H@@QEAA@HH@Z	public: __cdecl CUtlMemory<struct UtlRBTreeNode_t<struct CDmxSerializationDictionary::DmxElementInfo_t,int>,int>::CUtlMemory<struct UtlRBTreeNode_t<struct CDmxSerializationDictionary::DmxElementInfo_t,int>,int>(int,int) __ptr64
+??0?$CUtlMemory@UAttributeInfo_t@CDmxElementDictionary@@H@@QEAA@HH@Z	public: __cdecl CUtlMemory<struct CDmxElementDictionary::AttributeInfo_t,int>::CUtlMemory<struct CDmxElementDictionary::AttributeInfo_t,int>(int,int) __ptr64
+??0?$CUtlMemory@UDictInfo_t@CDmxElementDictionary@@H@@QEAA@HH@Z	public: __cdecl CUtlMemory<struct CDmxElementDictionary::DictInfo_t,int>::CUtlMemory<struct CDmxElementDictionary::DictInfo_t,int>(int,int) __ptr64
+??0?$CUtlMemory@UUniqueId_t@@H@@QEAA@HH@Z	public: __cdecl CUtlMemory<struct UniqueId_t,int>::CUtlMemory<struct UniqueId_t,int>(int,int) __ptr64
+??0?$CUtlMemory@VCUtlBinaryBlock@@H@@QEAA@HH@Z	public: __cdecl CUtlMemory<class CUtlBinaryBlock,int>::CUtlMemory<class CUtlBinaryBlock,int>(int,int) __ptr64
+??0?$CUtlMemory@VCUtlString@@H@@QEAA@HH@Z	public: __cdecl CUtlMemory<class CUtlString,int>::CUtlMemory<class CUtlString,int>(int,int) __ptr64
+??0?$CUtlMemory@VColor@@H@@QEAA@HH@Z	public: __cdecl CUtlMemory<class Color,int>::CUtlMemory<class Color,int>(int,int) __ptr64
+??0?$CUtlMemory@VQAngle@@H@@QEAA@HH@Z	public: __cdecl CUtlMemory<class QAngle,int>::CUtlMemory<class QAngle,int>(int,int) __ptr64
+??0?$CUtlMemory@VQuaternion@@H@@QEAA@HH@Z	public: __cdecl CUtlMemory<class Quaternion,int>::CUtlMemory<class Quaternion,int>(int,int) __ptr64
+??0?$CUtlMemory@VVMatrix@@H@@QEAA@HH@Z	public: __cdecl CUtlMemory<class VMatrix,int>::CUtlMemory<class VMatrix,int>(int,int) __ptr64
+??0?$CUtlMemory@VVector2D@@H@@QEAA@HH@Z	public: __cdecl CUtlMemory<class Vector2D,int>::CUtlMemory<class Vector2D,int>(int,int) __ptr64
+??0?$CUtlMemory@VVector4D@@H@@QEAA@HH@Z	public: __cdecl CUtlMemory<class Vector4D,int>::CUtlMemory<class Vector4D,int>(int,int) __ptr64
+??0?$CUtlMemory@VVector@@H@@QEAA@HH@Z	public: __cdecl CUtlMemory<class Vector,int>::CUtlMemory<class Vector,int>(int,int) __ptr64
+??0?$CUtlMemory@_NH@@QEAA@HH@Z	public: __cdecl CUtlMemory<bool,int>::CUtlMemory<bool,int>(int,int) __ptr64
+??0?$CUtlSortVector@PEAVCDmxAttribute@@VCDmxAttributeLess@@V?$CUtlVector@PEAVCDmxAttribute@@V?$CUtlMemory@PEAVCDmxAttribute@@H@@@@@@QEAA@HH@Z	public: __cdecl CUtlSortVector<class CDmxAttribute * __ptr64,class CDmxAttributeLess,class CUtlVector<class CDmxAttribute * __ptr64,class CUtlMemory<class CDmxAttribute * __ptr64,int> > >::CUtlSortVector<class CDmxAttribute * __ptr64,class CDmxAttributeLess,class CUtlVector<class CDmxAttribute * __ptr64,class CUtlMemory<class CDmxAttribute * __ptr64,int> > >(int,int) __ptr64
+??0CDmxAttribute@@AEAA@PEBD@Z	private: __cdecl CDmxAttribute::CDmxAttribute(char const * __ptr64) __ptr64
+??0CDmxAttribute@@AEAA@VCUtlSymbol@@@Z	private: __cdecl CDmxAttribute::CDmxAttribute(class CUtlSymbol) __ptr64
+??0CDmxElement@@AEAA@PEBD@Z	private: __cdecl CDmxElement::CDmxElement(char const * __ptr64) __ptr64
+??0CDmxElementDictionary@@QEAA@XZ	public: __cdecl CDmxElementDictionary::CDmxElementDictionary(void) __ptr64
+??0CDmxKeyValues2ErrorStack@@QEAA@XZ	public: __cdecl CDmxKeyValues2ErrorStack::CDmxKeyValues2ErrorStack(void) __ptr64
+??0CDmxSerializationDictionary@@QEAA@H@Z	public: __cdecl CDmxSerializationDictionary::CDmxSerializationDictionary(int) __ptr64
+??0CUtlSymbol@@QEAA@XZ	public: __cdecl CUtlSymbol::CUtlSymbol(void) __ptr64
+??1?$CUtlMemory@EH@@QEAA@XZ	public: __cdecl CUtlMemory<unsigned char,int>::~CUtlMemory<unsigned char,int>(void) __ptr64
+??1?$CUtlMemory@HH@@QEAA@XZ	public: __cdecl CUtlMemory<int,int>::~CUtlMemory<int,int>(void) __ptr64
+??1?$CUtlMemory@MH@@QEAA@XZ	public: __cdecl CUtlMemory<float,int>::~CUtlMemory<float,int>(void) __ptr64
+??1?$CUtlMemory@PEAVCDmxAttribute@@H@@QEAA@XZ	public: __cdecl CUtlMemory<class CDmxAttribute * __ptr64,int>::~CUtlMemory<class CDmxAttribute * __ptr64,int>(void) __ptr64
+??1?$CUtlMemory@PEAVCDmxElement@@H@@QEAA@XZ	public: __cdecl CUtlMemory<class CDmxElement * __ptr64,int>::~CUtlMemory<class CDmxElement * __ptr64,int>(void) __ptr64
+??1?$CUtlMemory@U?$UtlRBTreeNode_t@PEBDG@@G@@QEAA@XZ	public: __cdecl CUtlMemory<struct UtlRBTreeNode_t<char const * __ptr64,unsigned short>,unsigned short>::~CUtlMemory<struct UtlRBTreeNode_t<char const * __ptr64,unsigned short>,unsigned short>(void) __ptr64
+??1?$CUtlMemory@U?$UtlRBTreeNode_t@UDmxElementInfo_t@CDmxSerializationDictionary@@H@@H@@QEAA@XZ	public: __cdecl CUtlMemory<struct UtlRBTreeNode_t<struct CDmxSerializationDictionary::DmxElementInfo_t,int>,int>::~CUtlMemory<struct UtlRBTreeNode_t<struct CDmxSerializationDictionary::DmxElementInfo_t,int>,int>(void) __ptr64
+??1?$CUtlMemory@UAttributeInfo_t@CDmxElementDictionary@@H@@QEAA@XZ	public: __cdecl CUtlMemory<struct CDmxElementDictionary::AttributeInfo_t,int>::~CUtlMemory<struct CDmxElementDictionary::AttributeInfo_t,int>(void) __ptr64
+??1?$CUtlMemory@UDictInfo_t@CDmxElementDictionary@@H@@QEAA@XZ	public: __cdecl CUtlMemory<struct CDmxElementDictionary::DictInfo_t,int>::~CUtlMemory<struct CDmxElementDictionary::DictInfo_t,int>(void) __ptr64
+??1?$CUtlMemory@UUniqueId_t@@H@@QEAA@XZ	public: __cdecl CUtlMemory<struct UniqueId_t,int>::~CUtlMemory<struct UniqueId_t,int>(void) __ptr64
+??1?$CUtlMemory@VCUtlBinaryBlock@@H@@QEAA@XZ	public: __cdecl CUtlMemory<class CUtlBinaryBlock,int>::~CUtlMemory<class CUtlBinaryBlock,int>(void) __ptr64
+??1?$CUtlMemory@VCUtlString@@H@@QEAA@XZ	public: __cdecl CUtlMemory<class CUtlString,int>::~CUtlMemory<class CUtlString,int>(void) __ptr64
+??1?$CUtlMemory@VColor@@H@@QEAA@XZ	public: __cdecl CUtlMemory<class Color,int>::~CUtlMemory<class Color,int>(void) __ptr64
+??1?$CUtlMemory@VQAngle@@H@@QEAA@XZ	public: __cdecl CUtlMemory<class QAngle,int>::~CUtlMemory<class QAngle,int>(void) __ptr64
+??1?$CUtlMemory@VQuaternion@@H@@QEAA@XZ	public: __cdecl CUtlMemory<class Quaternion,int>::~CUtlMemory<class Quaternion,int>(void) __ptr64
+??1?$CUtlMemory@VVMatrix@@H@@QEAA@XZ	public: __cdecl CUtlMemory<class VMatrix,int>::~CUtlMemory<class VMatrix,int>(void) __ptr64
+??1?$CUtlMemory@VVector2D@@H@@QEAA@XZ	public: __cdecl CUtlMemory<class Vector2D,int>::~CUtlMemory<class Vector2D,int>(void) __ptr64
+??1?$CUtlMemory@VVector4D@@H@@QEAA@XZ	public: __cdecl CUtlMemory<class Vector4D,int>::~CUtlMemory<class Vector4D,int>(void) __ptr64
+??1?$CUtlMemory@VVector@@H@@QEAA@XZ	public: __cdecl CUtlMemory<class Vector,int>::~CUtlMemory<class Vector,int>(void) __ptr64
+??1?$CUtlMemory@_NH@@QEAA@XZ	public: __cdecl CUtlMemory<bool,int>::~CUtlMemory<bool,int>(void) __ptr64
+??1?$CUtlRBTree@PEBDGP6A_NAEBQEBD0@ZV?$CUtlMemory@U?$UtlRBTreeNode_t@PEBDG@@G@@@@QEAA@XZ	public: __cdecl CUtlRBTree<char const * __ptr64,unsigned short,bool (__cdecl*)(char const * __ptr64 const & __ptr64,char const * __ptr64 const & __ptr64),class CUtlMemory<struct UtlRBTreeNode_t<char const * __ptr64,unsigned short>,unsigned short> >::~CUtlRBTree<char const * __ptr64,unsigned short,bool (__cdecl*)(char const * __ptr64 const & __ptr64,char const * __ptr64 const & __ptr64),class CUtlMemory<struct UtlRBTreeNode_t<char const * __ptr64,unsigned short>,unsigned short> >(void) __ptr64
+??1?$CUtlRBTree@UDmxElementInfo_t@CDmxSerializationDictionary@@HP6A_NAEBU12@0@ZV?$CUtlMemory@U?$UtlRBTreeNode_t@UDmxElementInfo_t@CDmxSerializationDictionary@@H@@H@@@@QEAA@XZ	public: __cdecl CUtlRBTree<struct CDmxSerializationDictionary::DmxElementInfo_t,int,bool (__cdecl*)(struct CDmxSerializationDictionary::DmxElementInfo_t const & __ptr64,struct CDmxSerializationDictionary::DmxElementInfo_t const & __ptr64),class CUtlMemory<struct UtlRBTreeNode_t<struct CDmxSerializationDictionary::DmxElementInfo_t,int>,int> >::~CUtlRBTree<struct CDmxSerializationDictionary::DmxElementInfo_t,int,bool (__cdecl*)(struct CDmxSerializationDictionary::DmxElementInfo_t const & __ptr64,struct CDmxSerializationDictionary::DmxElementInfo_t const & __ptr64),class CUtlMemory<struct UtlRBTreeNode_t<struct CDmxSerializationDictionary::DmxElementInfo_t,int>,int> >(void) __ptr64
+??1?$CUtlVector@HV?$CUtlMemory@HH@@@@QEAA@XZ	public: __cdecl CUtlVector<int,class CUtlMemory<int,int> >::~CUtlVector<int,class CUtlMemory<int,int> >(void) __ptr64
+??1?$CUtlVector@MV?$CUtlMemory@MH@@@@QEAA@XZ	public: __cdecl CUtlVector<float,class CUtlMemory<float,int> >::~CUtlVector<float,class CUtlMemory<float,int> >(void) __ptr64
+??1?$CUtlVector@PEAVCDmxAttribute@@V?$CUtlMemory@PEAVCDmxAttribute@@H@@@@QEAA@XZ	public: __cdecl CUtlVector<class CDmxAttribute * __ptr64,class CUtlMemory<class CDmxAttribute * __ptr64,int> >::~CUtlVector<class CDmxAttribute * __ptr64,class CUtlMemory<class CDmxAttribute * __ptr64,int> >(void) __ptr64
+??1?$CUtlVector@UUniqueId_t@@V?$CUtlMemory@UUniqueId_t@@H@@@@QEAA@XZ	public: __cdecl CUtlVector<struct UniqueId_t,class CUtlMemory<struct UniqueId_t,int> >::~CUtlVector<struct UniqueId_t,class CUtlMemory<struct UniqueId_t,int> >(void) __ptr64
+??1?$CUtlVector@VCUtlBinaryBlock@@V?$CUtlMemory@VCUtlBinaryBlock@@H@@@@QEAA@XZ	public: __cdecl CUtlVector<class CUtlBinaryBlock,class CUtlMemory<class CUtlBinaryBlock,int> >::~CUtlVector<class CUtlBinaryBlock,class CUtlMemory<class CUtlBinaryBlock,int> >(void) __ptr64
+??1?$CUtlVector@VCUtlString@@V?$CUtlMemory@VCUtlString@@H@@@@QEAA@XZ	public: __cdecl CUtlVector<class CUtlString,class CUtlMemory<class CUtlString,int> >::~CUtlVector<class CUtlString,class CUtlMemory<class CUtlString,int> >(void) __ptr64
+??1?$CUtlVector@VColor@@V?$CUtlMemory@VColor@@H@@@@QEAA@XZ	public: __cdecl CUtlVector<class Color,class CUtlMemory<class Color,int> >::~CUtlVector<class Color,class CUtlMemory<class Color,int> >(void) __ptr64
+??1?$CUtlVector@VQAngle@@V?$CUtlMemory@VQAngle@@H@@@@QEAA@XZ	public: __cdecl CUtlVector<class QAngle,class CUtlMemory<class QAngle,int> >::~CUtlVector<class QAngle,class CUtlMemory<class QAngle,int> >(void) __ptr64
+??1?$CUtlVector@VQuaternion@@V?$CUtlMemory@VQuaternion@@H@@@@QEAA@XZ	public: __cdecl CUtlVector<class Quaternion,class CUtlMemory<class Quaternion,int> >::~CUtlVector<class Quaternion,class CUtlMemory<class Quaternion,int> >(void) __ptr64
+??1?$CUtlVector@VVMatrix@@V?$CUtlMemory@VVMatrix@@H@@@@QEAA@XZ	public: __cdecl CUtlVector<class VMatrix,class CUtlMemory<class VMatrix,int> >::~CUtlVector<class VMatrix,class CUtlMemory<class VMatrix,int> >(void) __ptr64
+??1?$CUtlVector@VVector2D@@V?$CUtlMemory@VVector2D@@H@@@@QEAA@XZ	public: __cdecl CUtlVector<class Vector2D,class CUtlMemory<class Vector2D,int> >::~CUtlVector<class Vector2D,class CUtlMemory<class Vector2D,int> >(void) __ptr64
+??1?$CUtlVector@VVector4D@@V?$CUtlMemory@VVector4D@@H@@@@QEAA@XZ	public: __cdecl CUtlVector<class Vector4D,class CUtlMemory<class Vector4D,int> >::~CUtlVector<class Vector4D,class CUtlMemory<class Vector4D,int> >(void) __ptr64
+??1?$CUtlVector@VVector@@V?$CUtlMemory@VVector@@H@@@@QEAA@XZ	public: __cdecl CUtlVector<class Vector,class CUtlMemory<class Vector,int> >::~CUtlVector<class Vector,class CUtlMemory<class Vector,int> >(void) __ptr64
+??1?$CUtlVector@_NV?$CUtlMemory@_NH@@@@QEAA@XZ	public: __cdecl CUtlVector<bool,class CUtlMemory<bool,int> >::~CUtlVector<bool,class CUtlMemory<bool,int> >(void) __ptr64
+??1CDmxAttribute@@AEAA@XZ	private: __cdecl CDmxAttribute::~CDmxAttribute(void) __ptr64
+??1CDmxElement@@AEAA@XZ	private: __cdecl CDmxElement::~CDmxElement(void) __ptr64
+??_B?1???$GetArray@PEAVCDmxElement@@@CDmxAttribute@@QEBAAEBV?$CUtlVector@PEAVCDmxElement@@V?$CUtlMemory@PEAVCDmxElement@@H@@@@XZ@51	`public: class CUtlVector<class CDmxElement * __ptr64,class CUtlMemory<class CDmxElement * __ptr64,int> > const & __ptr64 __cdecl CDmxAttribute::GetArray<class CDmxElement * __ptr64>(void)const __ptr64'::`2'::`local static guard'{2}'
+??_B?1???$GetValue@VCUtlString@@@CDmxAttribute@@QEBAAEBVCUtlString@@XZ@51	`public: class CUtlString const & __ptr64 __cdecl CDmxAttribute::GetValue<class CUtlString>(void)const __ptr64'::`2'::`local static guard'{2}'
+??_B?1???$GetValue@VCUtlString@@@CDmxElement@@QEBAAEBVCUtlString@@PEBD@Z@51	`public: class CUtlString const & __ptr64 __cdecl CDmxElement::GetValue<class CUtlString>(char const * __ptr64)const __ptr64'::`2'::`local static guard'{2}'
+??_C@_00CNPNBAHC@@	`string'
+??_C@_01EEMJAFIK@?6@	`string'
+??_C@_01IHBHIGKO@?0@	`string'
+??_C@_01LBDDMOBJ@?$FN@	`string'
+??_C@_02DKCKIIND@?$CFs@	`string'
+??_C@_02DPKJAMEF@?$CFd@	`string'
+??_C@_02EGCJHIOB@id@	`string'
+??_C@_02HAOIJKIC@?$CFc@	`string'
+??_C@_02KGHIDFGE@?$HN?6@	`string'
+??_C@_02MBJIFMOJ@?$CC?6@	`string'
+??_C@_03CLAAOJFM@?6?$FL?6@	`string'
+??_C@_03JBIPMCLC@int@	`string'
+??_C@_03MNBGOLDK@dmx@	`string'
+??_C@_03PNLDJJMO@?9?9?$DO@	`string'
+??_C@_04DDKJGDCM@bool@	`string'
+??_C@_04HIBGFPH@NULL@	`string'
+??_C@_04MEMAJGDJ@name@	`string'
+??_C@_04ONKFDMMC@?$CFs?0?5@	`string'
+??_C@_05KNFBNCOH@float@	`string'
+??_C@_05NKLPODEL@?$CC?$CFs?$CC?5@	`string'
+??_C@_05PEENBMOG@color@	`string'
+??_C@_06CGNOPMBC@matrix@	`string'
+??_C@_06DCJAIMNB@qangle@	`string'
+??_C@_06EGGGGBNL@?$CC?$CFs?$CC?5?$CC@	`string'
+??_C@_06FNFBAEBE@binary@	`string'
+??_C@_06ICGJLFIM@string@	`string'
+??_C@_07CEEEEIKE@vector4@	`string'
+??_C@_07CIFAGBMG@unknown@	`string'
+??_C@_07EHEKNPNC@?$CC?$CFs?$CC?6?$HL?6@	`string'
+??_C@_07GLAFNOGD@vector3@	`string'
+??_C@_07HCBOOPCC@vector2@	`string'
+??_C@_07HCLJNICE@element@	`string'
+??_C@_08CDBLBADG@?$DM?$CB?9?9?5dmx@	`string'
+??_C@_08KKMCJABH@?$CI?$CK?$CFs?$CK?$CJ?0?5@	`string'
+??_C@_09DPHHJHPF@elementid@	`string'
+??_C@_09ENENPAPA@binary_v2@	`string'
+??_C@_09GGGAKDDD@binary_v1@	`string'
+??_C@_09GOMFIANO@int_array@	`string'
+??_C@_09IMLIHPE@?$DMno?5file?$DO@	`string'
+??_C@_0BA@BMFPLEJD@elementid_array@	`string'
+??_C@_0BA@DFNNOHJC@keyvalues2_flat@	`string'
+??_C@_0BA@GKGGOHHP@?$DM?$CB?9?9?5DMXVersion@	`string'
+??_C@_0BB@CJIECCMH@quaternion_array@	`string'
+??_C@_0BD@BCIFKLEN@keyvalues2_flat_v1@	`string'
+??_C@_0BG@EMENODEA@CUtlRBTree?5overflow?$CB?6@	`string'
+??_C@_0BN@DGFNNLNO@Error?5reading?5attribute?5?$CC?$CFs?$CC@	`string'
+??_C@_0BN@OGPFIAHK@encoding?5?$CFs?5?$CFd?5format?5?$CFs?5?$CFd?6@	`string'
+??_C@_0BP@GBHNHJNC@Expecting?5?8?$HN?8?0?5didn?8t?5find?5it?$CB@	`string'
+??_C@_0BP@HLIBCJNJ@Expecting?5?8?$FN?8?0?5didn?8t?5find?5it?$CB@	`string'
+??_C@_0BP@NBCEEJKH@Expecting?5?8?0?8?0?5didn?8t?5find?5it?$CB@	`string'
+??_C@_0BP@OFFOOEAH@Expecting?5?8?$HL?8?0?5didn?8t?5find?5it?$CB@	`string'
+??_C@_0BP@PPKCLEAM@Expecting?5?8?$FL?8?0?5didn?8t?5find?5it?$CB@	`string'
+??_C@_0CA@DBCADEGO@Assertion?5Failed?3?5?$CBm_bNeedsSort@	`string'
+??_C@_0CA@MBNIGMPA@Unexpected?5EOF?5in?5quoted?5string@	`string'
+??_C@_0CD@CKJGFFOC@?$CFs?5encoding?5?$CFs?5?$CFd?5format?5?$CFs?5?$CFd?5@	`string'
+??_C@_0CF@EJFGMJAC@Encountered?5invalid?5element?5ID?5@	`string'
+??_C@_0CI@DOGKBKIP@Expecting?5element?5type?0?5didn?8t?5@	`string'
+??_C@_0CI@FPDHOOEB@SerializeDMX?3?5Unable?5to?5open?5fi@	`string'
+??_C@_0CK@ECGFMION@UnserializeDMX?3?5Unable?5to?5open?5@	`string'
+??_C@_0CK@MHNDOFFB@Expecting?5attribute?5name?0?5didn?8@	`string'
+??_C@_0CK@PNCCODNH@Duplicate?5attribute?5name?5?$CFs?5enc@	`string'
+??_C@_0CM@NCJCJAPJ@Attribute?5?$CC?$CFs?$CC?5was?5defined?5more@	`string'
+??_C@_0CN@GAMNDOAC@Expecting?5element?5reference?0?5di@	`string'
+??_C@_0CN@GEPMLIL@Expecting?5element?5type?5name?0?5di@	`string'
+??_C@_0DB@CGODKLHK@Error?5reading?5in?5array?5attribut@	`string'
+??_C@_0DB@IOHFHDMJ@Expecting?5array?5attribute?5value@	`string'
+??_C@_0DE@MNGPEAB@Buffer?5underread?$CB?5Mismatched?5ty@	`string'
+??_C@_0DK@MHEKGFFO@Reading?5externally?5referenced?5e@	`string'
+??_C@_0DL@PMDPPCIG@Expecting?5attribute?5type?5for?5at@	`string'
+??_C@_0DN@LBBBCILL@Invalid?5format?5for?5element?5ID?5e@	`string'
+??_C@_0DN@MDFNKCIK@Tried?5to?5rename?5from?5?$CC?$CFs?$CC?5to?5?$CC?$CF@	`string'
+??_C@_0DP@PGBCFDHJ@Encountered?5duplicate?5attribute@	`string'
+??_C@_0EG@PDJGOJEF@Expecting?5quoted?5attribute?5valu@	`string'
+??_C@_0EM@MFNMBJA@C?3?2buildworker?2rel_multiplayer_@	`string'
+??_C@_0FA@CFCBELLE@CDmxElement?3?3UnpackIntoStructur@	`string'
+??_C@_0FB@LIDCEAKI@ERROR?5Memory?5corruption?3?5CDmxEl@	`string'
+??_C@_0FC@JFLBOHJA@ERROR?5Memory?5corruption?3?5CDmxEl@	`string'
+??_C@_0FC@NILBANAP@ERROR?5Memory?5corruption?3?5CDmxEl@	`string'
+??_C@_0FD@LADJIMFE@reading?5file?5?8?$CFs?8?5of?5legacy?5for@	`string'
+??_C@_0L@DCIGBPEE@keyvalues2@	`string'
+??_C@_0L@FLELDICH@bool_array@	`string'
+??_C@_0L@IGJJGGLH@?$CCid?$CC?5?$CC?$CFs?$CC?5@	`string'
+??_C@_0L@JPALPDGI@quaternion@	`string'
+??_C@_0L@MKLOKOCB@?$CC?$CFs?$CC?5?$CC?$CFs?$CC?5@	`string'
+??_C@_0M@FNEHCEEB@color_array@	`string'
+??_C@_0M@LJJMFMEG@float_array@	`string'
+??_C@_0N@JJOLMONI@binary_array@	`string'
+??_C@_0N@NECCLPPC@qangle_array@	`string'
+??_C@_0N@NKGIBHIF@matrix_array@	`string'
+??_C@_0N@OPLKEOJA@?$CFs?$CI?$CFd?$CJ?5?3?5?$CFs?6@	`string'
+??_C@_0N@PGDDNJBB@string_array@	`string'
+??_C@_0O@CCMFJMJH@vector4_array@	`string'
+??_C@_0O@CIAAJFIO@vector3_array@	`string'
+??_C@_0O@LLFNABAB@keyvalues2_v1@	`string'
+??_C@_0O@OEKKJFBA@vector2_array@	`string'
+??_C@_0O@PBEODDCH@element_array@	`string'
+??_H@YAXPEAX_K1P6APEAX0@Z@Z	void __cdecl `vector constructor iterator'(void * __ptr64,unsigned __int64,unsigned __int64,void * __ptr64 (__cdecl*)(void * __ptr64))
+?AddArrayAttribute@CDmxElementDictionary@@QEAAXPEAVCDmxAttribute@@AEBUUniqueId_t@@@Z	public: void __cdecl CDmxElementDictionary::AddArrayAttribute(class CDmxAttribute * __ptr64,struct UniqueId_t const & __ptr64) __ptr64
+?AddArrayAttribute@CDmxElementDictionary@@QEAAXPEAVCDmxAttribute@@H@Z	public: void __cdecl CDmxElementDictionary::AddArrayAttribute(class CDmxAttribute * __ptr64,int) __ptr64
+?AddAttribute@CDmxElement@@QEAAPEAVCDmxAttribute@@PEBD@Z	public: class CDmxAttribute * __ptr64 __cdecl CDmxElement::AddAttribute(char const * __ptr64) __ptr64
+?AddAttribute@CDmxElementDictionary@@QEAAXPEAVCDmxAttribute@@AEBUUniqueId_t@@@Z	public: void __cdecl CDmxElementDictionary::AddAttribute(class CDmxAttribute * __ptr64,struct UniqueId_t const & __ptr64) __ptr64
+?AddAttributesFromStructure_Internal@CDmxElement@@AEAAXPEBX_KPEBUDmxElementUnpackStructure_t@@@Z	private: void __cdecl CDmxElement::AddAttributesFromStructure_Internal(void const * __ptr64,unsigned __int64,struct DmxElementUnpackStructure_t const * __ptr64) __ptr64
+?AddElementsToDelete@CDmxElement@@AEAAXAEAV?$CUtlVector@PEAVCDmxElement@@V?$CUtlMemory@PEAVCDmxElement@@H@@@@@Z	private: void __cdecl CDmxElement::AddElementsToDelete(class CUtlVector<class CDmxElement * __ptr64,class CUtlMemory<class CDmxElement * __ptr64,int> > & __ptr64) __ptr64
+?AddToTail@?$CUtlVector@UAttributeInfo_t@CDmxElementDictionary@@V?$CUtlMemory@UAttributeInfo_t@CDmxElementDictionary@@H@@@@QEAAHXZ	public: int __cdecl CUtlVector<struct CDmxElementDictionary::AttributeInfo_t,class CUtlMemory<struct CDmxElementDictionary::AttributeInfo_t,int> >::AddToTail(void) __ptr64
+?AddToTail@?$CUtlVector@UDictInfo_t@CDmxElementDictionary@@V?$CUtlMemory@UDictInfo_t@CDmxElementDictionary@@H@@@@QEAAHXZ	public: int __cdecl CUtlVector<struct CDmxElementDictionary::DictInfo_t,class CUtlMemory<struct CDmxElementDictionary::DictInfo_t,int> >::AddToTail(void) __ptr64
+?AllocateDataMemory@CDmxAttribute@@AEAAXW4DmAttributeType_t@@@Z	private: void __cdecl CDmxAttribute::AllocateDataMemory(enum DmAttributeType_t) __ptr64
+?AttributeCount@CDmxElement@@QEBAHXZ	public: int __cdecl CDmxElement::AttributeCount(void)const __ptr64
+?AttributeDataSize@CDmxAttribute@@SAHW4DmAttributeType_t@@@Z	public: static int __cdecl CDmxAttribute::AttributeDataSize(enum DmAttributeType_t)
+?BeginDMXContext@@YAXXZ	void __cdecl BeginDMXContext(void)
+?BuildElementList@CDmxSerializationDictionary@@QEAAXPEAVCDmxElement@@_N@Z	public: void __cdecl CDmxSerializationDictionary::BuildElementList(class CDmxElement * __ptr64,bool) __ptr64
+?BuildElementList_R@CDmxSerializationDictionary@@AEAAXPEAVCDmxElement@@_N1@Z	private: void __cdecl CDmxSerializationDictionary::BuildElementList_R(class CDmxElement * __ptr64,bool,bool) __ptr64
+?CaselessStringLessThan@@YA_NAEBQEBD0@Z	bool __cdecl CaselessStringLessThan(char const * __ptr64 const & __ptr64,char const * __ptr64 const & __ptr64)
+?CleanupDMX@@YAXPEAVCDmxElement@@@Z	void __cdecl CleanupDMX(class CDmxElement * __ptr64)
+?Clear@CDmxElementDictionary@@QEAAXXZ	public: void __cdecl CDmxElementDictionary::Clear(void) __ptr64
+?Clear@CDmxSerializationDictionary@@QEAAXXZ	public: void __cdecl CDmxSerializationDictionary::Clear(void) __ptr64
+?CompareHelper@?$CUtlSortVector@PEAVCDmxAttribute@@VCDmxAttributeLess@@V?$CUtlVector@PEAVCDmxAttribute@@V?$CUtlMemory@PEAVCDmxAttribute@@H@@@@@@KAHPEAXPEBQEAVCDmxAttribute@@1@Z	protected: static int __cdecl CUtlSortVector<class CDmxAttribute * __ptr64,class CDmxAttributeLess,class CUtlVector<class CDmxAttribute * __ptr64,class CUtlMemory<class CDmxAttribute * __ptr64,int> > >::CompareHelper(void * __ptr64,class CDmxAttribute * __ptr64 const * __ptr64,class CDmxAttribute * __ptr64 const * __ptr64)
+?CreateDmxElement@@YAPEAVCDmxElement@@PEBD@Z	class CDmxElement * __ptr64 __cdecl CreateDmxElement(char const * __ptr64)
+?CreateDmxElement@CDmxSerializerKeyValues2@@AEAAHPEBD@Z	private: int __cdecl CDmxSerializerKeyValues2::CreateDmxElement(char const * __ptr64) __ptr64
+?DMXAlloc@@YAPEAX_K@Z	void * __ptr64 __cdecl DMXAlloc(unsigned __int64)
+?DecommitDMXMemory@@YAXXZ	void __cdecl DecommitDMXMemory(void)
+?EatWhitespacesAndComments@CDmxSerializerKeyValues2@@AEAAXAEAVCUtlBuffer@@@Z	private: void __cdecl CDmxSerializerKeyValues2::EatWhitespacesAndComments(class CUtlBuffer & __ptr64) __ptr64
+?EndDMXContext@@YAX_N@Z	void __cdecl EndDMXContext(bool)
+?EnsureCapacity@?$CUtlVector@HV?$CUtlMemory@HH@@@@QEAAXH@Z	public: void __cdecl CUtlVector<int,class CUtlMemory<int,int> >::EnsureCapacity(int) __ptr64
+?EnsureCapacity@?$CUtlVector@MV?$CUtlMemory@MH@@@@QEAAXH@Z	public: void __cdecl CUtlVector<float,class CUtlMemory<float,int> >::EnsureCapacity(int) __ptr64
+?EnsureCapacity@?$CUtlVector@PEAVCDmxElement@@V?$CUtlMemory@PEAVCDmxElement@@H@@@@QEAAXH@Z	public: void __cdecl CUtlVector<class CDmxElement * __ptr64,class CUtlMemory<class CDmxElement * __ptr64,int> >::EnsureCapacity(int) __ptr64
+?EnsureCapacity@?$CUtlVector@UUniqueId_t@@V?$CUtlMemory@UUniqueId_t@@H@@@@QEAAXH@Z	public: void __cdecl CUtlVector<struct UniqueId_t,class CUtlMemory<struct UniqueId_t,int> >::EnsureCapacity(int) __ptr64
+?EnsureCapacity@?$CUtlVector@VCUtlBinaryBlock@@V?$CUtlMemory@VCUtlBinaryBlock@@H@@@@QEAAXH@Z	public: void __cdecl CUtlVector<class CUtlBinaryBlock,class CUtlMemory<class CUtlBinaryBlock,int> >::EnsureCapacity(int) __ptr64
+?EnsureCapacity@?$CUtlVector@VCUtlString@@V?$CUtlMemory@VCUtlString@@H@@@@QEAAXH@Z	public: void __cdecl CUtlVector<class CUtlString,class CUtlMemory<class CUtlString,int> >::EnsureCapacity(int) __ptr64
+?EnsureCapacity@?$CUtlVector@VColor@@V?$CUtlMemory@VColor@@H@@@@QEAAXH@Z	public: void __cdecl CUtlVector<class Color,class CUtlMemory<class Color,int> >::EnsureCapacity(int) __ptr64
+?EnsureCapacity@?$CUtlVector@VQAngle@@V?$CUtlMemory@VQAngle@@H@@@@QEAAXH@Z	public: void __cdecl CUtlVector<class QAngle,class CUtlMemory<class QAngle,int> >::EnsureCapacity(int) __ptr64
+?EnsureCapacity@?$CUtlVector@VQuaternion@@V?$CUtlMemory@VQuaternion@@H@@@@QEAAXH@Z	public: void __cdecl CUtlVector<class Quaternion,class CUtlMemory<class Quaternion,int> >::EnsureCapacity(int) __ptr64
+?EnsureCapacity@?$CUtlVector@VVMatrix@@V?$CUtlMemory@VVMatrix@@H@@@@QEAAXH@Z	public: void __cdecl CUtlVector<class VMatrix,class CUtlMemory<class VMatrix,int> >::EnsureCapacity(int) __ptr64
+?EnsureCapacity@?$CUtlVector@VVector2D@@V?$CUtlMemory@VVector2D@@H@@@@QEAAXH@Z	public: void __cdecl CUtlVector<class Vector2D,class CUtlMemory<class Vector2D,int> >::EnsureCapacity(int) __ptr64
+?EnsureCapacity@?$CUtlVector@VVector4D@@V?$CUtlMemory@VVector4D@@H@@@@QEAAXH@Z	public: void __cdecl CUtlVector<class Vector4D,class CUtlMemory<class Vector4D,int> >::EnsureCapacity(int) __ptr64
+?EnsureCapacity@?$CUtlVector@VVector@@V?$CUtlMemory@VVector@@H@@@@QEAAXH@Z	public: void __cdecl CUtlVector<class Vector,class CUtlMemory<class Vector,int> >::EnsureCapacity(int) __ptr64
+?EnsureCapacity@?$CUtlVector@_NV?$CUtlMemory@_NH@@@@QEAAXH@Z	public: void __cdecl CUtlVector<bool,class CUtlMemory<bool,int> >::EnsureCapacity(int) __ptr64
+?Find@?$CUtlRBTree@PEBDGP6A_NAEBQEBD0@ZV?$CUtlMemory@U?$UtlRBTreeNode_t@PEBDG@@G@@@@QEBAGAEBQEBD@Z	public: unsigned short __cdecl CUtlRBTree<char const * __ptr64,unsigned short,bool (__cdecl*)(char const * __ptr64 const & __ptr64,char const * __ptr64 const & __ptr64),class CUtlMemory<struct UtlRBTreeNode_t<char const * __ptr64,unsigned short>,unsigned short> >::Find(char const * __ptr64 const & __ptr64)const __ptr64
+?Find@?$CUtlRBTree@UDmxElementInfo_t@CDmxSerializationDictionary@@HP6A_NAEBU12@0@ZV?$CUtlMemory@U?$UtlRBTreeNode_t@UDmxElementInfo_t@CDmxSerializationDictionary@@H@@H@@@@QEBAHAEBUDmxElementInfo_t@CDmxSerializationDictionary@@@Z	public: int __cdecl CUtlRBTree<struct CDmxSerializationDictionary::DmxElementInfo_t,int,bool (__cdecl*)(struct CDmxSerializationDictionary::DmxElementInfo_t const & __ptr64,struct CDmxSerializationDictionary::DmxElementInfo_t const & __ptr64),class CUtlMemory<struct UtlRBTreeNode_t<struct CDmxSerializationDictionary::DmxElementInfo_t,int>,int> >::Find(struct CDmxSerializationDictionary::DmxElementInfo_t const & __ptr64)const __ptr64
+?Find@CDmxSerializationDictionary@@QEAAHPEAVCDmxElement@@@Z	public: int __cdecl CDmxSerializationDictionary::Find(class CDmxElement * __ptr64) __ptr64
+?FindAttribute@CDmxElement@@AEBAHPEBD@Z	private: int __cdecl CDmxElement::FindAttribute(char const * __ptr64)const __ptr64
+?FindAttribute@CDmxElement@@AEBAHVCUtlSymbol@@@Z	private: int __cdecl CDmxElement::FindAttribute(class CUtlSymbol)const __ptr64
+?FindElement@CDmxElementDictionary@@QEAAHAEBUUniqueId_t@@@Z	public: int __cdecl CDmxElementDictionary::FindElement(struct UniqueId_t const & __ptr64) __ptr64
+?FindElement@CDmxElementDictionary@@QEAAHPEAVCDmxElement@@@Z	public: int __cdecl CDmxElementDictionary::FindElement(class CDmxElement * __ptr64) __ptr64
+?FindInsertionPosition@?$CUtlRBTree@UDmxElementInfo_t@CDmxSerializationDictionary@@HP6A_NAEBU12@0@ZV?$CUtlMemory@U?$UtlRBTreeNode_t@UDmxElementInfo_t@CDmxSerializationDictionary@@H@@H@@@@IEAAXAEBUDmxElementInfo_t@CDmxSerializationDictionary@@AEAHAEA_N@Z	protected: void __cdecl CUtlRBTree<struct CDmxSerializationDictionary::DmxElementInfo_t,int,bool (__cdecl*)(struct CDmxSerializationDictionary::DmxElementInfo_t const & __ptr64,struct CDmxSerializationDictionary::DmxElementInfo_t const & __ptr64),class CUtlMemory<struct UtlRBTreeNode_t<struct CDmxSerializationDictionary::DmxElementInfo_t,int>,int> >::FindInsertionPosition(struct CDmxSerializationDictionary::DmxElementInfo_t const & __ptr64,int & __ptr64,bool & __ptr64) __ptr64
+?FirstInorder@?$CUtlRBTree@UDmxElementInfo_t@CDmxSerializationDictionary@@HP6A_NAEBU12@0@ZV?$CUtlMemory@U?$UtlRBTreeNode_t@UDmxElementInfo_t@CDmxSerializationDictionary@@H@@H@@@@QEBAHXZ	public: int __cdecl CUtlRBTree<struct CDmxSerializationDictionary::DmxElementInfo_t,int,bool (__cdecl*)(struct CDmxSerializationDictionary::DmxElementInfo_t const & __ptr64,struct CDmxSerializationDictionary::DmxElementInfo_t const & __ptr64),class CUtlMemory<struct UtlRBTreeNode_t<struct CDmxSerializationDictionary::DmxElementInfo_t,int>,int> >::FirstInorder(void)const __ptr64
+?FirstRootElement@CDmxSerializationDictionary@@QEBAHXZ	public: int __cdecl CDmxSerializationDictionary::FirstRootElement(void)const __ptr64
+?FreeDataMemory@CDmxAttribute@@AEAAXXZ	private: void __cdecl CDmxAttribute::FreeDataMemory(void) __ptr64
+?GetArrayCount@CDmxAttribute@@QEBAHXZ	public: int __cdecl CDmxAttribute::GetArrayCount(void)const __ptr64
+?GetAttribute@CDmxElement@@QEAAPEAVCDmxAttribute@@H@Z	public: class CDmxAttribute * __ptr64 __cdecl CDmxElement::GetAttribute(int) __ptr64
+?GetAttribute@CDmxElement@@QEAAPEAVCDmxAttribute@@PEBD@Z	public: class CDmxAttribute * __ptr64 __cdecl CDmxElement::GetAttribute(char const * __ptr64) __ptr64
+?GetAttribute@CDmxElement@@QEBAPEBVCDmxAttribute@@H@Z	public: class CDmxAttribute const * __ptr64 __cdecl CDmxElement::GetAttribute(int)const __ptr64
+?GetAttribute@CDmxElement@@QEBAPEBVCDmxAttribute@@PEBD@Z	public: class CDmxAttribute const * __ptr64 __cdecl CDmxElement::GetAttribute(char const * __ptr64)const __ptr64
+?GetCurrentLine@CDmxKeyValues2ErrorStack@@QEBAHXZ	public: int __cdecl CDmxKeyValues2ErrorStack::GetCurrentLine(void)const __ptr64
+?GetElement@CDmxElementDictionary@@QEAAPEAVCDmxElement@@H@Z	public: class CDmxElement * __ptr64 __cdecl CDmxElementDictionary::GetElement(int) __ptr64
+?GetId@CDmxElement@@QEBAAEBUUniqueId_t@@XZ	public: struct UniqueId_t const & __ptr64 __cdecl CDmxElement::GetId(void)const __ptr64
+?GetInt@CUtlBuffer@@QEAAHXZ	public: int __cdecl CUtlBuffer::GetInt(void) __ptr64
+?GetName@CDmxAttribute@@QEBAPEBDXZ	public: char const * __ptr64 __cdecl CDmxAttribute::GetName(void)const __ptr64
+?GetName@CDmxElement@@QEBAPEBDXZ	public: char const * __ptr64 __cdecl CDmxElement::GetName(void)const __ptr64
+?GetRootElement@CDmxSerializationDictionary@@QEAAPEAVCDmxElement@@H@Z	public: class CDmxElement * __ptr64 __cdecl CDmxSerializationDictionary::GetRootElement(int) __ptr64
+?GetShort@CUtlBuffer@@QEAAFXZ	public: short __cdecl CUtlBuffer::GetShort(void) __ptr64
+?GetStringOffsetTable@CDmxSerializer@@AEAAHAEAVCUtlBuffer@@PEAHH@Z	private: int __cdecl CDmxSerializer::GetStringOffsetTable(class CUtlBuffer & __ptr64,int * __ptr64,int) __ptr64
+?GetType@CDmxElement@@QEBA?AVCUtlSymbol@@XZ	public: class CUtlSymbol __cdecl CDmxElement::GetType(void)const __ptr64
+?GetTypeString@CDmxElement@@QEBAPEBDXZ	public: char const * __ptr64 __cdecl CDmxElement::GetTypeString(void)const __ptr64
+?GetValueAsString@CDmxAttribute@@QEBAPEBDPEAD_K@Z	public: char const * __ptr64 __cdecl CDmxAttribute::GetValueAsString(char * __ptr64,unsigned __int64)const __ptr64
+?Grow@?$CUtlMemory@HH@@QEAAXH@Z	public: void __cdecl CUtlMemory<int,int>::Grow(int) __ptr64
+?Grow@?$CUtlMemory@MH@@QEAAXH@Z	public: void __cdecl CUtlMemory<float,int>::Grow(int) __ptr64
+?Grow@?$CUtlMemory@PEAVCDmxAttribute@@H@@QEAAXH@Z	public: void __cdecl CUtlMemory<class CDmxAttribute * __ptr64,int>::Grow(int) __ptr64
+?Grow@?$CUtlMemory@PEAVCDmxElement@@H@@QEAAXH@Z	public: void __cdecl CUtlMemory<class CDmxElement * __ptr64,int>::Grow(int) __ptr64
+?Grow@?$CUtlMemory@U?$UtlRBTreeNode_t@PEBDG@@G@@QEAAXH@Z	public: void __cdecl CUtlMemory<struct UtlRBTreeNode_t<char const * __ptr64,unsigned short>,unsigned short>::Grow(int) __ptr64
+?Grow@?$CUtlMemory@U?$UtlRBTreeNode_t@UDmxElementInfo_t@CDmxSerializationDictionary@@H@@H@@QEAAXH@Z	public: void __cdecl CUtlMemory<struct UtlRBTreeNode_t<struct CDmxSerializationDictionary::DmxElementInfo_t,int>,int>::Grow(int) __ptr64
+?Grow@?$CUtlMemory@UAttributeInfo_t@CDmxElementDictionary@@H@@QEAAXH@Z	public: void __cdecl CUtlMemory<struct CDmxElementDictionary::AttributeInfo_t,int>::Grow(int) __ptr64
+?Grow@?$CUtlMemory@UDictInfo_t@CDmxElementDictionary@@H@@QEAAXH@Z	public: void __cdecl CUtlMemory<struct CDmxElementDictionary::DictInfo_t,int>::Grow(int) __ptr64
+?Grow@?$CUtlMemory@UUniqueId_t@@H@@QEAAXH@Z	public: void __cdecl CUtlMemory<struct UniqueId_t,int>::Grow(int) __ptr64
+?Grow@?$CUtlMemory@VCUtlBinaryBlock@@H@@QEAAXH@Z	public: void __cdecl CUtlMemory<class CUtlBinaryBlock,int>::Grow(int) __ptr64
+?Grow@?$CUtlMemory@VCUtlString@@H@@QEAAXH@Z	public: void __cdecl CUtlMemory<class CUtlString,int>::Grow(int) __ptr64
+?Grow@?$CUtlMemory@VColor@@H@@QEAAXH@Z	public: void __cdecl CUtlMemory<class Color,int>::Grow(int) __ptr64
+?Grow@?$CUtlMemory@VQAngle@@H@@QEAAXH@Z	public: void __cdecl CUtlMemory<class QAngle,int>::Grow(int) __ptr64
+?Grow@?$CUtlMemory@VQuaternion@@H@@QEAAXH@Z	public: void __cdecl CUtlMemory<class Quaternion,int>::Grow(int) __ptr64
+?Grow@?$CUtlMemory@VVMatrix@@H@@QEAAXH@Z	public: void __cdecl CUtlMemory<class VMatrix,int>::Grow(int) __ptr64
+?Grow@?$CUtlMemory@VVector2D@@H@@QEAAXH@Z	public: void __cdecl CUtlMemory<class Vector2D,int>::Grow(int) __ptr64
+?Grow@?$CUtlMemory@VVector4D@@H@@QEAAXH@Z	public: void __cdecl CUtlMemory<class Vector4D,int>::Grow(int) __ptr64
+?Grow@?$CUtlMemory@VVector@@H@@QEAAXH@Z	public: void __cdecl CUtlMemory<class Vector,int>::Grow(int) __ptr64
+?Grow@?$CUtlMemory@_NH@@QEAAXH@Z	public: void __cdecl CUtlMemory<bool,int>::Grow(int) __ptr64
+?GrowVector@?$CUtlVector@HV?$CUtlMemory@HH@@@@IEAAXH@Z	protected: void __cdecl CUtlVector<int,class CUtlMemory<int,int> >::GrowVector(int) __ptr64
+?GrowVector@?$CUtlVector@MV?$CUtlMemory@MH@@@@IEAAXH@Z	protected: void __cdecl CUtlVector<float,class CUtlMemory<float,int> >::GrowVector(int) __ptr64
+?GrowVector@?$CUtlVector@PEAVCDmxAttribute@@V?$CUtlMemory@PEAVCDmxAttribute@@H@@@@IEAAXH@Z	protected: void __cdecl CUtlVector<class CDmxAttribute * __ptr64,class CUtlMemory<class CDmxAttribute * __ptr64,int> >::GrowVector(int) __ptr64
+?GrowVector@?$CUtlVector@PEAVCDmxElement@@V?$CUtlMemory@PEAVCDmxElement@@H@@@@IEAAXH@Z	protected: void __cdecl CUtlVector<class CDmxElement * __ptr64,class CUtlMemory<class CDmxElement * __ptr64,int> >::GrowVector(int) __ptr64
+?GrowVector@?$CUtlVector@UAttributeInfo_t@CDmxElementDictionary@@V?$CUtlMemory@UAttributeInfo_t@CDmxElementDictionary@@H@@@@IEAAXH@Z	protected: void __cdecl CUtlVector<struct CDmxElementDictionary::AttributeInfo_t,class CUtlMemory<struct CDmxElementDictionary::AttributeInfo_t,int> >::GrowVector(int) __ptr64
+?GrowVector@?$CUtlVector@UDictInfo_t@CDmxElementDictionary@@V?$CUtlMemory@UDictInfo_t@CDmxElementDictionary@@H@@@@IEAAXH@Z	protected: void __cdecl CUtlVector<struct CDmxElementDictionary::DictInfo_t,class CUtlMemory<struct CDmxElementDictionary::DictInfo_t,int> >::GrowVector(int) __ptr64
+?GrowVector@?$CUtlVector@UUniqueId_t@@V?$CUtlMemory@UUniqueId_t@@H@@@@IEAAXH@Z	protected: void __cdecl CUtlVector<struct UniqueId_t,class CUtlMemory<struct UniqueId_t,int> >::GrowVector(int) __ptr64
+?GrowVector@?$CUtlVector@VCUtlBinaryBlock@@V?$CUtlMemory@VCUtlBinaryBlock@@H@@@@IEAAXH@Z	protected: void __cdecl CUtlVector<class CUtlBinaryBlock,class CUtlMemory<class CUtlBinaryBlock,int> >::GrowVector(int) __ptr64
+?GrowVector@?$CUtlVector@VCUtlString@@V?$CUtlMemory@VCUtlString@@H@@@@IEAAXH@Z	protected: void __cdecl CUtlVector<class CUtlString,class CUtlMemory<class CUtlString,int> >::GrowVector(int) __ptr64
+?GrowVector@?$CUtlVector@VColor@@V?$CUtlMemory@VColor@@H@@@@IEAAXH@Z	protected: void __cdecl CUtlVector<class Color,class CUtlMemory<class Color,int> >::GrowVector(int) __ptr64
+?GrowVector@?$CUtlVector@VQAngle@@V?$CUtlMemory@VQAngle@@H@@@@IEAAXH@Z	protected: void __cdecl CUtlVector<class QAngle,class CUtlMemory<class QAngle,int> >::GrowVector(int) __ptr64
+?GrowVector@?$CUtlVector@VQuaternion@@V?$CUtlMemory@VQuaternion@@H@@@@IEAAXH@Z	protected: void __cdecl CUtlVector<class Quaternion,class CUtlMemory<class Quaternion,int> >::GrowVector(int) __ptr64
+?GrowVector@?$CUtlVector@VVMatrix@@V?$CUtlMemory@VVMatrix@@H@@@@IEAAXH@Z	protected: void __cdecl CUtlVector<class VMatrix,class CUtlMemory<class VMatrix,int> >::GrowVector(int) __ptr64
+?GrowVector@?$CUtlVector@VVector2D@@V?$CUtlMemory@VVector2D@@H@@@@IEAAXH@Z	protected: void __cdecl CUtlVector<class Vector2D,class CUtlMemory<class Vector2D,int> >::GrowVector(int) __ptr64
+?GrowVector@?$CUtlVector@VVector4D@@V?$CUtlMemory@VVector4D@@H@@@@IEAAXH@Z	protected: void __cdecl CUtlVector<class Vector4D,class CUtlMemory<class Vector4D,int> >::GrowVector(int) __ptr64
+?GrowVector@?$CUtlVector@VVector@@V?$CUtlMemory@VVector@@H@@@@IEAAXH@Z	protected: void __cdecl CUtlVector<class Vector,class CUtlMemory<class Vector,int> >::GrowVector(int) __ptr64
+?GrowVector@?$CUtlVector@_NV?$CUtlMemory@_NH@@@@IEAAXH@Z	protected: void __cdecl CUtlVector<bool,class CUtlMemory<bool,int> >::GrowVector(int) __ptr64
+?HasAttribute@CDmxElement@@QEBA_NPEBD@Z	public: bool __cdecl CDmxElement::HasAttribute(char const * __ptr64)const __ptr64
+?HookUpElementArrayAttributes@CDmxElementDictionary@@AEAAXXZ	private: void __cdecl CDmxElementDictionary::HookUpElementArrayAttributes(void) __ptr64
+?HookUpElementAttributes@CDmxElementDictionary@@AEAAXXZ	private: void __cdecl CDmxElementDictionary::HookUpElementAttributes(void) __ptr64
+?HookUpElementReferences@CDmxElementDictionary@@QEAAXXZ	public: void __cdecl CDmxElementDictionary::HookUpElementReferences(void) __ptr64
+?IncrementCurrentLine@CDmxKeyValues2ErrorStack@@QEAAXXZ	public: void __cdecl CDmxKeyValues2ErrorStack::IncrementCurrentLine(void) __ptr64
+?Insert@?$CUtlRBTree@UDmxElementInfo_t@CDmxSerializationDictionary@@HP6A_NAEBU12@0@ZV?$CUtlMemory@U?$UtlRBTreeNode_t@UDmxElementInfo_t@CDmxSerializationDictionary@@H@@H@@@@QEAAHAEBUDmxElementInfo_t@CDmxSerializationDictionary@@@Z	public: int __cdecl CUtlRBTree<struct CDmxSerializationDictionary::DmxElementInfo_t,int,bool (__cdecl*)(struct CDmxSerializationDictionary::DmxElementInfo_t const & __ptr64,struct CDmxSerializationDictionary::DmxElementInfo_t const & __ptr64),class CUtlMemory<struct UtlRBTreeNode_t<struct CDmxSerializationDictionary::DmxElementInfo_t,int>,int> >::Insert(struct CDmxSerializationDictionary::DmxElementInfo_t const & __ptr64) __ptr64
+?InsertAt@?$CUtlRBTree@PEBDGP6A_NAEBQEBD0@ZV?$CUtlMemory@U?$UtlRBTreeNode_t@PEBDG@@G@@@@IEAAGG_N@Z	protected: unsigned short __cdecl CUtlRBTree<char const * __ptr64,unsigned short,bool (__cdecl*)(char const * __ptr64 const & __ptr64,char const * __ptr64 const & __ptr64),class CUtlMemory<struct UtlRBTreeNode_t<char const * __ptr64,unsigned short>,unsigned short> >::InsertAt(unsigned short,bool) __ptr64
+?InsertAt@?$CUtlRBTree@UDmxElementInfo_t@CDmxSerializationDictionary@@HP6A_NAEBU12@0@ZV?$CUtlMemory@U?$UtlRBTreeNode_t@UDmxElementInfo_t@CDmxSerializationDictionary@@H@@H@@@@IEAAHH_N@Z	protected: int __cdecl CUtlRBTree<struct CDmxSerializationDictionary::DmxElementInfo_t,int,bool (__cdecl*)(struct CDmxSerializationDictionary::DmxElementInfo_t const & __ptr64,struct CDmxSerializationDictionary::DmxElementInfo_t const & __ptr64),class CUtlMemory<struct UtlRBTreeNode_t<struct CDmxSerializationDictionary::DmxElementInfo_t,int>,int> >::InsertAt(int,bool) __ptr64
+?InsertBefore@?$CUtlVector@HV?$CUtlMemory@HH@@@@QEAAHH@Z	public: int __cdecl CUtlVector<int,class CUtlMemory<int,int> >::InsertBefore(int) __ptr64
+?InsertBefore@?$CUtlVector@HV?$CUtlMemory@HH@@@@QEAAHHAEBH@Z	public: int __cdecl CUtlVector<int,class CUtlMemory<int,int> >::InsertBefore(int,int const & __ptr64) __ptr64
+?InsertBefore@?$CUtlVector@MV?$CUtlMemory@MH@@@@QEAAHH@Z	public: int __cdecl CUtlVector<float,class CUtlMemory<float,int> >::InsertBefore(int) __ptr64
+?InsertBefore@?$CUtlVector@MV?$CUtlMemory@MH@@@@QEAAHHAEBM@Z	public: int __cdecl CUtlVector<float,class CUtlMemory<float,int> >::InsertBefore(int,float const & __ptr64) __ptr64
+?InsertBefore@?$CUtlVector@PEAVCDmxElement@@V?$CUtlMemory@PEAVCDmxElement@@H@@@@QEAAHHAEBQEAVCDmxElement@@@Z	public: int __cdecl CUtlVector<class CDmxElement * __ptr64,class CUtlMemory<class CDmxElement * __ptr64,int> >::InsertBefore(int,class CDmxElement * __ptr64 const & __ptr64) __ptr64
+?InsertBefore@?$CUtlVector@UAttributeInfo_t@CDmxElementDictionary@@V?$CUtlMemory@UAttributeInfo_t@CDmxElementDictionary@@H@@@@QEAAHH@Z	public: int __cdecl CUtlVector<struct CDmxElementDictionary::AttributeInfo_t,class CUtlMemory<struct CDmxElementDictionary::AttributeInfo_t,int> >::InsertBefore(int) __ptr64
+?InsertBefore@?$CUtlVector@UDictInfo_t@CDmxElementDictionary@@V?$CUtlMemory@UDictInfo_t@CDmxElementDictionary@@H@@@@QEAAHH@Z	public: int __cdecl CUtlVector<struct CDmxElementDictionary::DictInfo_t,class CUtlMemory<struct CDmxElementDictionary::DictInfo_t,int> >::InsertBefore(int) __ptr64
+?InsertBefore@?$CUtlVector@UUniqueId_t@@V?$CUtlMemory@UUniqueId_t@@H@@@@QEAAHH@Z	public: int __cdecl CUtlVector<struct UniqueId_t,class CUtlMemory<struct UniqueId_t,int> >::InsertBefore(int) __ptr64
+?InsertBefore@?$CUtlVector@UUniqueId_t@@V?$CUtlMemory@UUniqueId_t@@H@@@@QEAAHHAEBUUniqueId_t@@@Z	public: int __cdecl CUtlVector<struct UniqueId_t,class CUtlMemory<struct UniqueId_t,int> >::InsertBefore(int,struct UniqueId_t const & __ptr64) __ptr64
+?InsertBefore@?$CUtlVector@VCUtlBinaryBlock@@V?$CUtlMemory@VCUtlBinaryBlock@@H@@@@QEAAHH@Z	public: int __cdecl CUtlVector<class CUtlBinaryBlock,class CUtlMemory<class CUtlBinaryBlock,int> >::InsertBefore(int) __ptr64
+?InsertBefore@?$CUtlVector@VCUtlBinaryBlock@@V?$CUtlMemory@VCUtlBinaryBlock@@H@@@@QEAAHHAEBVCUtlBinaryBlock@@@Z	public: int __cdecl CUtlVector<class CUtlBinaryBlock,class CUtlMemory<class CUtlBinaryBlock,int> >::InsertBefore(int,class CUtlBinaryBlock const & __ptr64) __ptr64
+?InsertBefore@?$CUtlVector@VCUtlString@@V?$CUtlMemory@VCUtlString@@H@@@@QEAAHH@Z	public: int __cdecl CUtlVector<class CUtlString,class CUtlMemory<class CUtlString,int> >::InsertBefore(int) __ptr64
+?InsertBefore@?$CUtlVector@VCUtlString@@V?$CUtlMemory@VCUtlString@@H@@@@QEAAHHAEBVCUtlString@@@Z	public: int __cdecl CUtlVector<class CUtlString,class CUtlMemory<class CUtlString,int> >::InsertBefore(int,class CUtlString const & __ptr64) __ptr64
+?InsertBefore@?$CUtlVector@VColor@@V?$CUtlMemory@VColor@@H@@@@QEAAHH@Z	public: int __cdecl CUtlVector<class Color,class CUtlMemory<class Color,int> >::InsertBefore(int) __ptr64
+?InsertBefore@?$CUtlVector@VColor@@V?$CUtlMemory@VColor@@H@@@@QEAAHHAEBVColor@@@Z	public: int __cdecl CUtlVector<class Color,class CUtlMemory<class Color,int> >::InsertBefore(int,class Color const & __ptr64) __ptr64
+?InsertBefore@?$CUtlVector@VQAngle@@V?$CUtlMemory@VQAngle@@H@@@@QEAAHH@Z	public: int __cdecl CUtlVector<class QAngle,class CUtlMemory<class QAngle,int> >::InsertBefore(int) __ptr64
+?InsertBefore@?$CUtlVector@VQAngle@@V?$CUtlMemory@VQAngle@@H@@@@QEAAHHAEBVQAngle@@@Z	public: int __cdecl CUtlVector<class QAngle,class CUtlMemory<class QAngle,int> >::InsertBefore(int,class QAngle const & __ptr64) __ptr64
+?InsertBefore@?$CUtlVector@VQuaternion@@V?$CUtlMemory@VQuaternion@@H@@@@QEAAHH@Z	public: int __cdecl CUtlVector<class Quaternion,class CUtlMemory<class Quaternion,int> >::InsertBefore(int) __ptr64
+?InsertBefore@?$CUtlVector@VQuaternion@@V?$CUtlMemory@VQuaternion@@H@@@@QEAAHHAEBVQuaternion@@@Z	public: int __cdecl CUtlVector<class Quaternion,class CUtlMemory<class Quaternion,int> >::InsertBefore(int,class Quaternion const & __ptr64) __ptr64
+?InsertBefore@?$CUtlVector@VVMatrix@@V?$CUtlMemory@VVMatrix@@H@@@@QEAAHH@Z	public: int __cdecl CUtlVector<class VMatrix,class CUtlMemory<class VMatrix,int> >::InsertBefore(int) __ptr64
+?InsertBefore@?$CUtlVector@VVMatrix@@V?$CUtlMemory@VVMatrix@@H@@@@QEAAHHAEBVVMatrix@@@Z	public: int __cdecl CUtlVector<class VMatrix,class CUtlMemory<class VMatrix,int> >::InsertBefore(int,class VMatrix const & __ptr64) __ptr64
+?InsertBefore@?$CUtlVector@VVector2D@@V?$CUtlMemory@VVector2D@@H@@@@QEAAHH@Z	public: int __cdecl CUtlVector<class Vector2D,class CUtlMemory<class Vector2D,int> >::InsertBefore(int) __ptr64
+?InsertBefore@?$CUtlVector@VVector2D@@V?$CUtlMemory@VVector2D@@H@@@@QEAAHHAEBVVector2D@@@Z	public: int __cdecl CUtlVector<class Vector2D,class CUtlMemory<class Vector2D,int> >::InsertBefore(int,class Vector2D const & __ptr64) __ptr64
+?InsertBefore@?$CUtlVector@VVector4D@@V?$CUtlMemory@VVector4D@@H@@@@QEAAHH@Z	public: int __cdecl CUtlVector<class Vector4D,class CUtlMemory<class Vector4D,int> >::InsertBefore(int) __ptr64
+?InsertBefore@?$CUtlVector@VVector4D@@V?$CUtlMemory@VVector4D@@H@@@@QEAAHHAEBVVector4D@@@Z	public: int __cdecl CUtlVector<class Vector4D,class CUtlMemory<class Vector4D,int> >::InsertBefore(int,class Vector4D const & __ptr64) __ptr64
+?InsertBefore@?$CUtlVector@VVector@@V?$CUtlMemory@VVector@@H@@@@QEAAHH@Z	public: int __cdecl CUtlVector<class Vector,class CUtlMemory<class Vector,int> >::InsertBefore(int) __ptr64
+?InsertBefore@?$CUtlVector@VVector@@V?$CUtlMemory@VVector@@H@@@@QEAAHHAEBVVector@@@Z	public: int __cdecl CUtlVector<class Vector,class CUtlMemory<class Vector,int> >::InsertBefore(int,class Vector const & __ptr64) __ptr64
+?InsertBefore@?$CUtlVector@_NV?$CUtlMemory@_NH@@@@QEAAHH@Z	public: int __cdecl CUtlVector<bool,class CUtlMemory<bool,int> >::InsertBefore(int) __ptr64
+?InsertBefore@?$CUtlVector@_NV?$CUtlMemory@_NH@@@@QEAAHHAEB_N@Z	public: int __cdecl CUtlVector<bool,class CUtlMemory<bool,int> >::InsertBefore(int,bool const & __ptr64) __ptr64
+?InsertElement@CDmxElementDictionary@@QEAAHPEAVCDmxElement@@@Z	public: int __cdecl CDmxElementDictionary::InsertElement(class CDmxElement * __ptr64) __ptr64
+?InsertIfNotFound@?$CUtlRBTree@PEBDGP6A_NAEBQEBD0@ZV?$CUtlMemory@U?$UtlRBTreeNode_t@PEBDG@@G@@@@QEAAGAEBQEBD@Z	public: unsigned short __cdecl CUtlRBTree<char const * __ptr64,unsigned short,bool (__cdecl*)(char const * __ptr64 const & __ptr64,char const * __ptr64 const & __ptr64),class CUtlMemory<struct UtlRBTreeNode_t<char const * __ptr64,unsigned short>,unsigned short> >::InsertIfNotFound(char const * __ptr64 const & __ptr64) __ptr64
+?InsertNoSort@?$CUtlSortVector@PEAVCDmxAttribute@@VCDmxAttributeLess@@V?$CUtlVector@PEAVCDmxAttribute@@V?$CUtlMemory@PEAVCDmxAttribute@@H@@@@@@QEAAHAEBQEAVCDmxAttribute@@@Z	public: int __cdecl CUtlSortVector<class CDmxAttribute * __ptr64,class CDmxAttributeLess,class CUtlVector<class CDmxAttribute * __ptr64,class CUtlMemory<class CDmxAttribute * __ptr64,int> > >::InsertNoSort(class CDmxAttribute * __ptr64 const & __ptr64) __ptr64
+?InsertRebalance@?$CUtlRBTree@PEBDGP6A_NAEBQEBD0@ZV?$CUtlMemory@U?$UtlRBTreeNode_t@PEBDG@@G@@@@IEAAXG@Z	protected: void __cdecl CUtlRBTree<char const * __ptr64,unsigned short,bool (__cdecl*)(char const * __ptr64 const & __ptr64,char const * __ptr64 const & __ptr64),class CUtlMemory<struct UtlRBTreeNode_t<char const * __ptr64,unsigned short>,unsigned short> >::InsertRebalance(unsigned short) __ptr64
+?InsertRebalance@?$CUtlRBTree@UDmxElementInfo_t@CDmxSerializationDictionary@@HP6A_NAEBU12@0@ZV?$CUtlMemory@U?$UtlRBTreeNode_t@UDmxElementInfo_t@CDmxSerializationDictionary@@H@@H@@@@IEAAXH@Z	protected: void __cdecl CUtlRBTree<struct CDmxSerializationDictionary::DmxElementInfo_t,int,bool (__cdecl*)(struct CDmxSerializationDictionary::DmxElementInfo_t const & __ptr64,struct CDmxSerializationDictionary::DmxElementInfo_t const & __ptr64),class CUtlMemory<struct UtlRBTreeNode_t<struct CDmxSerializationDictionary::DmxElementInfo_t,int>,int> >::InsertRebalance(int) __ptr64
+?IsExternallyAllocated@?$CUtlMemory@EH@@QEBA_NXZ	public: bool __cdecl CUtlMemory<unsigned char,int>::IsExternallyAllocated(void)const __ptr64
+?IsExternallyAllocated@?$CUtlMemory@HH@@QEBA_NXZ	public: bool __cdecl CUtlMemory<int,int>::IsExternallyAllocated(void)const __ptr64
+?IsExternallyAllocated@?$CUtlMemory@MH@@QEBA_NXZ	public: bool __cdecl CUtlMemory<float,int>::IsExternallyAllocated(void)const __ptr64
+?IsExternallyAllocated@?$CUtlMemory@PEAVCDmxAttribute@@H@@QEBA_NXZ	public: bool __cdecl CUtlMemory<class CDmxAttribute * __ptr64,int>::IsExternallyAllocated(void)const __ptr64
+?IsExternallyAllocated@?$CUtlMemory@PEAVCDmxElement@@H@@QEBA_NXZ	public: bool __cdecl CUtlMemory<class CDmxElement * __ptr64,int>::IsExternallyAllocated(void)const __ptr64
+?IsExternallyAllocated@?$CUtlMemory@U?$UtlRBTreeNode_t@PEBDG@@G@@QEBA_NXZ	public: bool __cdecl CUtlMemory<struct UtlRBTreeNode_t<char const * __ptr64,unsigned short>,unsigned short>::IsExternallyAllocated(void)const __ptr64
+?IsExternallyAllocated@?$CUtlMemory@U?$UtlRBTreeNode_t@UDmxElementInfo_t@CDmxSerializationDictionary@@H@@H@@QEBA_NXZ	public: bool __cdecl CUtlMemory<struct UtlRBTreeNode_t<struct CDmxSerializationDictionary::DmxElementInfo_t,int>,int>::IsExternallyAllocated(void)const __ptr64
+?IsExternallyAllocated@?$CUtlMemory@UAttributeInfo_t@CDmxElementDictionary@@H@@QEBA_NXZ	public: bool __cdecl CUtlMemory<struct CDmxElementDictionary::AttributeInfo_t,int>::IsExternallyAllocated(void)const __ptr64
+?IsExternallyAllocated@?$CUtlMemory@UDictInfo_t@CDmxElementDictionary@@H@@QEBA_NXZ	public: bool __cdecl CUtlMemory<struct CDmxElementDictionary::DictInfo_t,int>::IsExternallyAllocated(void)const __ptr64
+?IsExternallyAllocated@?$CUtlMemory@UUniqueId_t@@H@@QEBA_NXZ	public: bool __cdecl CUtlMemory<struct UniqueId_t,int>::IsExternallyAllocated(void)const __ptr64
+?IsExternallyAllocated@?$CUtlMemory@VCUtlBinaryBlock@@H@@QEBA_NXZ	public: bool __cdecl CUtlMemory<class CUtlBinaryBlock,int>::IsExternallyAllocated(void)const __ptr64
+?IsExternallyAllocated@?$CUtlMemory@VCUtlString@@H@@QEBA_NXZ	public: bool __cdecl CUtlMemory<class CUtlString,int>::IsExternallyAllocated(void)const __ptr64
+?IsExternallyAllocated@?$CUtlMemory@VColor@@H@@QEBA_NXZ	public: bool __cdecl CUtlMemory<class Color,int>::IsExternallyAllocated(void)const __ptr64
+?IsExternallyAllocated@?$CUtlMemory@VQAngle@@H@@QEBA_NXZ	public: bool __cdecl CUtlMemory<class QAngle,int>::IsExternallyAllocated(void)const __ptr64
+?IsExternallyAllocated@?$CUtlMemory@VQuaternion@@H@@QEBA_NXZ	public: bool __cdecl CUtlMemory<class Quaternion,int>::IsExternallyAllocated(void)const __ptr64
+?IsExternallyAllocated@?$CUtlMemory@VVMatrix@@H@@QEBA_NXZ	public: bool __cdecl CUtlMemory<class VMatrix,int>::IsExternallyAllocated(void)const __ptr64
+?IsExternallyAllocated@?$CUtlMemory@VVector2D@@H@@QEBA_NXZ	public: bool __cdecl CUtlMemory<class Vector2D,int>::IsExternallyAllocated(void)const __ptr64
+?IsExternallyAllocated@?$CUtlMemory@VVector4D@@H@@QEBA_NXZ	public: bool __cdecl CUtlMemory<class Vector4D,int>::IsExternallyAllocated(void)const __ptr64
+?IsExternallyAllocated@?$CUtlMemory@VVector@@H@@QEBA_NXZ	public: bool __cdecl CUtlMemory<class Vector,int>::IsExternallyAllocated(void)const __ptr64
+?IsExternallyAllocated@?$CUtlMemory@_NH@@QEBA_NXZ	public: bool __cdecl CUtlMemory<bool,int>::IsExternallyAllocated(void)const __ptr64
+?LessFunc@CDmxSerializationDictionary@@CA_NAEBUDmxElementInfo_t@1@0@Z	private: static bool __cdecl CDmxSerializationDictionary::LessFunc(struct CDmxSerializationDictionary::DmxElementInfo_t const & __ptr64,struct CDmxSerializationDictionary::DmxElementInfo_t const & __ptr64)
+?LinkToParent@?$CUtlRBTree@PEBDGP6A_NAEBQEBD0@ZV?$CUtlMemory@U?$UtlRBTreeNode_t@PEBDG@@G@@@@IEAAXGG_N@Z	protected: void __cdecl CUtlRBTree<char const * __ptr64,unsigned short,bool (__cdecl*)(char const * __ptr64 const & __ptr64,char const * __ptr64 const & __ptr64),class CUtlMemory<struct UtlRBTreeNode_t<char const * __ptr64,unsigned short>,unsigned short> >::LinkToParent(unsigned short,unsigned short,bool) __ptr64
+?LinkToParent@?$CUtlRBTree@UDmxElementInfo_t@CDmxSerializationDictionary@@HP6A_NAEBU12@0@ZV?$CUtlMemory@U?$UtlRBTreeNode_t@UDmxElementInfo_t@CDmxSerializationDictionary@@H@@H@@@@IEAAXHH_N@Z	protected: void __cdecl CUtlRBTree<struct CDmxSerializationDictionary::DmxElementInfo_t,int,bool (__cdecl*)(struct CDmxSerializationDictionary::DmxElementInfo_t const & __ptr64,struct CDmxSerializationDictionary::DmxElementInfo_t const & __ptr64),class CUtlMemory<struct UtlRBTreeNode_t<struct CDmxSerializationDictionary::DmxElementInfo_t,int>,int> >::LinkToParent(int,int,bool) __ptr64
+?LockForChanges@CDmxElement@@QEAAX_N@Z	public: void __cdecl CDmxElement::LockForChanges(bool) __ptr64
+?NewNode@?$CUtlRBTree@PEBDGP6A_NAEBQEBD0@ZV?$CUtlMemory@U?$UtlRBTreeNode_t@PEBDG@@G@@@@QEAAGXZ	public: unsigned short __cdecl CUtlRBTree<char const * __ptr64,unsigned short,bool (__cdecl*)(char const * __ptr64 const & __ptr64,char const * __ptr64 const & __ptr64),class CUtlMemory<struct UtlRBTreeNode_t<char const * __ptr64,unsigned short>,unsigned short> >::NewNode(void) __ptr64
+?NewNode@?$CUtlRBTree@UDmxElementInfo_t@CDmxSerializationDictionary@@HP6A_NAEBU12@0@ZV?$CUtlMemory@U?$UtlRBTreeNode_t@UDmxElementInfo_t@CDmxSerializationDictionary@@H@@H@@@@QEAAHXZ	public: int __cdecl CUtlRBTree<struct CDmxSerializationDictionary::DmxElementInfo_t,int,bool (__cdecl*)(struct CDmxSerializationDictionary::DmxElementInfo_t const & __ptr64,struct CDmxSerializationDictionary::DmxElementInfo_t const & __ptr64),class CUtlMemory<struct UtlRBTreeNode_t<struct CDmxSerializationDictionary::DmxElementInfo_t,int>,int> >::NewNode(void) __ptr64
+?NextInorder@?$CUtlRBTree@UDmxElementInfo_t@CDmxSerializationDictionary@@HP6A_NAEBU12@0@ZV?$CUtlMemory@U?$UtlRBTreeNode_t@UDmxElementInfo_t@CDmxSerializationDictionary@@H@@H@@@@QEBAHH@Z	public: int __cdecl CUtlRBTree<struct CDmxSerializationDictionary::DmxElementInfo_t,int,bool (__cdecl*)(struct CDmxSerializationDictionary::DmxElementInfo_t const & __ptr64,struct CDmxSerializationDictionary::DmxElementInfo_t const & __ptr64),class CUtlMemory<struct UtlRBTreeNode_t<struct CDmxSerializationDictionary::DmxElementInfo_t,int>,int> >::NextInorder(int)const __ptr64
+?NextRootElement@CDmxSerializationDictionary@@QEBAHH@Z	public: int __cdecl CDmxSerializationDictionary::NextRootElement(int)const __ptr64
+?Pop@CDmxKeyValues2ErrorStack@@QEAAXXZ	public: void __cdecl CDmxKeyValues2ErrorStack::Pop(void) __ptr64
+?Purge@?$CUtlMemory@EH@@QEAAXXZ	public: void __cdecl CUtlMemory<unsigned char,int>::Purge(void) __ptr64
+?Purge@?$CUtlMemory@HH@@QEAAXXZ	public: void __cdecl CUtlMemory<int,int>::Purge(void) __ptr64
+?Purge@?$CUtlMemory@MH@@QEAAXXZ	public: void __cdecl CUtlMemory<float,int>::Purge(void) __ptr64
+?Purge@?$CUtlMemory@PEAVCDmxAttribute@@H@@QEAAXXZ	public: void __cdecl CUtlMemory<class CDmxAttribute * __ptr64,int>::Purge(void) __ptr64
+?Purge@?$CUtlMemory@PEAVCDmxElement@@H@@QEAAXXZ	public: void __cdecl CUtlMemory<class CDmxElement * __ptr64,int>::Purge(void) __ptr64
+?Purge@?$CUtlMemory@U?$UtlRBTreeNode_t@PEBDG@@G@@QEAAXXZ	public: void __cdecl CUtlMemory<struct UtlRBTreeNode_t<char const * __ptr64,unsigned short>,unsigned short>::Purge(void) __ptr64
+?Purge@?$CUtlMemory@U?$UtlRBTreeNode_t@UDmxElementInfo_t@CDmxSerializationDictionary@@H@@H@@QEAAXXZ	public: void __cdecl CUtlMemory<struct UtlRBTreeNode_t<struct CDmxSerializationDictionary::DmxElementInfo_t,int>,int>::Purge(void) __ptr64
+?Purge@?$CUtlMemory@UAttributeInfo_t@CDmxElementDictionary@@H@@QEAAXXZ	public: void __cdecl CUtlMemory<struct CDmxElementDictionary::AttributeInfo_t,int>::Purge(void) __ptr64
+?Purge@?$CUtlMemory@UDictInfo_t@CDmxElementDictionary@@H@@QEAAXXZ	public: void __cdecl CUtlMemory<struct CDmxElementDictionary::DictInfo_t,int>::Purge(void) __ptr64
+?Purge@?$CUtlMemory@UUniqueId_t@@H@@QEAAXXZ	public: void __cdecl CUtlMemory<struct UniqueId_t,int>::Purge(void) __ptr64
+?Purge@?$CUtlMemory@VCUtlBinaryBlock@@H@@QEAAXXZ	public: void __cdecl CUtlMemory<class CUtlBinaryBlock,int>::Purge(void) __ptr64
+?Purge@?$CUtlMemory@VCUtlString@@H@@QEAAXXZ	public: void __cdecl CUtlMemory<class CUtlString,int>::Purge(void) __ptr64
+?Purge@?$CUtlMemory@VColor@@H@@QEAAXXZ	public: void __cdecl CUtlMemory<class Color,int>::Purge(void) __ptr64
+?Purge@?$CUtlMemory@VQAngle@@H@@QEAAXXZ	public: void __cdecl CUtlMemory<class QAngle,int>::Purge(void) __ptr64
+?Purge@?$CUtlMemory@VQuaternion@@H@@QEAAXXZ	public: void __cdecl CUtlMemory<class Quaternion,int>::Purge(void) __ptr64
+?Purge@?$CUtlMemory@VVMatrix@@H@@QEAAXXZ	public: void __cdecl CUtlMemory<class VMatrix,int>::Purge(void) __ptr64
+?Purge@?$CUtlMemory@VVector2D@@H@@QEAAXXZ	public: void __cdecl CUtlMemory<class Vector2D,int>::Purge(void) __ptr64
+?Purge@?$CUtlMemory@VVector4D@@H@@QEAAXXZ	public: void __cdecl CUtlMemory<class Vector4D,int>::Purge(void) __ptr64
+?Purge@?$CUtlMemory@VVector@@H@@QEAAXXZ	public: void __cdecl CUtlMemory<class Vector,int>::Purge(void) __ptr64
+?Purge@?$CUtlMemory@_NH@@QEAAXXZ	public: void __cdecl CUtlMemory<bool,int>::Purge(void) __ptr64
+?Purge@?$CUtlRBTree@PEBDGP6A_NAEBQEBD0@ZV?$CUtlMemory@U?$UtlRBTreeNode_t@PEBDG@@G@@@@QEAAXXZ	public: void __cdecl CUtlRBTree<char const * __ptr64,unsigned short,bool (__cdecl*)(char const * __ptr64 const & __ptr64,char const * __ptr64 const & __ptr64),class CUtlMemory<struct UtlRBTreeNode_t<char const * __ptr64,unsigned short>,unsigned short> >::Purge(void) __ptr64
+?Purge@?$CUtlRBTree@UDmxElementInfo_t@CDmxSerializationDictionary@@HP6A_NAEBU12@0@ZV?$CUtlMemory@U?$UtlRBTreeNode_t@UDmxElementInfo_t@CDmxSerializationDictionary@@H@@H@@@@QEAAXXZ	public: void __cdecl CUtlRBTree<struct CDmxSerializationDictionary::DmxElementInfo_t,int,bool (__cdecl*)(struct CDmxSerializationDictionary::DmxElementInfo_t const & __ptr64,struct CDmxSerializationDictionary::DmxElementInfo_t const & __ptr64),class CUtlMemory<struct UtlRBTreeNode_t<struct CDmxSerializationDictionary::DmxElementInfo_t,int>,int> >::Purge(void) __ptr64
+?Push@CDmxKeyValues2ErrorStack@@QEAAHVCUtlSymbol@@@Z	public: int __cdecl CDmxKeyValues2ErrorStack::Push(class CUtlSymbol) __ptr64
+?PutChar@CUtlBuffer@@QEAAXD@Z	public: void __cdecl CUtlBuffer::PutChar(char) __ptr64
+?PutInt@CUtlBuffer@@QEAAXH@Z	public: void __cdecl CUtlBuffer::PutInt(int) __ptr64
+?PutShort@CUtlBuffer@@QEAAXF@Z	public: void __cdecl CUtlBuffer::PutShort(short) __ptr64
+?QuickSort@?$CUtlSortVector@PEAVCDmxAttribute@@VCDmxAttributeLess@@V?$CUtlVector@PEAVCDmxAttribute@@V?$CUtlMemory@PEAVCDmxAttribute@@H@@@@@@AEAAXAEAVCDmxAttributeLess@@HH@Z	private: void __cdecl CUtlSortVector<class CDmxAttribute * __ptr64,class CDmxAttributeLess,class CUtlVector<class CDmxAttribute * __ptr64,class CUtlMemory<class CDmxAttribute * __ptr64,int> > >::QuickSort(class CDmxAttributeLess & __ptr64,int,int) __ptr64
+?ReadDMXHeader@@YA_NAEAVCUtlBuffer@@PEADHAEAH1H2@Z	bool __cdecl ReadDMXHeader(class CUtlBuffer & __ptr64,char * __ptr64,int,int & __ptr64,char * __ptr64,int,int & __ptr64)
+?ReadToken@CDmxSerializerKeyValues2@@AEAA?AW4TokenType_t@1@AEAVCUtlBuffer@@0@Z	private: enum CDmxSerializerKeyValues2::TokenType_t __cdecl CDmxSerializerKeyValues2::ReadToken(class CUtlBuffer & __ptr64,class CUtlBuffer & __ptr64) __ptr64
+?RedoSort@?$CUtlSortVector@PEAVCDmxAttribute@@VCDmxAttributeLess@@V?$CUtlVector@PEAVCDmxAttribute@@V?$CUtlMemory@PEAVCDmxAttribute@@H@@@@@@QEAAX_N@Z	public: void __cdecl CUtlSortVector<class CDmxAttribute * __ptr64,class CDmxAttributeLess,class CUtlVector<class CDmxAttribute * __ptr64,class CUtlMemory<class CDmxAttribute * __ptr64,int> > >::RedoSort(bool) __ptr64
+?Remove@?$CUtlSortVector@PEAVCDmxAttribute@@VCDmxAttributeLess@@V?$CUtlVector@PEAVCDmxAttribute@@V?$CUtlMemory@PEAVCDmxAttribute@@H@@@@@@QEAAXH@Z	public: void __cdecl CUtlSortVector<class CDmxAttribute * __ptr64,class CDmxAttributeLess,class CUtlVector<class CDmxAttribute * __ptr64,class CUtlMemory<class CDmxAttribute * __ptr64,int> > >::Remove(int) __ptr64
+?Remove@?$CUtlVector@PEAVCDmxAttribute@@V?$CUtlMemory@PEAVCDmxAttribute@@H@@@@QEAAXH@Z	public: void __cdecl CUtlVector<class CDmxAttribute * __ptr64,class CUtlMemory<class CDmxAttribute * __ptr64,int> >::Remove(int) __ptr64
+?RemoveAll@?$CUtlRBTree@PEBDGP6A_NAEBQEBD0@ZV?$CUtlMemory@U?$UtlRBTreeNode_t@PEBDG@@G@@@@QEAAXXZ	public: void __cdecl CUtlRBTree<char const * __ptr64,unsigned short,bool (__cdecl*)(char const * __ptr64 const & __ptr64,char const * __ptr64 const & __ptr64),class CUtlMemory<struct UtlRBTreeNode_t<char const * __ptr64,unsigned short>,unsigned short> >::RemoveAll(void) __ptr64
+?RemoveAll@?$CUtlRBTree@UDmxElementInfo_t@CDmxSerializationDictionary@@HP6A_NAEBU12@0@ZV?$CUtlMemory@U?$UtlRBTreeNode_t@UDmxElementInfo_t@CDmxSerializationDictionary@@H@@H@@@@QEAAXXZ	public: void __cdecl CUtlRBTree<struct CDmxSerializationDictionary::DmxElementInfo_t,int,bool (__cdecl*)(struct CDmxSerializationDictionary::DmxElementInfo_t const & __ptr64,struct CDmxSerializationDictionary::DmxElementInfo_t const & __ptr64),class CUtlMemory<struct UtlRBTreeNode_t<struct CDmxSerializationDictionary::DmxElementInfo_t,int>,int> >::RemoveAll(void) __ptr64
+?RemoveAll@?$CUtlVector@HV?$CUtlMemory@HH@@@@QEAAXXZ	public: void __cdecl CUtlVector<int,class CUtlMemory<int,int> >::RemoveAll(void) __ptr64
+?RemoveAll@?$CUtlVector@MV?$CUtlMemory@MH@@@@QEAAXXZ	public: void __cdecl CUtlVector<float,class CUtlMemory<float,int> >::RemoveAll(void) __ptr64
+?RemoveAll@?$CUtlVector@PEAVCDmxAttribute@@V?$CUtlMemory@PEAVCDmxAttribute@@H@@@@QEAAXXZ	public: void __cdecl CUtlVector<class CDmxAttribute * __ptr64,class CUtlMemory<class CDmxAttribute * __ptr64,int> >::RemoveAll(void) __ptr64
+?RemoveAll@?$CUtlVector@PEAVCDmxElement@@V?$CUtlMemory@PEAVCDmxElement@@H@@@@QEAAXXZ	public: void __cdecl CUtlVector<class CDmxElement * __ptr64,class CUtlMemory<class CDmxElement * __ptr64,int> >::RemoveAll(void) __ptr64
+?RemoveAll@?$CUtlVector@UAttributeInfo_t@CDmxElementDictionary@@V?$CUtlMemory@UAttributeInfo_t@CDmxElementDictionary@@H@@@@QEAAXXZ	public: void __cdecl CUtlVector<struct CDmxElementDictionary::AttributeInfo_t,class CUtlMemory<struct CDmxElementDictionary::AttributeInfo_t,int> >::RemoveAll(void) __ptr64
+?RemoveAll@?$CUtlVector@UDictInfo_t@CDmxElementDictionary@@V?$CUtlMemory@UDictInfo_t@CDmxElementDictionary@@H@@@@QEAAXXZ	public: void __cdecl CUtlVector<struct CDmxElementDictionary::DictInfo_t,class CUtlMemory<struct CDmxElementDictionary::DictInfo_t,int> >::RemoveAll(void) __ptr64
+?RemoveAll@?$CUtlVector@UUniqueId_t@@V?$CUtlMemory@UUniqueId_t@@H@@@@QEAAXXZ	public: void __cdecl CUtlVector<struct UniqueId_t,class CUtlMemory<struct UniqueId_t,int> >::RemoveAll(void) __ptr64
+?RemoveAll@?$CUtlVector@VCUtlBinaryBlock@@V?$CUtlMemory@VCUtlBinaryBlock@@H@@@@QEAAXXZ	public: void __cdecl CUtlVector<class CUtlBinaryBlock,class CUtlMemory<class CUtlBinaryBlock,int> >::RemoveAll(void) __ptr64
+?RemoveAll@?$CUtlVector@VCUtlString@@V?$CUtlMemory@VCUtlString@@H@@@@QEAAXXZ	public: void __cdecl CUtlVector<class CUtlString,class CUtlMemory<class CUtlString,int> >::RemoveAll(void) __ptr64
+?RemoveAll@?$CUtlVector@VColor@@V?$CUtlMemory@VColor@@H@@@@QEAAXXZ	public: void __cdecl CUtlVector<class Color,class CUtlMemory<class Color,int> >::RemoveAll(void) __ptr64
+?RemoveAll@?$CUtlVector@VQAngle@@V?$CUtlMemory@VQAngle@@H@@@@QEAAXXZ	public: void __cdecl CUtlVector<class QAngle,class CUtlMemory<class QAngle,int> >::RemoveAll(void) __ptr64
+?RemoveAll@?$CUtlVector@VQuaternion@@V?$CUtlMemory@VQuaternion@@H@@@@QEAAXXZ	public: void __cdecl CUtlVector<class Quaternion,class CUtlMemory<class Quaternion,int> >::RemoveAll(void) __ptr64
+?RemoveAll@?$CUtlVector@VVMatrix@@V?$CUtlMemory@VVMatrix@@H@@@@QEAAXXZ	public: void __cdecl CUtlVector<class VMatrix,class CUtlMemory<class VMatrix,int> >::RemoveAll(void) __ptr64
+?RemoveAll@?$CUtlVector@VVector2D@@V?$CUtlMemory@VVector2D@@H@@@@QEAAXXZ	public: void __cdecl CUtlVector<class Vector2D,class CUtlMemory<class Vector2D,int> >::RemoveAll(void) __ptr64
+?RemoveAll@?$CUtlVector@VVector4D@@V?$CUtlMemory@VVector4D@@H@@@@QEAAXXZ	public: void __cdecl CUtlVector<class Vector4D,class CUtlMemory<class Vector4D,int> >::RemoveAll(void) __ptr64
+?RemoveAll@?$CUtlVector@VVector@@V?$CUtlMemory@VVector@@H@@@@QEAAXXZ	public: void __cdecl CUtlVector<class Vector,class CUtlMemory<class Vector,int> >::RemoveAll(void) __ptr64
+?RemoveAll@?$CUtlVector@_NV?$CUtlMemory@_NH@@@@QEAAXXZ	public: void __cdecl CUtlVector<bool,class CUtlMemory<bool,int> >::RemoveAll(void) __ptr64
+?RemoveAllAttributes@CDmxElement@@QEAAXXZ	public: void __cdecl CDmxElement::RemoveAllAttributes(void) __ptr64
+?RemoveAllElementsRecursive@CDmxElement@@AEAAXXZ	private: void __cdecl CDmxElement::RemoveAllElementsRecursive(void) __ptr64
+?RemoveAttribute@CDmxElement@@QEAAXPEBD@Z	public: void __cdecl CDmxElement::RemoveAttribute(char const * __ptr64) __ptr64
+?RemoveAttributeByPtr@CDmxElement@@QEAAXPEAVCDmxAttribute@@@Z	public: void __cdecl CDmxElement::RemoveAttributeByPtr(class CDmxAttribute * __ptr64) __ptr64
+?RenameAttribute@CDmxElement@@QEAAXPEBD0@Z	public: void __cdecl CDmxElement::RenameAttribute(char const * __ptr64,char const * __ptr64) __ptr64
+?ReportError@CDmxKeyValues2ErrorStack@@QEAAXPEBDZZ	public: void __cdecl CDmxKeyValues2ErrorStack::ReportError(char const * __ptr64,...) __ptr64
+?Reset@CDmxKeyValues2ErrorStack@@QEAAXHVCUtlSymbol@@@Z	public: void __cdecl CDmxKeyValues2ErrorStack::Reset(int,class CUtlSymbol) __ptr64
+?Resort@CDmxElement@@AEBAXXZ	private: void __cdecl CDmxElement::Resort(void)const __ptr64
+?RootElementCount@CDmxSerializationDictionary@@QEBAHXZ	public: int __cdecl CDmxSerializationDictionary::RootElementCount(void)const __ptr64
+?RotateLeft@?$CUtlRBTree@PEBDGP6A_NAEBQEBD0@ZV?$CUtlMemory@U?$UtlRBTreeNode_t@PEBDG@@G@@@@IEAAXG@Z	protected: void __cdecl CUtlRBTree<char const * __ptr64,unsigned short,bool (__cdecl*)(char const * __ptr64 const & __ptr64,char const * __ptr64 const & __ptr64),class CUtlMemory<struct UtlRBTreeNode_t<char const * __ptr64,unsigned short>,unsigned short> >::RotateLeft(unsigned short) __ptr64
+?RotateLeft@?$CUtlRBTree@UDmxElementInfo_t@CDmxSerializationDictionary@@HP6A_NAEBU12@0@ZV?$CUtlMemory@U?$UtlRBTreeNode_t@UDmxElementInfo_t@CDmxSerializationDictionary@@H@@H@@@@IEAAXH@Z	protected: void __cdecl CUtlRBTree<struct CDmxSerializationDictionary::DmxElementInfo_t,int,bool (__cdecl*)(struct CDmxSerializationDictionary::DmxElementInfo_t const & __ptr64,struct CDmxSerializationDictionary::DmxElementInfo_t const & __ptr64),class CUtlMemory<struct UtlRBTreeNode_t<struct CDmxSerializationDictionary::DmxElementInfo_t,int>,int> >::RotateLeft(int) __ptr64
+?RotateRight@?$CUtlRBTree@PEBDGP6A_NAEBQEBD0@ZV?$CUtlMemory@U?$UtlRBTreeNode_t@PEBDG@@G@@@@IEAAXG@Z	protected: void __cdecl CUtlRBTree<char const * __ptr64,unsigned short,bool (__cdecl*)(char const * __ptr64 const & __ptr64,char const * __ptr64 const & __ptr64),class CUtlMemory<struct UtlRBTreeNode_t<char const * __ptr64,unsigned short>,unsigned short> >::RotateRight(unsigned short) __ptr64
+?RotateRight@?$CUtlRBTree@UDmxElementInfo_t@CDmxSerializationDictionary@@HP6A_NAEBU12@0@ZV?$CUtlMemory@U?$UtlRBTreeNode_t@UDmxElementInfo_t@CDmxSerializationDictionary@@H@@H@@@@IEAAXH@Z	protected: void __cdecl CUtlRBTree<struct CDmxSerializationDictionary::DmxElementInfo_t,int,bool (__cdecl*)(struct CDmxSerializationDictionary::DmxElementInfo_t const & __ptr64,struct CDmxSerializationDictionary::DmxElementInfo_t const & __ptr64),class CUtlMemory<struct UtlRBTreeNode_t<struct CDmxSerializationDictionary::DmxElementInfo_t,int>,int> >::RotateRight(int) __ptr64
+?SaveElement@CDmxSerializer@@AEAA_NAEAVCUtlBuffer@@AEAVCDmxSerializationDictionary@@AEAV?$CUtlRBTree@PEBDGP6A_NAEBQEBD0@ZV?$CUtlMemory@U?$UtlRBTreeNode_t@PEBDG@@G@@@@PEAVCDmxElement@@@Z	private: bool __cdecl CDmxSerializer::SaveElement(class CUtlBuffer & __ptr64,class CDmxSerializationDictionary & __ptr64,class CUtlRBTree<char const * __ptr64,unsigned short,bool (__cdecl*)(char const * __ptr64 const & __ptr64,char const * __ptr64 const & __ptr64),class CUtlMemory<struct UtlRBTreeNode_t<char const * __ptr64,unsigned short>,unsigned short> > & __ptr64,class CDmxElement * __ptr64) __ptr64
+?SaveElement@CDmxSerializerKeyValues2@@AEAA_NAEAVCUtlBuffer@@AEAVCDmxSerializationDictionary@@PEAVCDmxElement@@_N@Z	private: bool __cdecl CDmxSerializerKeyValues2::SaveElement(class CUtlBuffer & __ptr64,class CDmxSerializationDictionary & __ptr64,class CDmxElement * __ptr64,bool) __ptr64
+?SaveElementDict@CDmxSerializer@@AEAA_NAEAVCUtlBuffer@@AEAV?$CUtlRBTree@PEBDGP6A_NAEBQEBD0@ZV?$CUtlMemory@U?$UtlRBTreeNode_t@PEBDG@@G@@@@PEAVCDmxElement@@@Z	private: bool __cdecl CDmxSerializer::SaveElementDict(class CUtlBuffer & __ptr64,class CUtlRBTree<char const * __ptr64,unsigned short,bool (__cdecl*)(char const * __ptr64 const & __ptr64,char const * __ptr64 const & __ptr64),class CUtlMemory<struct UtlRBTreeNode_t<char const * __ptr64,unsigned short>,unsigned short> > & __ptr64,class CDmxElement * __ptr64) __ptr64
+?Serialize@CDmxAttribute@@QEBA_NAEAVCUtlBuffer@@@Z	public: bool __cdecl CDmxAttribute::Serialize(class CUtlBuffer & __ptr64)const __ptr64
+?Serialize@CDmxSerializer@@QEAA_NAEAVCUtlBuffer@@PEAVCDmxElement@@PEBD@Z	public: bool __cdecl CDmxSerializer::Serialize(class CUtlBuffer & __ptr64,class CDmxElement * __ptr64,char const * __ptr64) __ptr64
+?Serialize@CDmxSerializerKeyValues2@@QEAA_NAEAVCUtlBuffer@@PEAVCDmxElement@@PEBD@Z	public: bool __cdecl CDmxSerializerKeyValues2::Serialize(class CUtlBuffer & __ptr64,class CDmxElement * __ptr64,char const * __ptr64) __ptr64
+?SerializeArrayAttribute@CDmxSerializerKeyValues2@@AEAAXAEAVCUtlBuffer@@PEAVCDmxAttribute@@@Z	private: void __cdecl CDmxSerializerKeyValues2::SerializeArrayAttribute(class CUtlBuffer & __ptr64,class CDmxAttribute * __ptr64) __ptr64
+?SerializeAttributes@CDmxSerializerKeyValues2@@AEAA_NAEAVCUtlBuffer@@AEAVCDmxSerializationDictionary@@PEAVCDmxElement@@@Z	private: bool __cdecl CDmxSerializerKeyValues2::SerializeAttributes(class CUtlBuffer & __ptr64,class CDmxSerializationDictionary & __ptr64,class CDmxElement * __ptr64) __ptr64
+?SerializeDMX@@YA_NAEAVCUtlBuffer@@PEAVCDmxElement@@PEBD@Z	bool __cdecl SerializeDMX(class CUtlBuffer & __ptr64,class CDmxElement * __ptr64,char const * __ptr64)
+?SerializeDMX@@YA_NPEBD0_NPEAVCDmxElement@@@Z	bool __cdecl SerializeDMX(char const * __ptr64,char const * __ptr64,bool,class CDmxElement * __ptr64)
+?SerializeElement@CDmxAttribute@@QEBA_NHAEAVCUtlBuffer@@@Z	public: bool __cdecl CDmxAttribute::SerializeElement(int,class CUtlBuffer & __ptr64)const __ptr64
+?SerializeElementArrayAttribute@CDmxSerializer@@AEAAXAEAVCUtlBuffer@@AEAVCDmxSerializationDictionary@@PEAVCDmxAttribute@@@Z	private: void __cdecl CDmxSerializer::SerializeElementArrayAttribute(class CUtlBuffer & __ptr64,class CDmxSerializationDictionary & __ptr64,class CDmxAttribute * __ptr64) __ptr64
+?SerializeElementArrayAttribute@CDmxSerializerKeyValues2@@AEAAXAEAVCUtlBuffer@@AEAVCDmxSerializationDictionary@@PEAVCDmxAttribute@@@Z	private: void __cdecl CDmxSerializerKeyValues2::SerializeElementArrayAttribute(class CUtlBuffer & __ptr64,class CDmxSerializationDictionary & __ptr64,class CDmxAttribute * __ptr64) __ptr64
+?SerializeElementAttribute@CDmxSerializer@@AEAAXAEAVCUtlBuffer@@AEAVCDmxSerializationDictionary@@PEAVCDmxAttribute@@@Z	private: void __cdecl CDmxSerializer::SerializeElementAttribute(class CUtlBuffer & __ptr64,class CDmxSerializationDictionary & __ptr64,class CDmxAttribute * __ptr64) __ptr64
+?SerializeElementAttribute@CDmxSerializerKeyValues2@@AEAAXAEAVCUtlBuffer@@AEAVCDmxSerializationDictionary@@PEAVCDmxAttribute@@@Z	private: void __cdecl CDmxSerializerKeyValues2::SerializeElementAttribute(class CUtlBuffer & __ptr64,class CDmxSerializationDictionary & __ptr64,class CDmxAttribute * __ptr64) __ptr64
+?SerializeElementIndex@CDmxSerializer@@AEAAXAEAVCUtlBuffer@@AEAVCDmxSerializationDictionary@@PEAVCDmxElement@@@Z	private: void __cdecl CDmxSerializer::SerializeElementIndex(class CUtlBuffer & __ptr64,class CDmxSerializationDictionary & __ptr64,class CDmxElement * __ptr64) __ptr64
+?SerializeTextDMX@@YA_NPEBDAEAVCUtlBuffer@@PEAVCDmxElement@@@Z	bool __cdecl SerializeTextDMX(char const * __ptr64,class CUtlBuffer & __ptr64,class CDmxElement * __ptr64)
+?SerializesOnMultipleLines@CDmxAttribute@@QEBA_NXZ	public: bool __cdecl CDmxAttribute::SerializesOnMultipleLines(void)const __ptr64
+?SetCurrentLine@CDmxKeyValues2ErrorStack@@QEAAXH@Z	public: void __cdecl CDmxKeyValues2ErrorStack::SetCurrentLine(int) __ptr64
+?SetDefaultValue@?$CDmAttributeInfo@V?$CUtlVector@VCUtlString@@V?$CUtlMemory@VCUtlString@@H@@@@@@SAXAEAV?$CUtlVector@VCUtlString@@V?$CUtlMemory@VCUtlString@@H@@@@@Z	public: static void __cdecl CDmAttributeInfo<class CUtlVector<class CUtlString,class CUtlMemory<class CUtlString,int> > >::SetDefaultValue(class CUtlVector<class CUtlString,class CUtlMemory<class CUtlString,int> > & __ptr64)
+?SetElementId@CDmxElementDictionary@@QEAAXHAEBUUniqueId_t@@@Z	public: void __cdecl CDmxElementDictionary::SetElementId(int,struct UniqueId_t const & __ptr64) __ptr64
+?SetFilename@CDmxKeyValues2ErrorStack@@QEAAXPEBD@Z	public: void __cdecl CDmxKeyValues2ErrorStack::SetFilename(char const * __ptr64) __ptr64
+?SetId@CDmxElement@@AEAAXAEBUUniqueId_t@@@Z	private: void __cdecl CDmxElement::SetId(struct UniqueId_t const & __ptr64) __ptr64
+?SetName@CDmxAttribute@@QEAAXPEBD@Z	public: void __cdecl CDmxAttribute::SetName(char const * __ptr64) __ptr64
+?SetToDefaultValue@CDmxAttribute@@QEAAXXZ	public: void __cdecl CDmxAttribute::SetToDefaultValue(void) __ptr64
+?SetValue@CDmxAttribute@@AEAAXW4DmAttributeType_t@@PEBXH@Z	private: void __cdecl CDmxAttribute::SetValue(enum DmAttributeType_t,void const * __ptr64,int) __ptr64
+?SetValue@CDmxAttribute@@QEAAXPEBD@Z	public: void __cdecl CDmxAttribute::SetValue(char const * __ptr64) __ptr64
+?SetValue@CDmxAttribute@@QEAAXPEBV1@@Z	public: void __cdecl CDmxAttribute::SetValue(class CDmxAttribute const * __ptr64) __ptr64
+?SetValue@CDmxAttribute@@QEAAXPEBX_K@Z	public: void __cdecl CDmxAttribute::SetValue(void const * __ptr64,unsigned __int64) __ptr64
+?SetValueFromString@CDmxAttribute@@QEAAXPEBD@Z	public: void __cdecl CDmxAttribute::SetValueFromString(char const * __ptr64) __ptr64
+?ShiftElementsLeft@?$CUtlVector@PEAVCDmxAttribute@@V?$CUtlMemory@PEAVCDmxAttribute@@H@@@@IEAAXHH@Z	protected: void __cdecl CUtlVector<class CDmxAttribute * __ptr64,class CUtlMemory<class CDmxAttribute * __ptr64,int> >::ShiftElementsLeft(int,int) __ptr64
+?ShiftElementsRight@?$CUtlVector@HV?$CUtlMemory@HH@@@@IEAAXHH@Z	protected: void __cdecl CUtlVector<int,class CUtlMemory<int,int> >::ShiftElementsRight(int,int) __ptr64
+?ShiftElementsRight@?$CUtlVector@MV?$CUtlMemory@MH@@@@IEAAXHH@Z	protected: void __cdecl CUtlVector<float,class CUtlMemory<float,int> >::ShiftElementsRight(int,int) __ptr64
+?ShiftElementsRight@?$CUtlVector@PEAVCDmxAttribute@@V?$CUtlMemory@PEAVCDmxAttribute@@H@@@@IEAAXHH@Z	protected: void __cdecl CUtlVector<class CDmxAttribute * __ptr64,class CUtlMemory<class CDmxAttribute * __ptr64,int> >::ShiftElementsRight(int,int) __ptr64
+?ShiftElementsRight@?$CUtlVector@PEAVCDmxElement@@V?$CUtlMemory@PEAVCDmxElement@@H@@@@IEAAXHH@Z	protected: void __cdecl CUtlVector<class CDmxElement * __ptr64,class CUtlMemory<class CDmxElement * __ptr64,int> >::ShiftElementsRight(int,int) __ptr64
+?ShiftElementsRight@?$CUtlVector@UAttributeInfo_t@CDmxElementDictionary@@V?$CUtlMemory@UAttributeInfo_t@CDmxElementDictionary@@H@@@@IEAAXHH@Z	protected: void __cdecl CUtlVector<struct CDmxElementDictionary::AttributeInfo_t,class CUtlMemory<struct CDmxElementDictionary::AttributeInfo_t,int> >::ShiftElementsRight(int,int) __ptr64
+?ShiftElementsRight@?$CUtlVector@UDictInfo_t@CDmxElementDictionary@@V?$CUtlMemory@UDictInfo_t@CDmxElementDictionary@@H@@@@IEAAXHH@Z	protected: void __cdecl CUtlVector<struct CDmxElementDictionary::DictInfo_t,class CUtlMemory<struct CDmxElementDictionary::DictInfo_t,int> >::ShiftElementsRight(int,int) __ptr64
+?ShiftElementsRight@?$CUtlVector@UUniqueId_t@@V?$CUtlMemory@UUniqueId_t@@H@@@@IEAAXHH@Z	protected: void __cdecl CUtlVector<struct UniqueId_t,class CUtlMemory<struct UniqueId_t,int> >::ShiftElementsRight(int,int) __ptr64
+?ShiftElementsRight@?$CUtlVector@VCUtlBinaryBlock@@V?$CUtlMemory@VCUtlBinaryBlock@@H@@@@IEAAXHH@Z	protected: void __cdecl CUtlVector<class CUtlBinaryBlock,class CUtlMemory<class CUtlBinaryBlock,int> >::ShiftElementsRight(int,int) __ptr64
+?ShiftElementsRight@?$CUtlVector@VCUtlString@@V?$CUtlMemory@VCUtlString@@H@@@@IEAAXHH@Z	protected: void __cdecl CUtlVector<class CUtlString,class CUtlMemory<class CUtlString,int> >::ShiftElementsRight(int,int) __ptr64
+?ShiftElementsRight@?$CUtlVector@VColor@@V?$CUtlMemory@VColor@@H@@@@IEAAXHH@Z	protected: void __cdecl CUtlVector<class Color,class CUtlMemory<class Color,int> >::ShiftElementsRight(int,int) __ptr64
+?ShiftElementsRight@?$CUtlVector@VQAngle@@V?$CUtlMemory@VQAngle@@H@@@@IEAAXHH@Z	protected: void __cdecl CUtlVector<class QAngle,class CUtlMemory<class QAngle,int> >::ShiftElementsRight(int,int) __ptr64
+?ShiftElementsRight@?$CUtlVector@VQuaternion@@V?$CUtlMemory@VQuaternion@@H@@@@IEAAXHH@Z	protected: void __cdecl CUtlVector<class Quaternion,class CUtlMemory<class Quaternion,int> >::ShiftElementsRight(int,int) __ptr64
+?ShiftElementsRight@?$CUtlVector@VVMatrix@@V?$CUtlMemory@VVMatrix@@H@@@@IEAAXHH@Z	protected: void __cdecl CUtlVector<class VMatrix,class CUtlMemory<class VMatrix,int> >::ShiftElementsRight(int,int) __ptr64
+?ShiftElementsRight@?$CUtlVector@VVector2D@@V?$CUtlMemory@VVector2D@@H@@@@IEAAXHH@Z	protected: void __cdecl CUtlVector<class Vector2D,class CUtlMemory<class Vector2D,int> >::ShiftElementsRight(int,int) __ptr64
+?ShiftElementsRight@?$CUtlVector@VVector4D@@V?$CUtlMemory@VVector4D@@H@@@@IEAAXHH@Z	protected: void __cdecl CUtlVector<class Vector4D,class CUtlMemory<class Vector4D,int> >::ShiftElementsRight(int,int) __ptr64
+?ShiftElementsRight@?$CUtlVector@VVector@@V?$CUtlMemory@VVector@@H@@@@IEAAXHH@Z	protected: void __cdecl CUtlVector<class Vector,class CUtlMemory<class Vector,int> >::ShiftElementsRight(int,int) __ptr64
+?ShiftElementsRight@?$CUtlVector@_NV?$CUtlMemory@_NH@@@@IEAAXHH@Z	protected: void __cdecl CUtlVector<bool,class CUtlMemory<bool,int> >::ShiftElementsRight(int,int) __ptr64
+?ShouldInlineElement@CDmxSerializationDictionary@@QEAA_NPEAVCDmxElement@@@Z	public: bool __cdecl CDmxSerializationDictionary::ShouldInlineElement(class CDmxElement * __ptr64) __ptr64
+?ShouldWriteAttribute@CDmxSerializer@@AEAA_NPEBDPEAVCDmxAttribute@@@Z	private: bool __cdecl CDmxSerializer::ShouldWriteAttribute(char const * __ptr64,class CDmxAttribute * __ptr64) __ptr64
+?UnpackIntoStructure@CDmxElement@@QEBAXPEAX_KPEBUDmxElementUnpackStructure_t@@@Z	public: void __cdecl CDmxElement::UnpackIntoStructure(void * __ptr64,unsigned __int64,struct DmxElementUnpackStructure_t const * __ptr64)const __ptr64
+?Unserialize@CDmxAttribute@@QEAA_NW4DmAttributeType_t@@AEAVCUtlBuffer@@@Z	public: bool __cdecl CDmxAttribute::Unserialize(enum DmAttributeType_t,class CUtlBuffer & __ptr64) __ptr64
+?Unserialize@CDmxSerializer@@QEAA_NAEAVCUtlBuffer@@HPEAPEAVCDmxElement@@@Z	public: bool __cdecl CDmxSerializer::Unserialize(class CUtlBuffer & __ptr64,int,class CDmxElement * __ptr64 * __ptr64) __ptr64
+?Unserialize@CDmxSerializerKeyValues2@@QEAA_NPEBDAEAVCUtlBuffer@@PEAPEAVCDmxElement@@@Z	public: bool __cdecl CDmxSerializerKeyValues2::Unserialize(char const * __ptr64,class CUtlBuffer & __ptr64,class CDmxElement * __ptr64 * __ptr64) __ptr64
+?UnserializeArrayAttribute@CDmxSerializerKeyValues2@@AEAA_NAEAVCUtlBuffer@@HPEBDW4DmAttributeType_t@@@Z	private: bool __cdecl CDmxSerializerKeyValues2::UnserializeArrayAttribute(class CUtlBuffer & __ptr64,int,char const * __ptr64,enum DmAttributeType_t) __ptr64
+?UnserializeAttribute@CDmxSerializerKeyValues2@@AEAA_NAEAVCUtlBuffer@@HPEBDW4DmAttributeType_t@@@Z	private: bool __cdecl CDmxSerializerKeyValues2::UnserializeAttribute(class CUtlBuffer & __ptr64,int,char const * __ptr64,enum DmAttributeType_t) __ptr64
+?UnserializeAttributeValueFromToken@CDmxSerializerKeyValues2@@AEAA_NPEAVCDmxAttribute@@W4DmAttributeType_t@@AEAVCUtlBuffer@@@Z	private: bool __cdecl CDmxSerializerKeyValues2::UnserializeAttributeValueFromToken(class CDmxAttribute * __ptr64,enum DmAttributeType_t,class CUtlBuffer & __ptr64) __ptr64
+?UnserializeAttributes@CDmxSerializer@@AEAA_NAEAVCUtlBuffer@@PEAVCDmxElement@@AEAV?$CUtlVector@PEAVCDmxElement@@V?$CUtlMemory@PEAVCDmxElement@@H@@@@HPEAHPEAD@Z	private: bool __cdecl CDmxSerializer::UnserializeAttributes(class CUtlBuffer & __ptr64,class CDmxElement * __ptr64,class CUtlVector<class CDmxElement * __ptr64,class CUtlMemory<class CDmxElement * __ptr64,int> > & __ptr64,int,int * __ptr64,char * __ptr64) __ptr64
+?UnserializeDMX@@YA_NAEAVCUtlBuffer@@PEAPEAVCDmxElement@@PEBD@Z	bool __cdecl UnserializeDMX(class CUtlBuffer & __ptr64,class CDmxElement * __ptr64 * __ptr64,char const * __ptr64)
+?UnserializeDMX@@YA_NPEBD0_NPEAPEAVCDmxElement@@@Z	bool __cdecl UnserializeDMX(char const * __ptr64,char const * __ptr64,bool,class CDmxElement * __ptr64 * __ptr64)
+?UnserializeElement@CDmxAttribute@@QEAA_NW4DmAttributeType_t@@AEAVCUtlBuffer@@@Z	public: bool __cdecl CDmxAttribute::UnserializeElement(enum DmAttributeType_t,class CUtlBuffer & __ptr64) __ptr64
+?UnserializeElement@CDmxSerializerKeyValues2@@AEAA_NAEAVCUtlBuffer@@PEAH@Z	private: bool __cdecl CDmxSerializerKeyValues2::UnserializeElement(class CUtlBuffer & __ptr64,int * __ptr64) __ptr64
+?UnserializeElement@CDmxSerializerKeyValues2@@AEAA_NAEAVCUtlBuffer@@PEBDPEAH@Z	private: bool __cdecl CDmxSerializerKeyValues2::UnserializeElement(class CUtlBuffer & __ptr64,char const * __ptr64,int * __ptr64) __ptr64
+?UnserializeElementArrayAttribute@CDmxSerializer@@AEAAXAEAVCUtlBuffer@@PEAVCDmxAttribute@@AEAV?$CUtlVector@PEAVCDmxElement@@V?$CUtlMemory@PEAVCDmxElement@@H@@@@@Z	private: void __cdecl CDmxSerializer::UnserializeElementArrayAttribute(class CUtlBuffer & __ptr64,class CDmxAttribute * __ptr64,class CUtlVector<class CDmxElement * __ptr64,class CUtlMemory<class CDmxElement * __ptr64,int> > & __ptr64) __ptr64
+?UnserializeElementArrayAttribute@CDmxSerializerKeyValues2@@AEAA_NAEAVCUtlBuffer@@HPEBD@Z	private: bool __cdecl CDmxSerializerKeyValues2::UnserializeElementArrayAttribute(class CUtlBuffer & __ptr64,int,char const * __ptr64) __ptr64
+?UnserializeElementAttribute@CDmxSerializer@@AEAAXAEAVCUtlBuffer@@PEAVCDmxAttribute@@AEAV?$CUtlVector@PEAVCDmxElement@@V?$CUtlMemory@PEAVCDmxElement@@H@@@@@Z	private: void __cdecl CDmxSerializer::UnserializeElementAttribute(class CUtlBuffer & __ptr64,class CDmxAttribute * __ptr64,class CUtlVector<class CDmxElement * __ptr64,class CUtlMemory<class CDmxElement * __ptr64,int> > & __ptr64) __ptr64
+?UnserializeElementAttribute@CDmxSerializerKeyValues2@@AEAA_NAEAVCUtlBuffer@@HPEBD1@Z	private: bool __cdecl CDmxSerializerKeyValues2::UnserializeElementAttribute(class CUtlBuffer & __ptr64,int,char const * __ptr64,char const * __ptr64) __ptr64
+?UnserializeElementIndex@CDmxSerializer@@AEAAPEAVCDmxElement@@AEAVCUtlBuffer@@AEAV?$CUtlVector@PEAVCDmxElement@@V?$CUtlMemory@PEAVCDmxElement@@H@@@@@Z	private: class CDmxElement * __ptr64 __cdecl CDmxSerializer::UnserializeElementIndex(class CUtlBuffer & __ptr64,class CUtlVector<class CDmxElement * __ptr64,class CUtlMemory<class CDmxElement * __ptr64,int> > & __ptr64) __ptr64
+?UnserializeTextDMX@@YA_NPEBDAEAVCUtlBuffer@@PEAPEAVCDmxElement@@@Z	bool __cdecl UnserializeTextDMX(char const * __ptr64,class CUtlBuffer & __ptr64,class CDmxElement * __ptr64 * __ptr64)
+?_OptionsStorage@?1??__local_stdio_scanf_options@@9@4_KA	unsigned __int64 `__local_stdio_scanf_options'::`2'::_OptionsStorage
+?__empty_global_delete@@YAXPEAX@Z	void __cdecl __empty_global_delete(void * __ptr64)
+?__empty_global_delete@@YAXPEAX_K@Z	void __cdecl __empty_global_delete(void * __ptr64,unsigned __int64)
+?defaultArray@?1???$GetArray@PEAVCDmxElement@@@CDmxAttribute@@QEBAAEBV?$CUtlVector@PEAVCDmxElement@@V?$CUtlMemory@PEAVCDmxElement@@H@@@@XZ@4V2@A	class CUtlVector<class CDmxElement * __ptr64,class CUtlMemory<class CDmxElement * __ptr64,int> > `public: class CUtlVector<class CDmxElement * __ptr64,class CUtlMemory<class CDmxElement * __ptr64,int> > const & __ptr64 __cdecl CDmxAttribute::GetArray<class CDmxElement * __ptr64>(void)const __ptr64'::`2'::defaultArray
+?defaultValue@?1???$GetValue@PEAVCDmxElement@@@CDmxAttribute@@QEBAAEBQEAVCDmxElement@@XZ@4PEAV2@EA	class CDmxElement * __ptr64 __ptr64 `public: class CDmxElement * __ptr64 const & __ptr64 __cdecl CDmxAttribute::GetValue<class CDmxElement * __ptr64>(void)const __ptr64'::`2'::defaultValue
+?defaultValue@?1???$GetValue@VCUtlString@@@CDmxAttribute@@QEBAAEBVCUtlString@@XZ@4V2@A	class CUtlString `public: class CUtlString const & __ptr64 __cdecl CDmxAttribute::GetValue<class CUtlString>(void)const __ptr64'::`2'::defaultValue
+?defaultValue@?1???$GetValue@VCUtlString@@@CDmxElement@@QEBAAEBVCUtlString@@PEBD@Z@4V2@A	class CUtlString `public: class CUtlString const & __ptr64 __cdecl CDmxElement::GetValue<class CUtlString>(char const * __ptr64)const __ptr64'::`2'::defaultValue
+?dmxloader_lib_is_a_release_build@@3HA	int dmxloader_lib_is_a_release_build
+?g_pAttributeTypeName@@3PAPEBDA	char const * __ptr64 * g_pAttributeTypeName
+?m_ErrorSymbolTable@CDmxKeyValues2ErrorStack@@0VCUtlSymbolTable@@A	private: static class CUtlSymbolTable CDmxKeyValues2ErrorStack::m_ErrorSymbolTable
+?s_AttributeNameSymbols@CDmxAttribute@@0VCUtlSymbolTableMT@@A	private: static class CUtlSymbolTableMT CDmxAttribute::s_AttributeNameSymbols
+?s_DMXAllocator@@3VCMemoryStack@@A	class CMemoryStack s_DMXAllocator
+?s_TypeSymbols@CDmxElement@@0VCUtlSymbolTableMT@@A	private: static class CUtlSymbolTableMT CDmxElement::s_TypeSymbols
+__local_stdio_scanf_options	__local_stdio_scanf_options
+__xmm@3f800000000000000000000000000000	__xmm@3f800000000000000000000000000000
+__xmm@7fffffff7fffffff7fffffff7fffffff	__xmm@7fffffff7fffffff7fffffff7fffffff
+fabsf	fabsf
+sscanf_s	sscanf_s

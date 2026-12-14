@@ -1,0 +1,308 @@
+decorated	demangled
+??$DataMapInit@UVTFFileBaseHeader_t@@@@YAPEAUdatamap_t@@PEAUVTFFileBaseHeader_t@@@Z	struct datamap_t * __ptr64 __cdecl DataMapInit<struct VTFFileBaseHeader_t>(struct VTFFileBaseHeader_t * __ptr64)
+??$DataMapInit@UVTFFileHeaderV7_1_t@@@@YAPEAUdatamap_t@@PEAUVTFFileHeaderV7_1_t@@@Z	struct datamap_t * __ptr64 __cdecl DataMapInit<struct VTFFileHeaderV7_1_t>(struct VTFFileHeaderV7_1_t * __ptr64)
+??$DataMapInit@UVTFFileHeaderV7_2_t@@@@YAPEAUdatamap_t@@PEAUVTFFileHeaderV7_2_t@@@Z	struct datamap_t * __ptr64 __cdecl DataMapInit<struct VTFFileHeaderV7_2_t>(struct VTFFileHeaderV7_2_t * __ptr64)
+??$DataMapInit@UVTFFileHeaderV7_3_t@@@@YAPEAUdatamap_t@@PEAUVTFFileHeaderV7_3_t@@@Z	struct datamap_t * __ptr64 __cdecl DataMapInit<struct VTFFileHeaderV7_3_t>(struct VTFFileHeaderV7_3_t * __ptr64)
+??$DataMapInit@UVTFFileHeaderX360_t@@@@YAPEAUdatamap_t@@PEAUVTFFileHeaderX360_t@@@Z	struct datamap_t * __ptr64 __cdecl DataMapInit<struct VTFFileHeaderX360_t>(struct VTFFileHeaderX360_t * __ptr64)
+??$DataMapInit@UVTFFileHeader_t@@@@YAPEAUdatamap_t@@PEAUVTFFileHeader_t@@@Z	struct datamap_t * __ptr64 __cdecl DataMapInit<struct VTFFileHeader_t>(struct VTFFileHeader_t * __ptr64)
+??$GetObject@UVTFFileHeaderX360_t@@@CUtlBuffer@@IEAAXPEAUVTFFileHeaderX360_t@@@Z	protected: void __cdecl CUtlBuffer::GetObject<struct VTFFileHeaderX360_t>(struct VTFFileHeaderX360_t * __ptr64) __ptr64
+??$GetObjects@UVTFFileHeaderX360_t@@@CUtlBuffer@@QEAAXPEAUVTFFileHeaderX360_t@@H@Z	public: void __cdecl CUtlBuffer::GetObjects<struct VTFFileHeaderX360_t>(struct VTFFileHeaderX360_t * __ptr64,int) __ptr64
+??$Max@H@@YAHAEBH0@Z	int __cdecl Max<int>(int const & __ptr64,int const & __ptr64)
+??$Min@H@@YAHAEBH0@Z	int __cdecl Min<int>(int const & __ptr64,int const & __ptr64)
+??$PutType@H@CUtlBuffer@@IEAAXHPEBD@Z	protected: void __cdecl CUtlBuffer::PutType<int>(int,char const * __ptr64) __ptr64
+??$PutTypeBin@H@CUtlBuffer@@IEAAXH@Z	protected: void __cdecl CUtlBuffer::PutTypeBin<int>(int) __ptr64
+??$min@E@@YAAEBEAEBE0@Z	unsigned char const & __ptr64 __cdecl min<unsigned char>(unsigned char const & __ptr64,unsigned char const & __ptr64)
+??$min@H@@YAAEBHAEBH0@Z	int const & __ptr64 __cdecl min<int>(int const & __ptr64,int const & __ptr64)
+??$min@I@@YAAEBIAEBI0@Z	unsigned int const & __ptr64 __cdecl min<unsigned int>(unsigned int const & __ptr64,unsigned int const & __ptr64)
+??0?$CUtlMemory@EH@@QEAA@HH@Z	public: __cdecl CUtlMemory<unsigned char,int>::CUtlMemory<unsigned char,int>(int,int) __ptr64
+??0?$CUtlMemory@PEADH@@QEAA@HH@Z	public: __cdecl CUtlMemory<char * __ptr64,int>::CUtlMemory<char * __ptr64,int>(int,int) __ptr64
+??0?$CUtlMemory@UResourceCopy_t@@H@@QEAA@HH@Z	public: __cdecl CUtlMemory<struct ResourceCopy_t,int>::CUtlMemory<struct ResourceCopy_t,int>(int,int) __ptr64
+??0?$CUtlMemory@UResourceEntryInfo@@H@@QEAA@HH@Z	public: __cdecl CUtlMemory<struct ResourceEntryInfo,int>::CUtlMemory<struct ResourceEntryInfo,int>(int,int) __ptr64
+??0?$CUtlMemory@UResourceMemorySection@CVTFTexture@@H@@QEAA@HH@Z	public: __cdecl CUtlMemory<struct CVTFTexture::ResourceMemorySection,int>::CUtlMemory<struct CVTFTexture::ResourceMemorySection,int>(int,int) __ptr64
+??0?$CUtlMemory@VS3RGBA@@H@@QEAA@HH@Z	public: __cdecl CUtlMemory<class S3RGBA,int>::CUtlMemory<class S3RGBA,int>(int,int) __ptr64
+??0CEdgePos@@QEAA@XZ	public: __cdecl CEdgePos::CEdgePos(void) __ptr64
+??0CVTFTexture@@QEAA@XZ	public: __cdecl CVTFTexture::CVTFTexture(void) __ptr64
+??1?$CUtlMemory@EH@@QEAA@XZ	public: __cdecl CUtlMemory<unsigned char,int>::~CUtlMemory<unsigned char,int>(void) __ptr64
+??1?$CUtlMemory@PEADH@@QEAA@XZ	public: __cdecl CUtlMemory<char * __ptr64,int>::~CUtlMemory<char * __ptr64,int>(void) __ptr64
+??1?$CUtlMemory@UResourceCopy_t@@H@@QEAA@XZ	public: __cdecl CUtlMemory<struct ResourceCopy_t,int>::~CUtlMemory<struct ResourceCopy_t,int>(void) __ptr64
+??1?$CUtlMemory@UResourceEntryInfo@@H@@QEAA@XZ	public: __cdecl CUtlMemory<struct ResourceEntryInfo,int>::~CUtlMemory<struct ResourceEntryInfo,int>(void) __ptr64
+??1?$CUtlMemory@UResourceMemorySection@CVTFTexture@@H@@QEAA@XZ	public: __cdecl CUtlMemory<struct CVTFTexture::ResourceMemorySection,int>::~CUtlMemory<struct CVTFTexture::ResourceMemorySection,int>(void) __ptr64
+??1?$CUtlMemory@VS3RGBA@@H@@QEAA@XZ	public: __cdecl CUtlMemory<class S3RGBA,int>::~CUtlMemory<class S3RGBA,int>(void) __ptr64
+??1?$CUtlVector@UResourceEntryInfo@@V?$CUtlMemory@UResourceEntryInfo@@H@@@@QEAA@XZ	public: __cdecl CUtlVector<struct ResourceEntryInfo,class CUtlMemory<struct ResourceEntryInfo,int> >::~CUtlVector<struct ResourceEntryInfo,class CUtlMemory<struct ResourceEntryInfo,int> >(void) __ptr64
+??1?$CUtlVector@UResourceMemorySection@CVTFTexture@@V?$CUtlMemory@UResourceMemorySection@CVTFTexture@@H@@@@QEAA@XZ	public: __cdecl CUtlVector<struct CVTFTexture::ResourceMemorySection,class CUtlMemory<struct CVTFTexture::ResourceMemorySection,int> >::~CUtlVector<struct CVTFTexture::ResourceMemorySection,class CUtlMemory<struct CVTFTexture::ResourceMemorySection,int> >(void) __ptr64
+??1?$CUtlVector@VS3RGBA@@V?$CUtlMemory@VS3RGBA@@H@@@@QEAA@XZ	public: __cdecl CUtlVector<class S3RGBA,class CUtlMemory<class S3RGBA,int> >::~CUtlVector<class S3RGBA,class CUtlMemory<class S3RGBA,int> >(void) __ptr64
+??1CDatadescGeneratedNameHolder@@QEAA@XZ	public: __cdecl CDatadescGeneratedNameHolder::~CDatadescGeneratedNameHolder(void) __ptr64
+??1CVTFTexture@@UEAA@XZ	public: virtual __cdecl CVTFTexture::~CVTFTexture(void) __ptr64
+??1IVTFTexture@@UEAA@XZ	public: virtual __cdecl IVTFTexture::~IVTFTexture(void) __ptr64
+??_7CVTFTexture@@6B@	const CVTFTexture::`vftable'
+??_7IVTFTexture@@6B@	const IVTFTexture::`vftable'
+??_C@_01EEMJAFIK@?6@	`string'
+??_C@_02DPKJAMEF@?$CFd@	`string'
+??_C@_03PNELBOHC@VTF@	`string'
+??_C@_04MMJEIMFC@VTFX@	`string'
+??_C@_05BJGJGKJC@depth@	`string'
+??_C@_05GECEPKB@flags@	`string'
+??_C@_05IGKADHGO@width@	`string'
+??_C@_06LNLHEAAG@height@	`string'
+??_C@_07CPCPJPKL@version@	`string'
+??_C@_09FKIAOKBL@bumpScale@	`string'
+??_C@_09GEKACOOO@numFrames@	`string'
+??_C@_0BA@NBJOFFPL@preloadDataSize@	`string'
+??_C@_0BA@PDDLLJA@VTFFileHeader_t@	`string'
+??_C@_0BB@HCODKAMG@lowResImageWidth@	`string'
+??_C@_0BC@GFEOCIEL@lowResImageHeight@	`string'
+??_C@_0BC@ODLGANAI@lowResImageFormat@	`string'
+??_C@_0BC@PHJIOAED@lowResImageSample@	`string'
+??_C@_0BE@DFJMOMFG@VTFFileHeaderX360_t@	`string'
+??_C@_0BE@HCIDAHJO@VTFFileBaseHeader_t@	`string'
+??_C@_0BE@HIKFGPMP@VTFFileHeaderV7_3_t@	`string'
+??_C@_0BE@MABJAIKK@VTFFileHeaderV7_2_t@	`string'
+??_C@_0BE@NCKMKHEE@VTFFileHeaderV7_1_t@	`string'
+??_C@_0BI@BDJEJLNC@Blending?5mip?$CFd?5?$CFdx?$CFd?5to@	`string'
+??_C@_0BL@HPIJIHFL@CVTFTexture?3?3UnserializeEx@	`string'
+??_C@_0BP@KGAAMOBJ@Depth?5must?5be?51?5for?5cubemaps?$CB?6@	`string'
+??_C@_0CJ@JBJPBPEG@Image?5dimensions?5must?5be?5multip@	`string'
+??_C@_0CJ@MFDAKNAJ@?$CK?$CK?$CK?5Encountered?5VTF?5non?9square?5@	`string'
+??_C@_0CL@EOJJNAIP@?$CK?$CK?$CK?5Encountered?5VTF?5invalid?5tex@	`string'
+??_C@_0CL@JFOMBBDF@?$CK?$CK?$CK?5Encountered?5VTF?5invalid?5ima@	`string'
+??_C@_0CM@BHJEBLCN@ConvertVTFTo360Format?3?5Error?5re@	`string'
+??_C@_0CN@NDAFOEKI@?$CK?$CK?$CK?5Encountered?5VTF?5volume?5text@	`string'
+??_C@_0CO@IPADFNJN@Height?5and?5width?5must?5be?5equal?5@	`string'
+??_C@_0CP@BOKKEMAO@GenerateRepresentativePalette?3?5@	`string'
+??_C@_0DA@JGJBJOIC@?$CK?$CK?$CK?5Unable?5to?5serialize?4?4?4?5have@	`string'
+??_C@_0DB@LAMDBMNJ@?$CK?$CK?$CK?5Tried?5to?5load?5a?5non?9VTF?5fil@	`string'
+??_C@_0DD@PIDBFMOO@?$CK?$CK?$CK?5Encountered?5VTF?5file?5with?5a@	`string'
+??_C@_0DE@JFEELJJH@?$CFs?5?$CIheader?5only?3?5?$CFd?0?5nForceFlag@	`string'
+??_C@_0DF@GPPDIPDC@BlendCubeMapFaceEdges?3?5unsuppor@	`string'
+??_C@_0DH@FCHKBKML@?$CK?$CK?$CK?5Encountered?5VTF?5file?5with?5a@	`string'
+??_C@_0DI@LLDOCADD@?$CK?$CK?$CK?5Error?5unserializing?5VTF?5fil@	`string'
+??_C@_0DJ@LIBGGGAP@?$CK?$CK?$CK?5Encountered?5VTF?5file?5with?5a@	`string'
+??_C@_0DL@DANPPOIF@C?3?2buildworker?2rel_multiplayer_@	`string'
+??_C@_0DL@IIENEJLK@ConvertVTFTo360Format?3?5More?5res@	`string'
+??_C@_0DO@GBPJBKJC@Warning?$CB?5Encountered?5old?5format@	`string'
+??_C@_0ED@ILEFLEIJ@ConvertVTFTo360Format?3?5preload?5@	`string'
+??_C@_0EF@MOCKDMBP@ConvertVTFTo360Format?3?5non?9imag@	`string'
+??_C@_0L@DAFMKFBI@startFrame@	`string'
+??_C@_0L@LBANHNIC@headerSize@	`string'
+??_C@_0M@KCNMOFJC@imageFormat@	`string'
+??_C@_0N@GMGDCOGH@numResources@	`string'
+??_C@_0N@JKABNMJG@mipSkipCount@	`string'
+??_C@_0N@LJNLFOD@reflectivity@	`string'
+??_C@_0N@PAMEODPM@numMipLevels@	`string'
+??_C@_0P@DBIAMLO@?5?5?5?$CFc?$DN?$CFd?5?$HO?$CFd?$CF?$CF@	`string'
+??_C@_0P@IEFIMPBE@compressedSize@	`string'
+??_C@_0P@MLAPKELC@fileTypeString@	`string'
+??_GCVTFTexture@@UEAAPEAXI@Z	public: virtual void * __ptr64 __cdecl CVTFTexture::`scalar deleting destructor'(unsigned int) __ptr64
+??_GIVTFTexture@@UEAAPEAXI@Z	public: virtual void * __ptr64 __cdecl IVTFTexture::`scalar deleting destructor'(unsigned int) __ptr64
+??_H@YAXPEAX_K1P6APEAX0@Z@Z	void __cdecl `vector constructor iterator'(void * __ptr64,unsigned __int64,unsigned __int64,void * __ptr64 (__cdecl*)(void * __ptr64))
+??_R0?AVCVTFTexture@@@8	class CVTFTexture `RTTI Type Descriptor'
+??_R0?AVIVTFTexture@@@8	class IVTFTexture `RTTI Type Descriptor'
+??_R1A@?0A@EA@CVTFTexture@@8	CVTFTexture::`RTTI Base Class Descriptor at (0,-1,0,64)'
+??_R1A@?0A@EA@IVTFTexture@@8	IVTFTexture::`RTTI Base Class Descriptor at (0,-1,0,64)'
+??_R2CVTFTexture@@8	CVTFTexture::`RTTI Base Class Array'
+??_R2IVTFTexture@@8	IVTFTexture::`RTTI Base Class Array'
+??_R3CVTFTexture@@8	CVTFTexture::`RTTI Class Hierarchy Descriptor'
+??_R3IVTFTexture@@8	IVTFTexture::`RTTI Class Hierarchy Descriptor'
+??_R4CVTFTexture@@6B@	const CVTFTexture::`RTTI Complete Object Locator'
+??_R4IVTFTexture@@6B@	const IVTFTexture::`RTTI Complete Object Locator'
+?AlignBuffer@@YAHAEAVCUtlBuffer@@H@Z	int __cdecl AlignBuffer(class CUtlBuffer & __ptr64,int)
+?AllocateData@ResourceMemorySection@CVTFTexture@@QEAA_NH@Z	public: bool __cdecl CVTFTexture::ResourceMemorySection::AllocateData(int) __ptr64
+?AllocateImageData@CVTFTexture@@AEAA_NH@Z	private: bool __cdecl CVTFTexture::AllocateImageData(int) __ptr64
+?AllocateLowResImageData@CVTFTexture@@AEAA_NH@Z	private: bool __cdecl CVTFTexture::AllocateLowResImageData(int) __ptr64
+?BlendCubeMapCornerPalettes@CVTFTexture@@AEAAXHHPEBVCCornerMatch@@@Z	private: void __cdecl CVTFTexture::BlendCubeMapCornerPalettes(int,int,class CCornerMatch const * __ptr64) __ptr64
+?BlendCubeMapEdgePalettes@CVTFTexture@@AEAAXHHPEBVCEdgeMatch@@@Z	private: void __cdecl CVTFTexture::BlendCubeMapEdgePalettes(int,int,class CEdgeMatch const * __ptr64) __ptr64
+?BlendCubeMapFaceCorners@CVTFTexture@@AEAAXHHPEBVCCornerMatch@@@Z	private: void __cdecl CVTFTexture::BlendCubeMapFaceCorners(int,int,class CCornerMatch const * __ptr64) __ptr64
+?BlendCubeMapFaceEdges@CVTFTexture@@AEAAXHHPEBVCEdgeMatch@@@Z	private: void __cdecl CVTFTexture::BlendCubeMapFaceEdges(int,int,class CEdgeMatch const * __ptr64) __ptr64
+?BlendTexels@@YAXPEAPEAEH@Z	void __cdecl BlendTexels(unsigned char * __ptr64 * __ptr64,int)
+?BuildCubeMapMatchLists@CVTFTexture@@AEAAXQEAVCEdgeMatch@@QEAVCCornerMatch@@_N@Z	private: void __cdecl CVTFTexture::BuildCubeMapMatchLists(class CEdgeMatch * __ptr64 const,class CCornerMatch * __ptr64 const,bool) __ptr64
+?BumpScale@CVTFTexture@@UEBAMXZ	public: virtual float __cdecl CVTFTexture::BumpScale(void)const __ptr64
+?ComputeAlphaFlags@CVTFTexture@@UEAAXXZ	public: virtual void __cdecl CVTFTexture::ComputeAlphaFlags(void) __ptr64
+?ComputeFaceSize@CVTFTexture@@AEBAHHW4ImageFormat@@@Z	private: int __cdecl CVTFTexture::ComputeFaceSize(int,enum ImageFormat)const __ptr64
+?ComputeFaceSize@CVTFTexture@@UEBAHH@Z	public: virtual int __cdecl CVTFTexture::ComputeFaceSize(int)const __ptr64
+?ComputeHemispheremapFrame@CVTFTexture@@AEAAXPEAPEAEPEAEW4LookDir_t@@@Z	private: void __cdecl CVTFTexture::ComputeHemispheremapFrame(unsigned char * __ptr64 * __ptr64,unsigned char * __ptr64,enum LookDir_t) __ptr64
+?ComputeMipCount@CVTFTexture@@AEBAHXZ	private: int __cdecl CVTFTexture::ComputeMipCount(void)const __ptr64
+?ComputeMipLevelDimensions@CVTFTexture@@UEBAXHPEAH00@Z	public: virtual void __cdecl CVTFTexture::ComputeMipLevelDimensions(int,int * __ptr64,int * __ptr64,int * __ptr64)const __ptr64
+?ComputeMipLevelSubRect@CVTFTexture@@UEBAXPEAURect_t@@H0@Z	public: virtual void __cdecl CVTFTexture::ComputeMipLevelSubRect(struct Rect_t * __ptr64,int,struct Rect_t * __ptr64)const __ptr64
+?ComputeMipSize@CVTFTexture@@UEBAHH@Z	public: virtual int __cdecl CVTFTexture::ComputeMipSize(int)const __ptr64
+?ComputeReflectivity@CVTFTexture@@UEAAXXZ	public: virtual void __cdecl CVTFTexture::ComputeReflectivity(void) __ptr64
+?ComputeSpheremapFrame@CVTFTexture@@AEAAXPEAPEAEPEAEW4LookDir_t@@@Z	private: void __cdecl CVTFTexture::ComputeSpheremapFrame(unsigned char * __ptr64 * __ptr64,unsigned char * __ptr64,enum LookDir_t) __ptr64
+?ComputeTargetDimensions@@YA_NPEBDPEAVIVTFTexture@@HAEAH222AEA_N@Z	bool __cdecl ComputeTargetDimensions(char const * __ptr64,class IVTFTexture * __ptr64,int,int & __ptr64,int & __ptr64,int & __ptr64,int & __ptr64,bool & __ptr64)
+?ComputeTotalSize@CVTFTexture@@UEBAHXZ	public: virtual int __cdecl CVTFTexture::ComputeTotalSize(void)const __ptr64
+?ConstructLowResImage@CVTFTexture@@UEAA_NXZ	public: virtual bool __cdecl CVTFTexture::ConstructLowResImage(void) __ptr64
+?ConvertImageFormat@CVTFTexture@@UEAAXW4ImageFormat@@_N@Z	public: virtual void __cdecl CVTFTexture::ConvertImageFormat(enum ImageFormat,bool) __ptr64
+?ConvertImageFormatEx@@YA_NPEAEHW4ImageFormat@@0H1HH_N@Z	bool __cdecl ConvertImageFormatEx(unsigned char * __ptr64,int,enum ImageFormat,unsigned char * __ptr64,int,enum ImageFormat,int,int,bool)
+?ConvertVTFTo360Format@@YA_NPEBDAEAVCUtlBuffer@@1P6A_N11@Z@Z	bool __cdecl ConvertVTFTo360Format(char const * __ptr64,class CUtlBuffer & __ptr64,class CUtlBuffer & __ptr64,bool (__cdecl*)(class CUtlBuffer & __ptr64,class CUtlBuffer & __ptr64))
+?CreateVTFTexture@@YAPEAVIVTFTexture@@XZ	class IVTFTexture * __ptr64 __cdecl CreateVTFTexture(void)
+?Depth@CVTFTexture@@UEBAHXZ	public: virtual int __cdecl CVTFTexture::Depth(void)const __ptr64
+?DestroyVTFTexture@@YAXPEAVIVTFTexture@@@Z	void __cdecl DestroyVTFTexture(class IVTFTexture * __ptr64)
+?EnsureCapacity@?$CUtlVector@UResourceMemorySection@CVTFTexture@@V?$CUtlMemory@UResourceMemorySection@CVTFTexture@@H@@@@QEAAXH@Z	public: void __cdecl CUtlVector<struct CVTFTexture::ResourceMemorySection,class CUtlMemory<struct CVTFTexture::ResourceMemorySection,int> >::EnsureCapacity(int) __ptr64
+?FaceCount@CVTFTexture@@UEBAHXZ	public: virtual int __cdecl CVTFTexture::FaceCount(void)const __ptr64
+?FaceSizeInBytes@CVTFTexture@@UEBAHH@Z	public: virtual int __cdecl CVTFTexture::FaceSizeInBytes(int)const __ptr64
+?FastRemove@?$CUtlVector@UResourceMemorySection@CVTFTexture@@V?$CUtlMemory@UResourceMemorySection@CVTFTexture@@H@@@@QEAAXH@Z	public: void __cdecl CUtlVector<struct CVTFTexture::ResourceMemorySection,class CUtlMemory<struct CVTFTexture::ResourceMemorySection,int> >::FastRemove(int) __ptr64
+?FileSize@CVTFTexture@@UEBAHH@Z	public: virtual int __cdecl CVTFTexture::FileSize(int)const __ptr64
+?FindOrCreateResourceEntryInfo@CVTFTexture@@AEAAPEAUResourceEntryInfo@@I@Z	private: struct ResourceEntryInfo * __ptr64 __cdecl CVTFTexture::FindOrCreateResourceEntryInfo(unsigned int) __ptr64
+?FindResourceEntryInfo@CVTFTexture@@AEAAPEAUResourceEntryInfo@@I@Z	private: struct ResourceEntryInfo * __ptr64 __cdecl CVTFTexture::FindResourceEntryInfo(unsigned int) __ptr64
+?FindResourceEntryInfo@CVTFTexture@@AEBAPEBUResourceEntryInfo@@I@Z	private: struct ResourceEntryInfo const * __ptr64 __cdecl CVTFTexture::FindResourceEntryInfo(unsigned int)const __ptr64
+?FixCubemapFaceOrientation@CVTFTexture@@UEAAXXZ	public: virtual void __cdecl CVTFTexture::FixCubemapFaceOrientation(void) __ptr64
+?Flags@CVTFTexture@@UEBAHXZ	public: virtual int __cdecl CVTFTexture::Flags(void)const __ptr64
+?Format@CVTFTexture@@UEBA?AW4ImageFormat@@XZ	public: virtual enum ImageFormat __cdecl CVTFTexture::Format(void)const __ptr64
+?FrameCount@CVTFTexture@@UEBAHXZ	public: virtual int __cdecl CVTFTexture::FrameCount(void)const __ptr64
+?GenerateHemisphereMap@CVTFTexture@@UEAAXPEAEHHW4LookDir_t@@H@Z	public: virtual void __cdecl CVTFTexture::GenerateHemisphereMap(unsigned char * __ptr64,int,int,enum LookDir_t,int) __ptr64
+?GenerateMipmaps@CVTFTexture@@UEAAXXZ	public: virtual void __cdecl CVTFTexture::GenerateMipmaps(void) __ptr64
+?GenerateRepresentativePalette@@YAXW4ImageFormat@@PEAPEAVS3RGBA@@HHQEAD@Z	void __cdecl GenerateRepresentativePalette(enum ImageFormat,class S3RGBA * __ptr64 * __ptr64,int,int,char * __ptr64 const)
+?GenerateSpheremap@CVTFTexture@@UEAAXW4LookDir_t@@@Z	public: virtual void __cdecl CVTFTexture::GenerateSpheremap(enum LookDir_t) __ptr64
+?GetBaseMap@VTFFileBaseHeader_t@@SAPEAUdatamap_t@@XZ	public: static struct datamap_t * __ptr64 __cdecl VTFFileBaseHeader_t::GetBaseMap(void)
+?GetBaseMap@VTFFileHeaderV7_1_t@@SAPEAUdatamap_t@@XZ	public: static struct datamap_t * __ptr64 __cdecl VTFFileHeaderV7_1_t::GetBaseMap(void)
+?GetBaseMap@VTFFileHeaderV7_2_t@@SAPEAUdatamap_t@@XZ	public: static struct datamap_t * __ptr64 __cdecl VTFFileHeaderV7_2_t::GetBaseMap(void)
+?GetBaseMap@VTFFileHeaderV7_3_t@@SAPEAUdatamap_t@@XZ	public: static struct datamap_t * __ptr64 __cdecl VTFFileHeaderV7_3_t::GetBaseMap(void)
+?GetBaseMap@VTFFileHeaderX360_t@@SAPEAUdatamap_t@@XZ	public: static struct datamap_t * __ptr64 __cdecl VTFFileHeaderX360_t::GetBaseMap(void)
+?GetBaseMap@VTFFileHeader_t@@SAPEAUdatamap_t@@XZ	public: static struct datamap_t * __ptr64 __cdecl VTFFileHeader_t::GetBaseMap(void)
+?GetImageOffset@CVTFTexture@@AEBAHHHHW4ImageFormat@@@Z	private: int __cdecl CVTFTexture::GetImageOffset(int,int,int,enum ImageFormat)const __ptr64
+?GetMipmapRange@CVTFTexture@@UEAAXPEAH0@Z	public: virtual void __cdecl CVTFTexture::GetMipmapRange(int * __ptr64,int * __ptr64) __ptr64
+?GetResourceData@CVTFTexture@@UEBAPEAXIPEA_K@Z	public: virtual void * __ptr64 __cdecl CVTFTexture::GetResourceData(unsigned int,unsigned __int64 * __ptr64)const __ptr64
+?GetResourceTypes@CVTFTexture@@UEBAIPEAIH@Z	public: virtual unsigned int __cdecl CVTFTexture::GetResourceTypes(unsigned int * __ptr64,int)const __ptr64
+?GetVTFPreload360Data@@YA_NPEBDAEAVCUtlBuffer@@1@Z	bool __cdecl GetVTFPreload360Data(char const * __ptr64,class CUtlBuffer & __ptr64,class CUtlBuffer & __ptr64)
+?Grow@?$CUtlMemory@UResourceCopy_t@@H@@QEAAXH@Z	public: void __cdecl CUtlMemory<struct ResourceCopy_t,int>::Grow(int) __ptr64
+?Grow@?$CUtlMemory@UResourceEntryInfo@@H@@QEAAXH@Z	public: void __cdecl CUtlMemory<struct ResourceEntryInfo,int>::Grow(int) __ptr64
+?Grow@?$CUtlMemory@UResourceMemorySection@CVTFTexture@@H@@QEAAXH@Z	public: void __cdecl CUtlMemory<struct CVTFTexture::ResourceMemorySection,int>::Grow(int) __ptr64
+?Grow@?$CUtlMemory@VS3RGBA@@H@@QEAAXH@Z	public: void __cdecl CUtlMemory<class S3RGBA,int>::Grow(int) __ptr64
+?GrowVector@?$CUtlVector@UResourceCopy_t@@V?$CUtlMemory@UResourceCopy_t@@H@@@@IEAAXH@Z	protected: void __cdecl CUtlVector<struct ResourceCopy_t,class CUtlMemory<struct ResourceCopy_t,int> >::GrowVector(int) __ptr64
+?GrowVector@?$CUtlVector@UResourceEntryInfo@@V?$CUtlMemory@UResourceEntryInfo@@H@@@@IEAAXH@Z	protected: void __cdecl CUtlVector<struct ResourceEntryInfo,class CUtlMemory<struct ResourceEntryInfo,int> >::GrowVector(int) __ptr64
+?GrowVector@?$CUtlVector@UResourceMemorySection@CVTFTexture@@V?$CUtlMemory@UResourceMemorySection@CVTFTexture@@H@@@@IEAAXH@Z	protected: void __cdecl CUtlVector<struct CVTFTexture::ResourceMemorySection,class CUtlMemory<struct CVTFTexture::ResourceMemorySection,int> >::GrowVector(int) __ptr64
+?GrowVector@?$CUtlVector@VS3RGBA@@V?$CUtlMemory@VS3RGBA@@H@@@@IEAAXH@Z	protected: void __cdecl CUtlVector<class S3RGBA,class CUtlMemory<class S3RGBA,int> >::GrowVector(int) __ptr64
+?HasResourceEntry@CVTFTexture@@UEBA_NI@Z	public: virtual bool __cdecl CVTFTexture::HasResourceEntry(unsigned int)const __ptr64
+?Height@CVTFTexture@@UEBAHXZ	public: virtual int __cdecl CVTFTexture::Height(void)const __ptr64
+?ImageData@CVTFTexture@@UEAAPEAEHHH@Z	public: virtual unsigned char * __ptr64 __cdecl CVTFTexture::ImageData(int,int,int) __ptr64
+?ImageData@CVTFTexture@@UEAAPEAEHHHHHH@Z	public: virtual unsigned char * __ptr64 __cdecl CVTFTexture::ImageData(int,int,int,int,int,int) __ptr64
+?ImageData@CVTFTexture@@UEAAPEAEXZ	public: virtual unsigned char * __ptr64 __cdecl CVTFTexture::ImageData(void) __ptr64
+?ImageFileInfo@CVTFTexture@@UEBAXHHHPEAH0@Z	public: virtual void __cdecl CVTFTexture::ImageFileInfo(int,int,int,int * __ptr64,int * __ptr64)const __ptr64
+?Init@CVTFTexture@@UEAA_NHHHW4ImageFormat@@HHH@Z	public: virtual bool __cdecl CVTFTexture::Init(int,int,int,enum ImageFormat,int,int,int) __ptr64
+?InitLowResImage@CVTFTexture@@UEAAXHHW4ImageFormat@@@Z	public: virtual void __cdecl CVTFTexture::InitLowResImage(int,int,enum ImageFormat) __ptr64
+?InsertBefore@?$CUtlVector@UResourceCopy_t@@V?$CUtlMemory@UResourceCopy_t@@H@@@@QEAAHHAEBUResourceCopy_t@@@Z	public: int __cdecl CUtlVector<struct ResourceCopy_t,class CUtlMemory<struct ResourceCopy_t,int> >::InsertBefore(int,struct ResourceCopy_t const & __ptr64) __ptr64
+?InsertBefore@?$CUtlVector@UResourceEntryInfo@@V?$CUtlMemory@UResourceEntryInfo@@H@@@@QEAAHHAEBUResourceEntryInfo@@@Z	public: int __cdecl CUtlVector<struct ResourceEntryInfo,class CUtlMemory<struct ResourceEntryInfo,int> >::InsertBefore(int,struct ResourceEntryInfo const & __ptr64) __ptr64
+?InsertBefore@?$CUtlVector@UResourceMemorySection@CVTFTexture@@V?$CUtlMemory@UResourceMemorySection@CVTFTexture@@H@@@@QEAAHH@Z	public: int __cdecl CUtlVector<struct CVTFTexture::ResourceMemorySection,class CUtlMemory<struct CVTFTexture::ResourceMemorySection,int> >::InsertBefore(int) __ptr64
+?InsertBefore@?$CUtlVector@UResourceMemorySection@CVTFTexture@@V?$CUtlMemory@UResourceMemorySection@CVTFTexture@@H@@@@QEAAHHAEBUResourceMemorySection@CVTFTexture@@@Z	public: int __cdecl CUtlVector<struct CVTFTexture::ResourceMemorySection,class CUtlMemory<struct CVTFTexture::ResourceMemorySection,int> >::InsertBefore(int,struct CVTFTexture::ResourceMemorySection const & __ptr64) __ptr64
+?IsCubeMap@CVTFTexture@@UEBA_NXZ	public: virtual bool __cdecl CVTFTexture::IsCubeMap(void)const __ptr64
+?IsExternallyAllocated@?$CUtlMemory@EH@@QEBA_NXZ	public: bool __cdecl CUtlMemory<unsigned char,int>::IsExternallyAllocated(void)const __ptr64
+?IsExternallyAllocated@?$CUtlMemory@PEADH@@QEBA_NXZ	public: bool __cdecl CUtlMemory<char * __ptr64,int>::IsExternallyAllocated(void)const __ptr64
+?IsExternallyAllocated@?$CUtlMemory@UResourceCopy_t@@H@@QEBA_NXZ	public: bool __cdecl CUtlMemory<struct ResourceCopy_t,int>::IsExternallyAllocated(void)const __ptr64
+?IsExternallyAllocated@?$CUtlMemory@UResourceEntryInfo@@H@@QEBA_NXZ	public: bool __cdecl CUtlMemory<struct ResourceEntryInfo,int>::IsExternallyAllocated(void)const __ptr64
+?IsExternallyAllocated@?$CUtlMemory@UResourceMemorySection@CVTFTexture@@H@@QEBA_NXZ	public: bool __cdecl CUtlMemory<struct CVTFTexture::ResourceMemorySection,int>::IsExternallyAllocated(void)const __ptr64
+?IsExternallyAllocated@?$CUtlMemory@VS3RGBA@@H@@QEBA_NXZ	public: bool __cdecl CUtlMemory<class S3RGBA,int>::IsExternallyAllocated(void)const __ptr64
+?IsNormalMap@CVTFTexture@@UEBA_NXZ	public: virtual bool __cdecl CVTFTexture::IsNormalMap(void)const __ptr64
+?IsVolumeTexture@CVTFTexture@@UEBA_NXZ	public: virtual bool __cdecl CVTFTexture::IsVolumeTexture(void)const __ptr64
+?LoadData@ResourceMemorySection@CVTFTexture@@QEAA_NAEAVCUtlBuffer@@AEAVCByteswap@@@Z	public: bool __cdecl CVTFTexture::ResourceMemorySection::LoadData(class CUtlBuffer & __ptr64,class CByteswap & __ptr64) __ptr64
+?LoadImageData@CVTFTexture@@AEAA_NAEAVCUtlBuffer@@AEBUVTFFileHeader_t@@H@Z	private: bool __cdecl CVTFTexture::LoadImageData(class CUtlBuffer & __ptr64,struct VTFFileHeader_t const & __ptr64,int) __ptr64
+?LoadLowResData@CVTFTexture@@AEAA_NAEAVCUtlBuffer@@@Z	private: bool __cdecl CVTFTexture::LoadLowResData(class CUtlBuffer & __ptr64) __ptr64
+?LoadNewResources@CVTFTexture@@AEAA_NAEAVCUtlBuffer@@@Z	private: bool __cdecl CVTFTexture::LoadNewResources(class CUtlBuffer & __ptr64) __ptr64
+?LowResFileInfo@CVTFTexture@@UEBAXPEAH0@Z	public: virtual void __cdecl CVTFTexture::LowResFileInfo(int * __ptr64,int * __ptr64)const __ptr64
+?LowResFormat@CVTFTexture@@UEBA?AW4ImageFormat@@XZ	public: virtual enum ImageFormat __cdecl CVTFTexture::LowResFormat(void)const __ptr64
+?LowResHeight@CVTFTexture@@UEBAHXZ	public: virtual int __cdecl CVTFTexture::LowResHeight(void)const __ptr64
+?LowResImageData@CVTFTexture@@UEAAPEAEXZ	public: virtual unsigned char * __ptr64 __cdecl CVTFTexture::LowResImageData(void) __ptr64
+?LowResWidth@CVTFTexture@@UEBAHXZ	public: virtual int __cdecl CVTFTexture::LowResWidth(void)const __ptr64
+?MatchCubeMapBorders@CVTFTexture@@UEAAXHW4ImageFormat@@_N@Z	public: virtual void __cdecl CVTFTexture::MatchCubeMapBorders(int,enum ImageFormat,bool) __ptr64
+?MatchCubeMapS3TCPalettes@CVTFTexture@@AEAAXQEAVCEdgeMatch@@QEAVCCornerMatch@@@Z	private: void __cdecl CVTFTexture::MatchCubeMapS3TCPalettes(class CEdgeMatch * __ptr64 const,class CCornerMatch * __ptr64 const) __ptr64
+?MipCount@CVTFTexture@@UEBAHXZ	public: virtual int __cdecl CVTFTexture::MipCount(void)const __ptr64
+?NormalizeTopMipLevel@CVTFTexture@@UEAAXXZ	public: virtual void __cdecl CVTFTexture::NormalizeTopMipLevel(void) __ptr64
+?PostProcess@CVTFTexture@@UEAAX_NW4LookDir_t@@0@Z	public: virtual void __cdecl CVTFTexture::PostProcess(bool,enum LookDir_t,bool) __ptr64
+?PreferredFormat@@YA?AW4ImageFormat@@PEAVIVTFTexture@@W41@HHHH@Z	enum ImageFormat __cdecl PreferredFormat(class IVTFTexture * __ptr64,enum ImageFormat,int,int,int,int)
+?Purge@?$CUtlMemory@EH@@QEAAXXZ	public: void __cdecl CUtlMemory<unsigned char,int>::Purge(void) __ptr64
+?Purge@?$CUtlMemory@PEADH@@QEAAXXZ	public: void __cdecl CUtlMemory<char * __ptr64,int>::Purge(void) __ptr64
+?Purge@?$CUtlMemory@UResourceCopy_t@@H@@QEAAXXZ	public: void __cdecl CUtlMemory<struct ResourceCopy_t,int>::Purge(void) __ptr64
+?Purge@?$CUtlMemory@UResourceEntryInfo@@H@@QEAAXXZ	public: void __cdecl CUtlMemory<struct ResourceEntryInfo,int>::Purge(void) __ptr64
+?Purge@?$CUtlMemory@UResourceMemorySection@CVTFTexture@@H@@QEAAXXZ	public: void __cdecl CUtlMemory<struct CVTFTexture::ResourceMemorySection,int>::Purge(void) __ptr64
+?Purge@?$CUtlMemory@VS3RGBA@@H@@QEAAXXZ	public: void __cdecl CUtlMemory<class S3RGBA,int>::Purge(void) __ptr64
+?PutOneOverMipLevelInAlpha@CVTFTexture@@UEAAXXZ	public: virtual void __cdecl CVTFTexture::PutOneOverMipLevelInAlpha(void) __ptr64
+?ReadBitInt@@YAHPEBDHH@Z	int __cdecl ReadBitInt(char const * __ptr64,int,int)
+?ReadHeader@CVTFTexture@@AEAA_NAEAVCUtlBuffer@@AEAUVTFFileHeader_t@@@Z	private: bool __cdecl CVTFTexture::ReadHeader(class CUtlBuffer & __ptr64,struct VTFFileHeader_t & __ptr64) __ptr64
+?Reflectivity@CVTFTexture@@UEBAAEBVVector@@XZ	public: virtual class Vector const & __ptr64 __cdecl CVTFTexture::Reflectivity(void)const __ptr64
+?ReleaseResources@CVTFTexture@@AEAAXXZ	private: void __cdecl CVTFTexture::ReleaseResources(void) __ptr64
+?Remove@?$CUtlVector@UResourceEntryInfo@@V?$CUtlMemory@UResourceEntryInfo@@H@@@@QEAAXH@Z	public: void __cdecl CUtlVector<struct ResourceEntryInfo,class CUtlMemory<struct ResourceEntryInfo,int> >::Remove(int) __ptr64
+?Remove@?$CUtlVector@UResourceMemorySection@CVTFTexture@@V?$CUtlMemory@UResourceMemorySection@CVTFTexture@@H@@@@QEAAXH@Z	public: void __cdecl CUtlVector<struct CVTFTexture::ResourceMemorySection,class CUtlMemory<struct CVTFTexture::ResourceMemorySection,int> >::Remove(int) __ptr64
+?RemoveAll@?$CUtlVector@PEADV?$CUtlMemory@PEADH@@@@QEAAXXZ	public: void __cdecl CUtlVector<char * __ptr64,class CUtlMemory<char * __ptr64,int> >::RemoveAll(void) __ptr64
+?RemoveAll@?$CUtlVector@UResourceCopy_t@@V?$CUtlMemory@UResourceCopy_t@@H@@@@QEAAXXZ	public: void __cdecl CUtlVector<struct ResourceCopy_t,class CUtlMemory<struct ResourceCopy_t,int> >::RemoveAll(void) __ptr64
+?RemoveAll@?$CUtlVector@UResourceEntryInfo@@V?$CUtlMemory@UResourceEntryInfo@@H@@@@QEAAXXZ	public: void __cdecl CUtlVector<struct ResourceEntryInfo,class CUtlMemory<struct ResourceEntryInfo,int> >::RemoveAll(void) __ptr64
+?RemoveAll@?$CUtlVector@UResourceMemorySection@CVTFTexture@@V?$CUtlMemory@UResourceMemorySection@CVTFTexture@@H@@@@QEAAXXZ	public: void __cdecl CUtlVector<struct CVTFTexture::ResourceMemorySection,class CUtlMemory<struct CVTFTexture::ResourceMemorySection,int> >::RemoveAll(void) __ptr64
+?RemoveAll@?$CUtlVector@VS3RGBA@@V?$CUtlMemory@VS3RGBA@@H@@@@QEAAXXZ	public: void __cdecl CUtlVector<class S3RGBA,class CUtlMemory<class S3RGBA,int> >::RemoveAll(void) __ptr64
+?RemoveResourceEntryInfo@CVTFTexture@@AEAA_NI@Z	private: bool __cdecl CVTFTexture::RemoveResourceEntryInfo(unsigned int) __ptr64
+?RowSizeInBytes@CVTFTexture@@UEBAHH@Z	public: virtual int __cdecl CVTFTexture::RowSizeInBytes(int)const __ptr64
+?S3TC_BytesPerBlock@@YAHW4ImageFormat@@@Z	int __cdecl S3TC_BytesPerBlock(enum ImageFormat)
+?S3TC_GetBlock@@YAPEADPEAXW4ImageFormat@@HHH@Z	char * __ptr64 __cdecl S3TC_GetBlock(void * __ptr64,enum ImageFormat,int,int,int)
+?S3TC_GetBlock@@YAPEBDPEBXW4ImageFormat@@HHH@Z	char const * __ptr64 __cdecl S3TC_GetBlock(void const * __ptr64,enum ImageFormat,int,int,int)
+?S3TC_GetPaletteIndex@@YA?AVS3PaletteIndex@@PEAEW4ImageFormat@@HHH@Z	class S3PaletteIndex __cdecl S3TC_GetPaletteIndex(unsigned char * __ptr64,enum ImageFormat,int,int,int)
+?S3TC_GetPixelPaletteIndex@@YA?AVS3PaletteIndex@@W4ImageFormat@@PEBDHH@Z	class S3PaletteIndex __cdecl S3TC_GetPixelPaletteIndex(enum ImageFormat,char const * __ptr64,int,int)
+?S3TC_MergeBlocks@@YAXPEAPEADPEAPEAVS3RGBA@@HHW4ImageFormat@@@Z	void __cdecl S3TC_MergeBlocks(char * __ptr64 * __ptr64,class S3RGBA * __ptr64 * __ptr64,int,int,enum ImageFormat)
+?S3TC_SetPaletteIndex@@YAXPEAEW4ImageFormat@@HHHVS3PaletteIndex@@@Z	void __cdecl S3TC_SetPaletteIndex(unsigned char * __ptr64,enum ImageFormat,int,int,int,class S3PaletteIndex)
+?S3TC_SetPixelPaletteIndex@@YAXW4ImageFormat@@PEADHHVS3PaletteIndex@@@Z	void __cdecl S3TC_SetPixelPaletteIndex(enum ImageFormat,char * __ptr64,int,int,class S3PaletteIndex)
+?Serialize@CVTFTexture@@UEAA_NAEAVCUtlBuffer@@@Z	public: virtual bool __cdecl CVTFTexture::Serialize(class CUtlBuffer & __ptr64) __ptr64
+?SerializeImageData@@YA_NPEAVIVTFTexture@@HHHW4ImageFormat@@AEAVCUtlBuffer@@@Z	bool __cdecl SerializeImageData(class IVTFTexture * __ptr64,int,int,int,enum ImageFormat,class CUtlBuffer & __ptr64)
+?SetAlphaTestThreshholds@CVTFTexture@@UEAAXMM@Z	public: virtual void __cdecl CVTFTexture::SetAlphaTestThreshholds(float,float) __ptr64
+?SetBumpScale@CVTFTexture@@UEAAXM@Z	public: virtual void __cdecl CVTFTexture::SetBumpScale(float) __ptr64
+?SetCount@?$CUtlVector@UResourceEntryInfo@@V?$CUtlMemory@UResourceEntryInfo@@H@@@@QEAAXH@Z	public: void __cdecl CUtlVector<struct ResourceEntryInfo,class CUtlMemory<struct ResourceEntryInfo,int> >::SetCount(int) __ptr64
+?SetCount@?$CUtlVector@UResourceMemorySection@CVTFTexture@@V?$CUtlMemory@UResourceMemorySection@CVTFTexture@@H@@@@QEAAXH@Z	public: void __cdecl CUtlVector<struct CVTFTexture::ResourceMemorySection,class CUtlMemory<struct CVTFTexture::ResourceMemorySection,int> >::SetCount(int) __ptr64
+?SetCount@?$CUtlVector@VS3RGBA@@V?$CUtlMemory@VS3RGBA@@H@@@@QEAAXH@Z	public: void __cdecl CUtlVector<class S3RGBA,class CUtlMemory<class S3RGBA,int> >::SetCount(int) __ptr64
+?SetPostProcessingSettings@CVTFTexture@@UEAAXPEBUVtfProcessingOptions@@@Z	public: virtual void __cdecl CVTFTexture::SetPostProcessingSettings(struct VtfProcessingOptions const * __ptr64) __ptr64
+?SetReflectivity@CVTFTexture@@UEAAXAEBVVector@@@Z	public: virtual void __cdecl CVTFTexture::SetReflectivity(class Vector const & __ptr64) __ptr64
+?SetResourceData@CVTFTexture@@UEAAPEAXIPEBX_K@Z	public: virtual void * __ptr64 __cdecl CVTFTexture::SetResourceData(unsigned int,void const * __ptr64,unsigned __int64) __ptr64
+?SetupByteSwap@CVTFTexture@@AEAA_NAEAVCUtlBuffer@@@Z	private: bool __cdecl CVTFTexture::SetupByteSwap(class CUtlBuffer & __ptr64) __ptr64
+?SetupEdgeIncrement@CVTFTexture@@AEAAXAEAVCEdgePos@@00@Z	private: void __cdecl CVTFTexture::SetupEdgeIncrement(class CEdgePos & __ptr64,class CEdgePos & __ptr64,class CEdgePos & __ptr64) __ptr64
+?SetupFaceVert@CVTFTexture@@AEAAXHHAEAVCEdgePos@@@Z	private: void __cdecl CVTFTexture::SetupFaceVert(int,int,class CEdgePos & __ptr64) __ptr64
+?SetupTextureEdgeIncrements@CVTFTexture@@AEAAXHHH_NPEAVCEdgeIncrements@@@Z	private: void __cdecl CVTFTexture::SetupTextureEdgeIncrements(int,int,int,bool,class CEdgeIncrements * __ptr64) __ptr64
+?ShiftElementsLeft@?$CUtlVector@UResourceEntryInfo@@V?$CUtlMemory@UResourceEntryInfo@@H@@@@IEAAXHH@Z	protected: void __cdecl CUtlVector<struct ResourceEntryInfo,class CUtlMemory<struct ResourceEntryInfo,int> >::ShiftElementsLeft(int,int) __ptr64
+?ShiftElementsLeft@?$CUtlVector@UResourceMemorySection@CVTFTexture@@V?$CUtlMemory@UResourceMemorySection@CVTFTexture@@H@@@@IEAAXHH@Z	protected: void __cdecl CUtlVector<struct CVTFTexture::ResourceMemorySection,class CUtlMemory<struct CVTFTexture::ResourceMemorySection,int> >::ShiftElementsLeft(int,int) __ptr64
+?ShiftElementsRight@?$CUtlVector@UResourceCopy_t@@V?$CUtlMemory@UResourceCopy_t@@H@@@@IEAAXHH@Z	protected: void __cdecl CUtlVector<struct ResourceCopy_t,class CUtlMemory<struct ResourceCopy_t,int> >::ShiftElementsRight(int,int) __ptr64
+?ShiftElementsRight@?$CUtlVector@UResourceEntryInfo@@V?$CUtlMemory@UResourceEntryInfo@@H@@@@IEAAXHH@Z	protected: void __cdecl CUtlVector<struct ResourceEntryInfo,class CUtlMemory<struct ResourceEntryInfo,int> >::ShiftElementsRight(int,int) __ptr64
+?ShiftElementsRight@?$CUtlVector@UResourceMemorySection@CVTFTexture@@V?$CUtlMemory@UResourceMemorySection@CVTFTexture@@H@@@@IEAAXHH@Z	protected: void __cdecl CUtlVector<struct CVTFTexture::ResourceMemorySection,class CUtlMemory<struct CVTFTexture::ResourceMemorySection,int> >::ShiftElementsRight(int,int) __ptr64
+?ShiftElementsRight@?$CUtlVector@VS3RGBA@@V?$CUtlMemory@VS3RGBA@@H@@@@IEAAXHH@Z	protected: void __cdecl CUtlVector<class S3RGBA,class CUtlMemory<class S3RGBA,int> >::ShiftElementsRight(int,int) __ptr64
+?Shutdown@CVTFTexture@@AEAAXXZ	private: void __cdecl CVTFTexture::Shutdown(void) __ptr64
+?Unserialize@CVTFTexture@@UEAA_NAEAVCUtlBuffer@@_NH@Z	public: virtual bool __cdecl CVTFTexture::Unserialize(class CUtlBuffer & __ptr64,bool,int) __ptr64
+?UnserializeEx@CVTFTexture@@UEAA_NAEAVCUtlBuffer@@_NHH@Z	public: virtual bool __cdecl CVTFTexture::UnserializeEx(class CUtlBuffer & __ptr64,bool,int,int) __ptr64
+?VTFFileHeaderSize@@YAHHH@Z	int __cdecl VTFFileHeaderSize(int,int)
+?Width@CVTFTexture@@UEBAHXZ	public: virtual int __cdecl CVTFTexture::Width(void)const __ptr64
+?WriteBitInt@@YAXPEADHHH@Z	void __cdecl WriteBitInt(char * __ptr64,int,int,int)
+?WriteData@ResourceMemorySection@CVTFTexture@@QEBA_NAEAVCUtlBuffer@@@Z	public: bool __cdecl CVTFTexture::ResourceMemorySection::WriteData(class CUtlBuffer & __ptr64)const __ptr64
+?WriteImageData@CVTFTexture@@AEAA_NAEAVCUtlBuffer@@@Z	private: bool __cdecl CVTFTexture::WriteImageData(class CUtlBuffer & __ptr64) __ptr64
+?_OptionsStorage@?1??__local_stdio_printf_options@@9@4_KA	unsigned __int64 `__local_stdio_printf_options'::`2'::_OptionsStorage
+?g_DataMapHolder@VTFFileBaseHeader_t_DataDescInit@@3PEAUdatamap_t@@EA	struct datamap_t * __ptr64 __ptr64 VTFFileBaseHeader_t_DataDescInit::g_DataMapHolder
+?g_DataMapHolder@VTFFileHeaderV7_1_t_DataDescInit@@3PEAUdatamap_t@@EA	struct datamap_t * __ptr64 __ptr64 VTFFileHeaderV7_1_t_DataDescInit::g_DataMapHolder
+?g_DataMapHolder@VTFFileHeaderV7_2_t_DataDescInit@@3PEAUdatamap_t@@EA	struct datamap_t * __ptr64 __ptr64 VTFFileHeaderV7_2_t_DataDescInit::g_DataMapHolder
+?g_DataMapHolder@VTFFileHeaderV7_3_t_DataDescInit@@3PEAUdatamap_t@@EA	struct datamap_t * __ptr64 __ptr64 VTFFileHeaderV7_3_t_DataDescInit::g_DataMapHolder
+?g_DataMapHolder@VTFFileHeaderX360_t_DataDescInit@@3PEAUdatamap_t@@EA	struct datamap_t * __ptr64 __ptr64 VTFFileHeaderX360_t_DataDescInit::g_DataMapHolder
+?g_DataMapHolder@VTFFileHeader_t_DataDescInit@@3PEAUdatamap_t@@EA	struct datamap_t * __ptr64 __ptr64 VTFFileHeader_t_DataDescInit::g_DataMapHolder
+?g_FaceVerts@@3PAPEAHA	int * __ptr64 * g_FaceVerts
+?g_backFaceVerts@@3PAHA	int * g_backFaceVerts
+?g_downFaceVerts@@3PAHA	int * g_downFaceVerts
+?g_frontFaceVerts@@3PAHA	int * g_frontFaceVerts
+?g_leftFaceVerts@@3PAHA	int * g_leftFaceVerts
+?g_rightFaceVerts@@3PAHA	int * g_rightFaceVerts
+?g_skybox_FaceVerts@@3PAPEAHA	int * __ptr64 * g_skybox_FaceVerts
+?g_skybox_backFaceVerts@@3PAHA	int * g_skybox_backFaceVerts
+?g_skybox_downFaceVerts@@3PAHA	int * g_skybox_downFaceVerts
+?g_skybox_frontFaceVerts@@3PAHA	int * g_skybox_frontFaceVerts
+?g_skybox_leftFaceVerts@@3PAHA	int * g_skybox_leftFaceVerts
+?g_skybox_rightFaceVerts@@3PAHA	int * g_skybox_rightFaceVerts
+?g_skybox_upFaceVerts@@3PAHA	int * g_skybox_upFaceVerts
+?g_upFaceVerts@@3PAHA	int * g_upFaceVerts
+?m_DataMap@VTFFileBaseHeader_t@@2Udatamap_t@@A	public: static struct datamap_t VTFFileBaseHeader_t::m_DataMap
+?m_DataMap@VTFFileHeaderV7_1_t@@2Udatamap_t@@A	public: static struct datamap_t VTFFileHeaderV7_1_t::m_DataMap
+?m_DataMap@VTFFileHeaderV7_2_t@@2Udatamap_t@@A	public: static struct datamap_t VTFFileHeaderV7_2_t::m_DataMap
+?m_DataMap@VTFFileHeaderV7_3_t@@2Udatamap_t@@A	public: static struct datamap_t VTFFileHeaderV7_3_t::m_DataMap
+?m_DataMap@VTFFileHeaderX360_t@@2Udatamap_t@@A	public: static struct datamap_t VTFFileHeaderX360_t::m_DataMap
+?m_DataMap@VTFFileHeader_t@@2Udatamap_t@@A	public: static struct datamap_t VTFFileHeader_t::m_DataMap
+?vtf_lib_is_a_release_build@@3HA	int vtf_lib_is_a_release_build
+__local_stdio_printf_options	__local_stdio_printf_options
+__real@3b808081	__real@3b808081
+__real@3e800000	__real@3e800000
+__real@3f000000	__real@3f000000
+__real@3f800000	__real@3f800000
+__real@3fe0000000000000	__real@3fe0000000000000
+__real@40000000	__real@40000000
+__real@400ccccd	__real@400ccccd
+__real@42c80000	__real@42c80000
+__real@437f0000	__real@437f0000
+__real@c0000000	__real@c0000000
+__xmm@3f8000003f8000003f8000003f800000	__xmm@3f8000003f8000003f8000003f800000
+__xmm@7fffffff7fffffff7fffffff7fffffff	__xmm@7fffffff7fffffff7fffffff7fffffff
+__xmm@80000000800000008000000080000000	__xmm@80000000800000008000000080000000
+fabsf	fabsf
+printf	printf

@@ -1,0 +1,240 @@
+﻿<?xml version='1.0' encoding='utf-8'?>
+<!-- Copyright (c) 2026 Error7E35 Studio
+     See the repository LICENSE.txt for Blue Engine licensing terms. -->
+
+<Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003" DefaultTargets="Build">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|Win32">
+      <Configuration>Debug</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|Win32">
+      <Configuration>Release</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <VCProjectVersion>17.0</VCProjectVersion>
+    <Keyword>Win32Proj</Keyword>
+    <ProjectGuid>{55cb9434-e237-40fe-aaa4-4c08c58b91b6}</ProjectGuid>
+    <RootNamespace>tier0</RootNamespace>
+    <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
+    <BlueTier0Linkage Condition="'$(BlueTier0Linkage)' == ''">Dynamic</BlueTier0Linkage>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration">
+    <ConfigurationType Condition="'$(BlueTier0Linkage)' == 'Static'">StaticLibrary</ConfigurationType>
+    <ConfigurationType Condition="'$(BlueTier0Linkage)' != 'Static'">DynamicLibrary</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="Configuration">
+    <ConfigurationType Condition="'$(BlueTier0Linkage)' == 'Static'">StaticLibrary</ConfigurationType>
+    <ConfigurationType Condition="'$(BlueTier0Linkage)' != 'Static'">DynamicLibrary</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType Condition="'$(BlueTier0Linkage)' == 'Static'">StaticLibrary</ConfigurationType>
+    <ConfigurationType Condition="'$(BlueTier0Linkage)' != 'Static'">DynamicLibrary</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType Condition="'$(BlueTier0Linkage)' == 'Static'">StaticLibrary</ConfigurationType>
+    <ConfigurationType Condition="'$(BlueTier0Linkage)' != 'Static'">DynamicLibrary</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="Shared">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros">
+    <TargetName Condition="'$(BlueTier0Linkage)' == 'Static'">tier0_static</TargetName>
+    <TargetName Condition="'$(BlueTier0Linkage)' != 'Static'">tier0</TargetName>
+  </PropertyGroup>
+  <ItemDefinitionGroup>
+    <ClCompile>
+      <AdditionalOptions>/utf-8 %(AdditionalOptions)</AdditionalOptions>
+      <PreprocessorDefinitions Condition="'$(BlueTier0Linkage)' == 'Dynamic'">BLUE_TIER0_EXPORTS;_USRDLL;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <PreprocessorDefinitions Condition="'$(BlueTier0Linkage)' == 'Static'">BLUE_TIER0_STATIC;_LIB;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+    </ClCompile>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>WIN32;_DEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <AdditionalIncludeDirectories>$(ProjectDir)include;$(ProjectDir)..\IArchitecture;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <LanguageStandard>stdcpp17</LanguageStandard>
+      <RuntimeLibrary>MultiThreadedDebugDLL</RuntimeLibrary>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+    </ClCompile>
+    <Link>
+      <SubSystem>
+      </SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>WIN32;NDEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <AdditionalIncludeDirectories>$(ProjectDir)include;$(ProjectDir)..\IArchitecture;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <LanguageStandard>stdcpp17</LanguageStandard>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+    </ClCompile>
+    <Link>
+      <SubSystem>
+      </SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>BLUE_ENGINE_DEBUG=1;_ITERATOR_DEBUG_LEVEL=0;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <AdditionalIncludeDirectories>$(ProjectDir)include;$(ProjectDir)..\IArchitecture;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <LanguageStandard>stdcpp17</LanguageStandard>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+    </ClCompile>
+    <Link>
+      <SubSystem>
+      </SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>NDEBUG;BLUE_TIER0_EXPORTS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <AdditionalIncludeDirectories>$(ProjectDir)include;$(ProjectDir)..\IArchitecture;$(ProjectDir)..\Bridge\Bridge;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <LanguageStandard>stdcpp17</LanguageStandard>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+    </ClCompile>
+    <Link>
+      <SubSystem>
+      </SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ClInclude Include="..\..\Bridge\Bridge\BlueWaitAPI.h" />
+    <ClInclude Include="BlueClockAPI.h" />
+    <ClInclude Include="BlueConsoleAPI.h" />
+    <ClInclude Include="BlueCpuInfoAPI.h" />
+    <ClInclude Include="BlueDiagnosticsAPI.h" />
+    <ClInclude Include="BlueMemoryAPI.h" />
+    <ClInclude Include="BlueSyncAPI.h" />
+    <ClInclude Include="BlueThreadAPI.h" />
+    <ClInclude Include="BlueThreadCompatAPI.h" />
+    <ClInclude Include="BlueThreadHostAPI.h" />
+    <ClInclude Include="BlueTlsAPI.h" />
+    <ClInclude Include="BlueTraceAPI.h" />
+    <ClInclude Include="BlueUtilityAPI.h" />
+    <ClInclude Include="DebugPolicy.h" />
+    <ClInclude Include="include\BlueAssert.h" />
+    <ClInclude Include="include\Log.h" />
+    <ClInclude Include="include\OS.h" />
+    <ClInclude Include="include\Platform.h" />
+    <ClInclude Include="include\Tier0.h" />
+    <ClInclude Include="include\Types.h" />
+    <ClInclude Include="RuntimeServices.h" />
+    <ClInclude Include="BlueTier0API.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="BlueClockAPI.cpp" />
+    <ClCompile Include="BlueConsoleAPI.cpp" />
+    <ClCompile Include="BlueCpuInfoAPI.cpp" />
+    <ClCompile Include="BlueDiagnosticsAPI.cpp" />
+    <ClCompile Include="BlueMemoryAPI.cpp" />
+    <ClCompile Include="BlueSyncAPI.cpp" />
+    <ClCompile Include="BlueThreadAPI.cpp" />
+    <ClCompile Include="BlueThreadCompatAPI.cpp" />
+    <ClCompile Include="BlueThreadHostAPI.cpp" />
+    <ClCompile Include="BlueTlsAPI.cpp" />
+    <ClCompile Include="BlueTraceAPI.cpp" />
+    <ClCompile Include="BlueUtilityAPI.cpp" />
+    <ClCompile Include="BlueWaitAPI.cpp" />
+    <ClCompile Include="RuntimeServices.cpp" />
+    <ClCompile Include="BlueTier0API.cpp" />
+    <ClCompile Include="src\Assert.cpp" />
+    <ClCompile Include="src\Log.cpp" />
+    <ClCompile Include="src\OSWin32.cpp" />
+    <ClCompile Include="src\Tier0.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\IArchitecture\IArchitecture.vcxproj">
+      <Project>{cf757432-d049-4824-b626-7961e4dc3dde}</Project>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+  <Target Name="ValidateBlueTier0Linkage" BeforeTargets="PrepareForBuild" Condition="'$(BlueTier0Linkage)' != 'Dynamic' and '$(BlueTier0Linkage)' != 'Static'">
+    <Error Text="BlueTier0Linkage must be Dynamic or Static; received '$(BlueTier0Linkage)'." />
+  </Target>
+  <ItemGroup>
+    <ClCompile Include="BlueWindowsLiveAPI.cpp" />
+    <ClInclude Include="BlueWindowsLiveAPI.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="BlueModuleAPI.cpp" />
+    <ClInclude Include="BlueModuleAPI.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="BlueSharedNew.inl" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="BlueCrashService.cpp" />
+    <ClCompile Include="BlueCrashScreenWin32.cpp" />
+    <ClCompile Include="CrashLocalization.cpp" />
+    <ClInclude Include="BlueCrashAPI.h" />
+    <ClInclude Include="BlueCrashInternal.h" />
+    <ClInclude Include="BlueCrashScreenWin32.h" />
+    <ClInclude Include="CrashLocalization.h" />
+  </ItemGroup>
+  <ItemGroup><ClInclude Include="BlueCrashLog.h" /></ItemGroup>
+</Project>

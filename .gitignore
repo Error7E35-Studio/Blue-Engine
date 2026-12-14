@@ -1,0 +1,133 @@
+# Prerequisites
+*.d
+
+# Compiled Object files
+*.slo
+*.lo
+*.o
+*.obj
+
+# Precompiled Headers
+*.gch
+*.pch
+
+# Linker files
+*.ilk
+
+# Debugger Files
+*.pdb
+
+# Compiled Dynamic libraries
+*.so
+*.dylib
+*.dll
+*.so.*
+
+
+# Fortran module files
+*.mod
+*.smod
+
+# Compiled Static libraries
+*.lai
+*.la
+*.a
+*.lib
+
+# Executables
+*.exe
+*.out
+*.app
+
+# Build directories
+build/
+Build/
+build-*/
+
+# CMake generated files
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+install_manifest.txt
+compile_commands.json
+
+# Temporary files
+*.tmp
+*.log
+*.bak
+*.swp
+
+# vcpkg
+vcpkg_installed/
+
+# debug information files
+*.dwo
+
+# test output & cache
+Testing/
+.cache/
+# Local IDE state and generated build outputs
+.vs/
+**/x64/
+**/Debug/
+**/Release/
+**/Release_*/
+**/Debug_*/
+*.vcxproj.user
+*.suo
+*.tlog/
+*.ipch
+*.idb
+*.ipdb
+*.iobj
+*.exp
+*.recipe
+*.lastbuildstate
+*.FileListAbsolute.txt
+
+# Local game packages and dependency staging (not source)
+/game.7z
+/game/**
+!/game/Windows/
+# game/Windows 只保留 shader 源码；素材、DLL 与本地运行产物一律不进入仓库。
+# Inside game/Windows keep only shader sources; assets, DLLs and local runtime
+# output must never enter the repository.
+game/Windows/*
+!/game/Windows/shader_src/
+!/game/Windows/shader_src/**
+/_deps/
+/crash_logs/
+/log.txt
+
+# BPC generated projects and publication metadata
+/BPC-*.sln
+*.bpc.vcxproj
+*.bpc.vcxproj.filters
+/bpc/generated/
+/bpc/out/
+/bpc/.generation.lock
+**/.bpc-abi/
+**/.bpc-publish.lock
+/tools/bpc/dist/
+
+# Local credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Local packaged game resources and crash dumps (keep source and licenses)
+*.vpk
+*.dmp
+# Compiled Source maps; editable map sources remain eligible for version control.
+*.bsp
+
+# Local staging, test artifacts and evidence captures (never publish)
+/bridge-staging/
+/Blue Engine Test.7z
+/rnu/
+*.tga
+*.aps
+/Bridge/Bridge/Engine.vcxproj

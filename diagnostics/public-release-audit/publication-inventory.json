@@ -1,0 +1,64 @@
+{
+  "tracked_paths": 14663,
+  "existing_selected_paths": 18817,
+  "scanned_text_files": 16133,
+  "pattern_matches_redacted": [
+    {
+      "path": "Blue Engine Core/thirdparty/entt-3.16.0/.github/workflows/deploy.yml",
+      "line": 23,
+      "pattern": "credential-in-url"
+    }
+  ],
+  "size_skips": [
+    {
+      "path": "Blue Engine Core/bgfx/bgfx-master/examples/assets/textures/uffizi-large.exr",
+      "reason": "over-4MiB"
+    },
+    {
+      "path": "Blue Engine Core/bgfx/bgfx-master/examples/runtime/textures/8k_mars.jpg",
+      "reason": "over-4MiB"
+    },
+    {
+      "path": "Blue Engine Core/bgfx/bgfx-master/examples/runtime/textures/aerial_rocks_04_diff_2k.ktx",
+      "reason": "over-4MiB"
+    },
+    {
+      "path": "Blue Engine Core/bgfx/bgfx-master/examples/runtime/textures/bolonga_lod.dds",
+      "reason": "over-4MiB"
+    },
+    {
+      "path": "Blue Engine Core/bgfx/bgfx-master/examples/runtime/textures/dmap.png",
+      "reason": "over-4MiB"
+    },
+    {
+      "path": "Blue Engine Core/bgfx/bgfx-master/examples/runtime/textures/kyoto_lod.dds",
+      "reason": "over-4MiB"
+    },
+    {
+      "path": "Blue Engine Core/bgfx/bgfx-master/examples/runtime/textures/uffizi.ktx",
+      "reason": "over-4MiB"
+    },
+    {
+      "path": "source-sdk-2013-master/game/hl2/media/valve.bik",
+      "reason": "over-4MiB"
+    },
+    {
+      "path": "source-sdk-2013-master/game/platform/resource/linux_fonts/notosanscjk-regular.ttc",
+      "reason": "over-4MiB"
+    },
+    {
+      "path": "source-sdk-2013-master/src/utils/phonemeextractor/talkback.doc",
+      "reason": "over-4MiB"
+    },
+    {
+      "path": "source-sdk-2013-master/src/vphysics_jolt/joltphysics/src/Assets/terrain1.bof",
+      "reason": "over-4MiB"
+    },
+    {
+      "path": "source-sdk-2013-master/src/vphysics_jolt/joltphysics/src/Assets/terrain2.bof",
+      "reason": "over-4MiB"
+    }
+  ],
+  "history_commit_count": 2,
+  "limitation": "Pattern scan, not credential validity verification. Historical file contents not scanned. Untracked vendor/build/data directories are not publication candidates here."
+}

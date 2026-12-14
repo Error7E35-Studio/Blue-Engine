@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Blue Engine BPC
+Comment=Generate Blue Engine development projects
+Exec=bpc
+Icon=applications-development
+Terminal=false
+Categories=Development;IDE;
+StartupNotify=true
